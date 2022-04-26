@@ -4,3 +4,9 @@ Grove is a modular electronics platform by [seeed studio](https://www.seeedstudi
 The Grove Starter Kit contains a multitude of sensors and actuators, including support for audio, light, motion, tactile, and other interaction modes. So, you can start messing around at once with a wide variety of projects.
 
 https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/
+
+# Sensors
+## Sensor XY
+ssdfsdf
+## Sensor XY 2
+sdfdsf
