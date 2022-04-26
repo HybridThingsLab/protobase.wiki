@@ -3,11 +3,10 @@ The Prototyping Lab is an open workspace at the [Faculty of Design](https://www.
 Tools like soldering, 3D printing and laser cutting are offered. You can also borrow hardware such as various Arduino boards, Seeed Grove kits and many other electrical components.
 
 Team:
-Prof. Andreas Muxel
-Elias Naphausen
-
-Daniela Hoffmann
-Sneha Taher
-Dorian Spiegelhauer
+* Prof. Andreas Muxel
+* Elias Naphausen
+* Daniela Hoffmann
+* Sneha Taher
+* Dorian Spiegelhauer
 
 
