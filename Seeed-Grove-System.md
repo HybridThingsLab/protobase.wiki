@@ -7,7 +7,6 @@ https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/
 
 # Sensors
 ## Sensor XY
-[![Little red riding hood](http://i.imgur.com/7YTMFQp.png)](https://vimeo.com/3514904 "Little red riding hood - Click to Watch!")
 
 ## Sensor XY 2
 sdfdsf
