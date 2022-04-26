@@ -7,6 +7,7 @@ https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/
 
 # Sensors
 ## Sensor XY
+[![Everything Is AWESOME](//img.youtube.com/vi/StTqXEQ2l-Y/0.jpg)](//www.youtube.com/watch?v=StTqXEQ2l-Y "Everything Is AWESOME")
 
 ## Sensor XY 2
 sdfdsf
