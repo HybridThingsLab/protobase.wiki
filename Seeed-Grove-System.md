@@ -6,22 +6,26 @@ The Grove Starter Kit contains a multitude of sensors and actuators, including s
 https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/
 
 **Part list**
-* 1 x Base Shield
-* 1 x Grove - LCD RGB Backlight
-* 1 x Grove - Smart Relay
-* 1 x Grove - Buzzer
-* 1 x Grove - Sound Sensor
-* 1 x Grove - Touch Sensor
-* 1 x Grove - Rotary Angle Sensor
-* 1 x Grove - Temperature Sensor
-* 1 x Grove - LED
-* 1 x Grove - Light Sensor
-* 1 x Grove – Button
-* 1 x DIP LED Blue-Blue
-* 1 x DIP LED Green-Green
-* 1 x DIP LED Red-Red
-* 1 x Mini Servo
-* 10 x Grove Cables
-* 1 x 9V to Barrel Jack Adapter
-* 1 x Grove starter kit Manual
-* 1 x Green Plastic Box
+| Amount  | Description|
+| ------------- | ------------- |
+| 1 | Base Shield |
+| 1 | Base Shield |
+| 1 | Grove - LCD RGB Backlight | 
+| 1 | Grove - Smart Relay |
+| 1 | Grove - Buzzer |
+| 1 | Grove - Sound Sensor |
+| 1 | Grove - Touch Sensor |
+| 1 | Grove - Rotary Angle Sensor |
+| 1 | Grove - Temperature Sensor |
+| 1 | Grove - LED |
+| 1 | Grove - Light Sensor |
+| 1 | Grove – Button |
+| 1 | DIP LED Blue-Blue |
+| 1 | DIP LED Green-Green |
+| 1 | DIP LED Red-Red |
+| 1 | Mini Servo |
+| 10 | Grove Cables |
+| 1 | 9V to Barrel Jack Adapter |
+| 1 | Grove starter kit Manual |
+| 1 | Green Plastic Box |
+
