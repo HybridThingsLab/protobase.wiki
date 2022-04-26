@@ -7,24 +7,24 @@ https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/
 
 Part list:
 Base Shield
-* 1xGrove - LCD RGB Backlight
-* 1xGrove - Smart Relay
-* 1xGrove - Buzzer
-* 1xGrove - Sound Sensor
-* 1xGrove - Touch Sensor
-* 1xGrove - Rotary Angle Sensor
-* 1xGrove - Temperature Sensor
-* 1xGrove - LED
-* 1xGrove - Light Sensor
-* 1xGrove – Button
-* 1xDIP LED Blue-Blue
-* 1xDIP LED Green-Green
-* 1xDIP LED Red-Red
-* 1xMini Servo
-* 10xGrove Cables
-* 1x9V to Barrel Jack Adapter
-* 1xGrove starter kit Manual
-* 1xGreen Plastic Box
+* 1 x Grove - LCD RGB Backlight
+* 1 x Grove - Smart Relay
+* 1 x Grove - Buzzer
+* 1 x Grove - Sound Sensor
+* 1 x Grove - Touch Sensor
+* 1 x Grove - Rotary Angle Sensor
+* 1 x Grove - Temperature Sensor
+* 1 x Grove - LED
+* 1 x Grove - Light Sensor
+* 1 x Grove – Button
+* 1 x DIP LED Blue-Blue
+* 1 x DIP LED Green-Green
+* 1 x DIP LED Red-Red
+* 1 x Mini Servo
+* 10 x Grove Cables
+* 1 x 9V to Barrel Jack Adapter
+* 1 x Grove starter kit Manual
+* 1 x Green Plastic Box
 
 # Sensors
 ## Sensor XY
