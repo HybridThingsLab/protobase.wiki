@@ -6,7 +6,7 @@ The Grove Starter Kit contains a multitude of sensors and actuators, including s
 https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/
 
 **Part list**
-| Amount  | Description|
+| Amount  | Description  |
 | ------------- | ------------- |
 | 1 | Base Shield |
 | 1 | Base Shield |
