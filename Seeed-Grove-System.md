@@ -25,9 +25,3 @@ https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/
 * 1 x 9V to Barrel Jack Adapter
 * 1 x Grove starter kit Manual
 * 1 x Green Plastic Box
-
-# Sensors
-## Sensor XY
-
-## Sensor XY 2
-sdfdsf
