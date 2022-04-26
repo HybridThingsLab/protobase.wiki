@@ -7,8 +7,6 @@ https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/
 
 # Sensors
 ## Sensor XY
-![image](https://user-images.githubusercontent.com/36045885/165334105-47beb8bc-9c2f-4384-940b-efe020ad7350.png)
 
-ssdfsdf
 ## Sensor XY 2
 sdfdsf
