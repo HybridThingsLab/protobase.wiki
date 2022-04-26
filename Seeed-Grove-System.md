@@ -5,7 +5,7 @@ The Grove Starter Kit contains a multitude of sensors and actuators, including s
 
 https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/
 
-Part list:
+**Part list**
 * 1 x Base Shield
 * 1 x Grove - LCD RGB Backlight
 * 1 x Grove - Smart Relay
