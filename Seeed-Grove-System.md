@@ -6,25 +6,25 @@ The Grove Starter Kit contains a multitude of sensors and actuators, including s
 https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/
 
 **Part list**
-| # | Amount | Description | Link |
+| | Amount | Description | Link |
 | :------------- | :------------- | :------------- | :------------- |
-| #1 | 1 | Base Shield | URL here |
-| #2 | 1 | Grove - LCD RGB Backlight | https://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/ |
-| #3 | 1 | Grove - Smart Relay | URL here |
-| #4 | 1 | Grove - Buzzer | URL here |
-| #5 | 1 | Grove - Sound Sensor | URL here |
-| #6 | 1 | Grove - Touch Sensor | URL here |
-| #7 | 1 | Grove - Rotary Angle Sensor | URL here |
-| #8 | 1 | Grove - Temperature Sensor | URL here |
-| #9 | 1 | Grove - LED | URL here |
-| #10 | 1 | Grove - Light Sensor | URL here |
-| #11 | 1 | Grove – Button | URL here |
-| #12 | 1 | DIP LED Blue-Blue | URL here |
-| #13 | 1 | DIP LED Green-Green | URL here |
-| #14 | 1 | DIP LED Red-Red | URL here |
-| #15 | 1 | Mini Servo | URL here |
-| #16 | 10 | Grove Cables | URL here |
-| #17 | 1 | 9V to Barrel Jack Adapter | URL here |
-| #18 | 1 | Grove starter kit Manual | URL here |
-| #19 | 1 | Green Plastic Box | URL here |
+| 1 | 1 | Base Shield | URL here |
+| 2 | 1 | Grove - LCD RGB Backlight | https://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/ |
+| 3 | 1 | Grove - Smart Relay | URL here |
+| 4 | 1 | Grove - Buzzer | URL here |
+| 5 | 1 | Grove - Sound Sensor | URL here |
+| 6 | 1 | Grove - Touch Sensor | URL here |
+| 7 | 1 | Grove - Rotary Angle Sensor | URL here |
+| 8 | 1 | Grove - Temperature Sensor | URL here |
+| 9 | 1 | Grove - LED | URL here |
+| 10 | 1 | Grove - Light Sensor | URL here |
+| 11 | 1 | Grove – Button | URL here |
+| 12 | 1 | DIP LED Blue-Blue | URL here |
+| 13 | 1 | DIP LED Green-Green | URL here |
+| 14 | 1 | DIP LED Red-Red | URL here |
+| 15 | 1 | Mini Servo | URL here |
+| 16 | 10 | Grove Cables | URL here |
+| 17 | 1 | 9V to Barrel Jack Adapter | URL here |
+| 18 | 1 | Grove starter kit Manual | URL here |
+| 19 | 1 | Green Plastic Box | URL here |
 
