@@ -1,4 +1,4 @@
-Grove is a modular electronics platform by [seeed studio](https://www.seeedstudio.com/) for rapid prototyping. Many configurations can be assembled without the need for soldering or breadboarding. 
+Grove is a modular electronics platform by [seeed studio](https://www.seeedstudio.com/) for rapid prototyping. Many configurations can be assembled without the need for soldering or breadboarding. We use the system in our lab for quick prototyping.
 
 # Grove Starter Kit
 The Grove Starter Kit contains basic sensors and actuators, including support for audio, light, motion, tactile, and other interaction modes. So, you can start messing around at once with a wide variety of projects .
