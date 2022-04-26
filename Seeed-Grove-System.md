@@ -7,7 +7,7 @@ https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/
 
 **Part list**
 | | Amount | Description | Link |
-| :------------- | :------------- | :------------- | :------------- |
+| :------------- | -------------: | :------------- | :------------- |
 | 1 | 1 | Base Shield | URL here |
 | 2 | 1 | Grove - LCD RGB Backlight | https://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/ |
 | 3 | 1 | Grove - Smart Relay | URL here |
