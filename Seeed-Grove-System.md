@@ -26,12 +26,6 @@ Base Shield
 * 1 x Grove starter kit Manual
 * 1 x Green Plastic Box
 
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-
 # Sensors
 ## Sensor XY
 
