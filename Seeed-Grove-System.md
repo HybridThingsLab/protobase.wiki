@@ -11,13 +11,13 @@ https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/
 | 1 | 1 | Base Shield | URL here |
 | 2 | 1 | Grove - LCD RGB Backlight | https://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/ |
 | 3 | 1 | Grove - Smart Relay | URL here |
-| 4 | 1 | Grove - Buzzer | URL here |
+| 4 | 1 | Grove - Buzzer | https://wiki.seeedstudio.com/Grove-Buzzer/ |
 | 5 | 1 | Grove - Sound Sensor | https://wiki.seeedstudio.com/Grove-Sound_Sensor/ |
 | 6 | 1 | Grove - Touch Sensor | URL here |
-| 7 | 1 | Grove - Rotary Angle Sensor | URL here |
-| 8 | 1 | Grove - Temperature Sensor | URL here |
+| 7 | 1 | Grove - Rotary Angle Sensor | https://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/ |
+| 8 | 1 | Grove - Temperature Sensor | https://wiki.seeedstudio.com/Grove-Temperature_Sensor/ |
 | 9 | 1 | Grove - LED | URL here |
-| 10 | 1 | Grove - Light Sensor | URL here |
+| 10 | 1 | Grove - Light Sensor | https://wiki.seeedstudio.com/Grove-Light_Sensor/ |
 | 11 | 1 | Grove – Button | URL here |
 | 12 | 1 | DIP LED Blue-Blue | URL here |
 | 13 | 1 | DIP LED Green-Green | URL here |
