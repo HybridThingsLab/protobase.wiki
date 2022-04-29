@@ -23,7 +23,7 @@ https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/
 | 13 | 1 | DIP LED Green-Green |  |
 | 14 | 1 | DIP LED Red-Red | https://wiki.seeedstudio.com/Grove-Red_LED/ |
 | 15 | 1 | Mini Servo | https://wiki.seeedstudio.com/Grove-Servo/ |
-| 16 | 10 | Grove Cables | URL here |
+| 16 | 10 | Grove Cables |  |
 | 17 | 1 | 9V to Barrel Jack Adapter |  |
 | 18 | 1 | Grove starter kit Manual | |
 | 19 | 1 | Green Plastic Box |  |
