@@ -16,7 +16,7 @@ M3.03
 # Team
 * Prof. Andreas Muxel
 * Elias Naphausen
-* Daniela Hoffmann
+* Daniela Hofmann
 * Sneha Taher
 * Dorian Spiegelhauer
 
