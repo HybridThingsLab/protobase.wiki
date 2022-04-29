@@ -19,12 +19,12 @@ https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/
 | 9 | 1 | Grove - LED | https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/#grove-led |
 | 10 | 1 | Grove - Light Sensor | https://wiki.seeedstudio.com/Grove-Light_Sensor/ |
 | 11 | 1 | Grove – Button | https://wiki.seeedstudio.com/Grove-Button/ |
-| 12 | 1 | DIP LED Blue-Blue | URL here |
-| 13 | 1 | DIP LED Green-Green | URL here |
+| 12 | 1 | DIP LED Blue-Blue |  |
+| 13 | 1 | DIP LED Green-Green |  |
 | 14 | 1 | DIP LED Red-Red | https://wiki.seeedstudio.com/Grove-Red_LED/ |
 | 15 | 1 | Mini Servo | https://wiki.seeedstudio.com/Grove-Servo/ |
 | 16 | 10 | Grove Cables | URL here |
-| 17 | 1 | 9V to Barrel Jack Adapter | URL here |
-| 18 | 1 | Grove starter kit Manual | URL here |
-| 19 | 1 | Green Plastic Box | URL here |
+| 17 | 1 | 9V to Barrel Jack Adapter |  |
+| 18 | 1 | Grove starter kit Manual | |
+| 19 | 1 | Green Plastic Box |  |
 
