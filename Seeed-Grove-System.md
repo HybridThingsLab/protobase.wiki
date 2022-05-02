@@ -33,5 +33,6 @@ https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/
 Here is a step by step Tutorial on how to get started with your Starter Kit, how to download the IDE and how to set up your IDE with the Starter Kit Sketchbook: 
 https://www.youtube.com/watch?v=1Rc_OiebDPo 
 
-[Arduino IDE Download] (https://www.arduino.cc/en/software)
-Starter Kit Sketchbook Download: https://github.com/Seeed-Studio/Sketchbook_Starter_Kit_V2.0 
+[Arduino IDE Download ](https://www.arduino.cc/en/software) & [Starter Kit Sketchbook Download ](https://github.com/Seeed-Studio/Sketchbook_Starter_Kit_V2.0)
+
+
