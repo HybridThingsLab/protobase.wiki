@@ -28,7 +28,7 @@ https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/
 | 18 | 1 | Grove starter kit Manual | |
 | 19 | 1 | Green Plastic Box |  |
 
-**Set up**
+## Set up
 
 Here is a step by step Tutorial on how to get started with your Starter Kit, how to download the IDE and how to set up your IDE with the Starter Kit Sketchbook: 
 https://www.youtube.com/watch?v=1Rc_OiebDPo 
