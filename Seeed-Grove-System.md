@@ -28,14 +28,14 @@ https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/
 | 18 | 1 | Grove starter kit Manual | |
 | 19 | 1 | Green Plastic Box |  |
 
-# Set up
+## Set up
 
 Here is a step by step Tutorial on how to get started with your Starter Kit, how to download the IDE and how to set up your IDE with the Starter Kit Sketchbook: 
 https://www.youtube.com/watch?v=1Rc_OiebDPo 
 
 [Arduino IDE Download ](https://www.arduino.cc/en/software) & [Starter Kit Sketchbook Download ](https://github.com/Seeed-Studio/Sketchbook_Starter_Kit_V2.0)
 
-# How to install libraries 
+## How to install libraries 
 Sometimes you need certain libraries to use certain modules. To install libraries you will first have to download them. On GitHub you can simply click on the green clone button and then click on “download Zip”. 
 Once you have done that, open up the Arduino IDE and go to “Sketch > Include Library > Add .zip Library” and choose the librar-ZIP that you just downloaded. If the installation was successful, you’ll see a message in the terminal/notice window. 
 
