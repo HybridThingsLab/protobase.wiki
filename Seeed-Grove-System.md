@@ -39,3 +39,5 @@ https://www.youtube.com/watch?v=1Rc_OiebDPo
 Sometimes you need certain libraries to use certain modules. To install libraries you will first have to download them. On GitHub you can simply click on the green clone button and then click on “download Zip”. 
 Once you have done that, open up the Arduino IDE and go to “Sketch > Include Library > Add .zip Library” and choose the librar-ZIP that you just downloaded. If the installation was successful, you’ll see a message in the terminal/notice window. 
 
+sdfsdf
+
