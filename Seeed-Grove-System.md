@@ -11,25 +11,25 @@ https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/
 **Part list**
 | | Amount | Description | Link |
 | :------------- | -------------: | :------------- | :------------- |
-| 1 | 1 | Base Shield | https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/#grove-base-shield |
-| 2 | 1 | Grove - LCD RGB Backlight | https://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/ |
-| 3 | 1 | Grove - Smart Relay | https://wiki.seeedstudio.com/Grove-Relay/ |
-| 4 | 1 | Grove - Buzzer | https://wiki.seeedstudio.com/Grove-Buzzer/ |
-| 5 | 1 | Grove - Sound Sensor | https://wiki.seeedstudio.com/Grove-Sound_Sensor/ |
-| 6 | 1 | Grove - Touch Sensor | https://wiki.seeedstudio.com/Grove-Touch_Sensor/ |
-| 7 | 1 | Grove - Rotary Angle Sensor | https://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/ |
-| 8 | 1 | Grove - Temperature Sensor | https://wiki.seeedstudio.com/Grove-Temperature_Sensor/ |
-| 9 | 1 | Grove - LED | https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/#grove-led |
-| 10 | 1 | Grove - Light Sensor | https://wiki.seeedstudio.com/Grove-Light_Sensor/ |
-| 11 | 1 | Grove – Button | https://wiki.seeedstudio.com/Grove-Button/ |
-| 12 | 1 | DIP LED Blue-Blue |  |
-| 13 | 1 | DIP LED Green-Green |  |
-| 14 | 1 | DIP LED Red-Red | https://wiki.seeedstudio.com/Grove-Red_LED/ |
-| 15 | 1 | Mini Servo | https://wiki.seeedstudio.com/Grove-Servo/ |
-| 16 | 10 | Grove Cables |  |
-| 17 | 1 | 9V to Barrel Jack Adapter |  |
-| 18 | 1 | Grove starter kit Manual | |
-| 19 | 1 | Green Plastic Box |  |
+| #1 | 1 | Base Shield | https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/#grove-base-shield |
+| #2 | 1 | Grove - LCD RGB Backlight | https://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/ |
+| #3 | 1 | Grove - Smart Relay | https://wiki.seeedstudio.com/Grove-Relay/ |
+| #4 | 1 | Grove - Buzzer | https://wiki.seeedstudio.com/Grove-Buzzer/ |
+| #5 | 1 | Grove - Sound Sensor | https://wiki.seeedstudio.com/Grove-Sound_Sensor/ |
+| #6 | 1 | Grove - Touch Sensor | https://wiki.seeedstudio.com/Grove-Touch_Sensor/ |
+| #7 | 1 | Grove - Rotary Angle Sensor | https://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/ |
+| #8 | 1 | Grove - Temperature Sensor | https://wiki.seeedstudio.com/Grove-Temperature_Sensor/ |
+| #9 | 1 | Grove - LED | https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/#grove-led |
+| #10 | 1 | Grove - Light Sensor | https://wiki.seeedstudio.com/Grove-Light_Sensor/ |
+| #11 | 1 | Grove – Button | https://wiki.seeedstudio.com/Grove-Button/ |
+| #12 | 1 | DIP LED Blue-Blue |  |
+| #13 | 1 | DIP LED Green-Green |  |
+| #14 | 1 | DIP LED Red-Red | https://wiki.seeedstudio.com/Grove-Red_LED/ |
+| #15 | 1 | Mini Servo | https://wiki.seeedstudio.com/Grove-Servo/ |
+| #16 | 10 | Grove Cables |  |
+| #17 | 1 | 9V to Barrel Jack Adapter |  |
+| #18 | 1 | Grove starter kit Manual | |
+| #19 | 1 | Green Plastic Box |  |
 
 ## Set up
 
