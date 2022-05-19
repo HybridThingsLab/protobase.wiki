@@ -44,7 +44,7 @@ Sometimes you need certain libraries to use certain modules. To install librarie
 Once you have done that, open up the Arduino IDE and go to “Sketch > Include Library > Add .zip Library” and choose the librar-ZIP that you just downloaded. If the installation was successful, you’ll see a message in the terminal/notice window.
 
 ## Tutorials to get inspired by 
-You can find great project examples [on the seeeduino website] (https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/)
+You can find great project examples on the [Seeduino website](https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/) https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/
 
 This guy has also a few simple projects to get to know your Starter Kit better, here are a few examples you can check out:
 https://www.instructables.com/Grove-Lucky-Dumpling/
