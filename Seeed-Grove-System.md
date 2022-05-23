@@ -47,8 +47,8 @@ Once you have done that, open up the Arduino IDE and go to “Sketch > Include L
 You can find great project examples on the [Seeduino website](https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/)
 
 This guy has also a few simple projects to get to know your Starter Kit better, here are a few examples you can check out:
-https://www.instructables.com/Grove-Lucky-Dumpling/
-https://www.instructables.com/Grove-Minimal-Thermometer/
+* https://www.instructables.com/Grove-Lucky-Dumpling/
+* https://www.instructables.com/Grove-Minimal-Thermometer/
 
 
 
