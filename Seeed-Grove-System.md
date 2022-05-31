@@ -107,3 +107,26 @@ Wide range of diffrent modules, compatible with Grove Starter Kit.
 | #2 | Grove - Mini I2C Motor Driver v1.0 | https://wiki.seeedstudio.com/Grove-Mini_I2C_Motor_Driver_v1.0/ |
 | #3 | Grove - 16 Channel PWM Driver (PCA9685) | https://wiki.seeedstudio.com/Grove-16-Channel_PWM_Driver-PCA9685/ |
 
+## Sound
+**Overview**
+| | Description | Link |
+| :-------------  | :------------- | :------------- |
+| #1 | Grove - Speaker| https://wiki.seeedstudio.com/Grove-Speaker/ |
+| #2 | Grove - Recorder V3 |https://wiki.seeedstudio.com/Grove-Recorder_v3.0/ |
+
+## Output
+**Overview**
+| | Description | Link |
+| :-------------  | :------------- | :------------- |
+| #1 | Grove - MOSFET| https://wiki.seeedstudio.com/Grove-MOSFET/ |
+
+## Light
+**Overview**
+| | Description | Link |
+| :-------------  | :------------- | :------------- |
+| #1 | Grove - 4-Digit Display | https://wiki.seeedstudio.com/Grove-4-Digit_Display/ |
+| #2 | Grove - Chainable RGB LED | https://wiki.seeedstudio.com/Grove-Chainable_RGB_LED/ |
+| #3 | Grove - LED Bar | https://wiki.seeedstudio.com/Grove-LED_Bar/ |
+| #4 | Grove - LCD RGB Backlight | https://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/ |
+
+
