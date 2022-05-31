@@ -51,27 +51,14 @@ This guy has also a few simple projects to get to know your Starter Kit better, 
 * https://www.instructables.com/Grove-Minimal-Thermometer/
 
 # Grove Modules
-
-**Part list**
+Wide range of diffrent modules, compatible with Grove Starter Kit.
+ 
+## Input 
+**Overview**
 | | Description | Link |
 | :-------------  | :------------- | :------------- |
-| #1 | Base Shield | https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/#grove-base-shield |
-| #2 | Grove - LCD RGB Backlight | https://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/ |
-| #3 | Grove - Smart Relay | https://wiki.seeedstudio.com/Grove-Relay/ |
-| #4 | Grove - Buzzer | https://wiki.seeedstudio.com/Grove-Buzzer/ |
-| #5 | Grove - Sound Sensor | https://wiki.seeedstudio.com/Grove-Sound_Sensor/ |
-| #6 | Grove - Touch Sensor | https://wiki.seeedstudio.com/Grove-Touch_Sensor/ |
-| #7 | Grove - Rotary Angle Sensor | https://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/ |
-| #8 | Grove - Temperature Sensor | https://wiki.seeedstudio.com/Grove-Temperature_Sensor/ |
-| #9 | Grove - LED | https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/#grove-led |
-| #10 | Grove - Light Sensor | https://wiki.seeedstudio.com/Grove-Light_Sensor/ |
-| #11 | Grove – Button | https://wiki.seeedstudio.com/Grove-Button/ |
-| #12 | DIP LED Blue-Blue |  |
-| #13 | DIP LED Green-Green |  |
-| #14 | DIP LED Red-Red | https://wiki.seeedstudio.com/Grove-Red_LED/ |
-| #15 | Mini Servo | https://wiki.seeedstudio.com/Grove-Servo/ |
-| #16 | Grove Cables |  |
-| #17 | 9V to Barrel Jack Adapter |  |
-| #18 | Grove starter kit Manual | |
-| #19 | Green Plastic Box |  |
-
+| #1 | Grove - Slide Potentiometer| https://wiki.seeedstudio.com/Grove-Slide_Potentiometer/ |
+| #2 | Grove - Encoder | https://wiki.seeedstudio.com/Grove-Encoder/ |
+| #3 | Grove - Thumb Joystick | https://wiki.seeedstudio.com/Grove-Thumb_Joystick/ |
+| #4 | Grove - Rotary Angle Sensor | https://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/ |
+| #5 | Grove - Tilt Switch | https://wiki.seeedstudio.com/Grove-Tilt_Switch/ |
