@@ -8,7 +8,7 @@ https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/
 
 ![nummeriertes Grove Starter Kit](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Seeed-Grove-System/Grove%20Starter%20Kit/GroveStarterKitAssets.png)
 
-**Part list**
+**Overview**
 | | Amount | Description | Link |
 | :------------- | -------------: | :------------- | :------------- |
 | #1 | 1 | Base Shield | https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/#grove-base-shield |
