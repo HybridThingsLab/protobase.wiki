@@ -89,15 +89,13 @@ Wide range of diffrent modules, compatible with Grove Starter Kit.
 | #20 | Grove - 3-Axis Digital Accelerometer (± 1.5g)  | https://wiki.seeedstudio.com/Grove-GSR_Sensor/ |
 | #21 | Grove - IMU 9DOF v2.0 | https://wiki.seeedstudio.com/Grove-IMU_9DOF_v2.0/ |
 
-## Motors 
+## Motors & Magnets
 **Overview**
 | | Description | Link |
 | :-------------  | :------------- | :------------- |
 | #1 | Grove - Servo| https://wiki.seeedstudio.com/Grove-Servo/ |
-| #2 | Schrittmotor |  |
-| #3 | Grove - Electromagnet | https://wiki.seeedstudio.com/Grove-Electromagnet/ |
-| #4 | Grove - Vibration Motor |https://wiki.seeedstudio.com/Grove-Vibration_Motor/ |
-| #5 | Standard Servo, 13kg, digital| |
+| #2 | Grove - Electromagnet | https://wiki.seeedstudio.com/Grove-Electromagnet/ |
+| #3 | Grove - Vibration Motor |https://wiki.seeedstudio.com/Grove-Vibration_Motor/ |
 
 ## Motor Driver
 **Overview**
