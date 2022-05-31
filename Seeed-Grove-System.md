@@ -51,7 +51,7 @@ This guy has also a few simple projects to get to know your Starter Kit better, 
 * https://www.instructables.com/Grove-Minimal-Thermometer/
 
 # Grove Modules
-Wide range of diffrent modules, compatible with Grove Starter Kit.
+Wide range of different modules, compatible with Grove Starter Kit.
  
 ## Input 
 **Overview**
