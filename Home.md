@@ -15,9 +15,9 @@ M3.03
 
 # Team
 * Prof. Andreas Muxel
-* Elias Naphausen
-* Daniela Hofmann
-* Sneha Taher
-* Dorian Spiegelhauer
+* Elias Naphausen (Research Associate)
+* Daniela Hofmann (Student Assistant)
+* Sneha Taher (Student Assistant
+* Dorian Spiegelhauer (Student Assistant
 
 
