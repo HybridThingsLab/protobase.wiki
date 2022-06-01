@@ -17,7 +17,7 @@ M3.03
 * Prof. Andreas Muxel
 * Elias Naphausen (Research Associate)
 * Daniela Hofmann (Student Assistant)
-* Sneha Taher (Student Assistant
-* Dorian Spiegelhauer (Student Assistant
+* Sneha Taher (Student Assistant)
+* Dorian Spiegelhauer (Student Assistant)
 
 
