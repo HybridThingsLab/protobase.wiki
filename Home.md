@@ -18,5 +18,6 @@ M3.03
 * Daniela Hofmann (Student Assistant)
 * Sneha Taher (Student Assistant)
 * Dorian Spiegelhauer (Student Assistant)
+* Timo Holzmann (Student Assistant)
 
 
