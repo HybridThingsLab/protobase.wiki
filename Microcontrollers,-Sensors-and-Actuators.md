@@ -4,7 +4,7 @@ There are different kind of microcontrollers, sensors and actuators available in
 **Overview**
 | | Description | Link |
 | :-------------  | :------------- | :------------- |
-| #1 | name board | link to webpage |
+| #1 | SBC-NodeMCU ESP8266 | https://www.joy-it.net/de/products/SBC-NodeMCU |
 
 ## Sensors
 **Overview**
