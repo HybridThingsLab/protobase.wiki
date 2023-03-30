@@ -14,6 +14,7 @@ There are different kind of microcontrollers, sensors and actuators available in
 | #8 | Funduino Uno R3 | https://funduinoshop.com/elektronische-module/sonstige/mikrocontroller/funduino-uno-r3-mikrocontroller-arduino-kompatibel |
 | #9 | Arduino Uno R3 SMD | https://store.arduino.cc/products/arduino-uno-rev3-smd |
 | #10 | Arduino Uno Rev3 | https://store.arduino.cc/products/arduino-uno-rev3|
+| #11 | Seeeduino v4.2 | https://wiki.seeedstudio.com/Seeeduino_v4.2|
 
 
 ## Sensors
