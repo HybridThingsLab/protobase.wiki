@@ -38,5 +38,6 @@ There are different kind of microcontrollers, sensors and actuators available in
 | #3 | Arduino Motor Shield Rev3 | https://store.arduino.cc/products/arduino-motor-shield-rev3?queryID=undefined |
 | #4 | Servo Shield für Arduino | https://www.manomano.de/p/velleman-vrssm-servo-shield-f-r-arduino-178609-48074507, https://www.velleman.eu/downloads/0/infosheets/datasheet_vrssm_de.pdf |
 | #5 | Adafruit Motor/Stepper/Servo Shield for Arduino v2 Kit - v2.3 | https://www.adafruit.com/product/1438 |
+| #6 | APololu DRV8835 Dual Motor Driver Shield for Arduino | https://www.pololu.com/product/2511, https://www.tme.com/Document/748e7bb045a566ded7dfda412db41c6d/POLOLU-2511.pdf |
 
 
