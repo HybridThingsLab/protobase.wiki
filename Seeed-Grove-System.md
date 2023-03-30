@@ -127,6 +127,12 @@ Wide range of different modules, compatible with Grove Starter Kit.
 | #3 | Grove - LED Bar | https://wiki.seeedstudio.com/Grove-LED_Bar/ |
 | #4 | Grove - LCD RGB Backlight | https://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/ |
 
+## Bluetooth
+**Overview**
+| | Description | Link |
+| :-------------  | :------------- | :------------- |
+| #1 | Grove - Serial Bluetooth v3.0 | https://wiki.seeedstudio.com/Grove-Serial_Bluetooth_v3.0/|
+
 ## Shields
 **Overview**
 | | Description | Link |
