@@ -25,11 +25,3 @@ There are different kind of microcontrollers, sensors and actuators available in
 | #1 | name sensor | link to webpage |
 
 
-## Shields
-**Overview**
-| | Description | Link |
-| :-------------  | :------------- | :------------- |
-| #1 | Grove Base Shield for NodeMCU | https://wiki.seeedstudio.com/Grove_Base_Shield_for_NodeMCU_V1.0|
-| #2 | Grove Shield for Arduino Nano| https://wiki.seeedstudio.com/Grove_Shield_for_Arduino_Nano|
-
-
