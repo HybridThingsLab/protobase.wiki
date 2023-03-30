@@ -30,7 +30,7 @@ There are different kind of microcontrollers, sensors and actuators available in
 | | Description | Link |
 | :-------------  | :------------- | :------------- |
 | #1 | Proto Screw Shield 1.0 | N/A -> Shop: https://www.reichelt.de/de/de/arduino-shield-protoshield-mit-schraubklemmen-ard-shd-screw4-p282664.html?PROVID=2788&&r=1 |
-| #1 | name sensor | link to webpage |
+| #2 | Arduino Ethernet Shield 2 | https://store.arduino.cc/products/arduino-ethernet-shield-2, https://docs.arduino.cc/retired/getting-started-guides/ArduinoEthernetShield |
 | #1 | name sensor | link to webpage |
 
 
