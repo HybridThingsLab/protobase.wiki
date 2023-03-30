@@ -35,5 +35,6 @@ There are different kind of microcontrollers, sensors and actuators available in
 | #1 | Proto Screw Shield 1.0 | https://www.reichelt.de/de/de/arduino-shield-protoshield-mit-schraubklemmen-ard-shd-screw4-p282664.html?PROVID=2788&&r=1 |
 | #2 | Arduino Ethernet Shield 2 | https://store.arduino.cc/products/arduino-ethernet-shield-2, https://docs.arduino.cc/retired/getting-started-guides/ArduinoEthernetShield |
 | #3 | Arduino Motor Shield Rev3 | https://store.arduino.cc/products/arduino-motor-shield-rev3?queryID=undefined |
+| #4 | Servo Shield für Arduino | https://www.manomano.de/p/velleman-vrssm-servo-shield-f-r-arduino-178609-48074507, https://www.velleman.eu/downloads/0/infosheets/datasheet_vrssm_de.pdf |
 
 
