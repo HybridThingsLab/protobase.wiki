@@ -5,7 +5,7 @@ There are different kind of microcontrollers, sensors and actuators available in
 | | Description | Link |
 | :-------------  | :------------- | :------------- |
 | #1 | ARD R3 DIP | https://www.joy-it.net/de/products/ARD_R3DIP|
-| #2 | SBC-NodeMCU ESP8266 | https://www.joy-it.net/de/products/SBC-NodeMCU |
+| #2 | SBC-NodeMCU ESP8266 | https://www.joy-it.net/de/products/SBC-NodeMCU,[Manual](https://www.joy-it.net/files/files/Produkte/SBC-NodeMCU/SBC-NodeMCU%20Kurzanleitung.pdf) |
 | #3 | Arduino NANO 33 SENSE BLE | https://docs.arduino.cc/hardware/nano-33-ble-sense |
 | #4 | Arduino NANO 33 IoT | https://docs.arduino.cc/hardware/nano-33-iot |
 | #5 | Pro Micro Modul, ATmega32U4, 5V, 16MHz, Arduino kompatibel | https://paradisetronic.com/products/pro-micro-modul-atmega32u4-5v-16mhz-arduino-kompatibel |
