@@ -127,4 +127,11 @@ Wide range of different modules, compatible with Grove Starter Kit.
 | #3 | Grove - LED Bar | https://wiki.seeedstudio.com/Grove-LED_Bar/ |
 | #4 | Grove - LCD RGB Backlight | https://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/ |
 
+## Shields
+**Overview**
+| | Description | Link |
+| :-------------  | :------------- | :------------- |
+| #1 | Grove Base Shield for NodeMCU | https://wiki.seeedstudio.com/Grove_Base_Shield_for_NodeMCU_V1.0|
+| #2 | Grove Shield for Arduino Nano| https://wiki.seeedstudio.com/Grove_Shield_for_Arduino_Nano|
+
 
