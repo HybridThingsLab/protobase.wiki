@@ -40,6 +40,13 @@ There are different kind of microcontrollers, sensors and actuators available in
 | :-------------  | :------------- | :------------- |
 | #1 | name sensor | link to webpage |
 
+## Power / Batteries
+**Overview**
+| | Description | Link |
+| :-------------  | :------------- | :------------- |
+| #1 | Adafruit Micro-Lipo Charger for LiPo/LiIon Batt w/MicroUSB Jack - v1 | https://www.adafruit.com/product/1904 |
+| #2 | LiPo Battery Lithium-Ion Polymer Battery 3.7V 8.72 500mAh with JST-PHR-2 Connector |  |
+
 ## Shields
 **Overview**
 | | Description | Link |
