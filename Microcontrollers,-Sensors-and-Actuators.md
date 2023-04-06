@@ -17,6 +17,7 @@ There are different kind of microcontrollers, sensors and actuators available in
 | #11 | Seeeduino v4.2 | https://wiki.seeedstudio.com/Seeeduino_v4.2|
 | #12 | LilyPad Arduino SimpleSnap| https://docs.arduino.cc/retired/boards/lilypad-arduino-simplesnap|
 | #13 | Arduino Leonardo| https://docs.arduino.cc/hardware/leonardo|
+| #14 | Node MCU ESP 8266 ESP-12F| https://eckstein-shop.de/NodeMCUESP8266DevelopmentBoardArduinoESP-12ELuaCH340GWiFIWLanIoT|
 
 
 ## Sensors
