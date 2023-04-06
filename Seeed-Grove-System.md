@@ -88,6 +88,7 @@ Wide range of different modules, compatible with Grove Starter Kit.
 | #19 | Grove - GSR Sensor | https://wiki.seeedstudio.com/Grove-GSR_Sensor/ |
 | #20 | Grove - 3-Axis Digital Accelerometer (± 1.5g)  | https://wiki.seeedstudio.com/Grove-3-Axis_Digital_Accelerometer-1.5g |
 | #21 | Grove - IMU 9DOF v2.0 | https://wiki.seeedstudio.com/Grove-IMU_9DOF_v2.0/ |
+| #23 | Grove - Hall Sensor | https://wiki.seeedstudio.com/Grove-Hall_Sensor/ |
 
 ## Motors & Magnets
 **Overview**
