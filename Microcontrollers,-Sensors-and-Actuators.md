@@ -39,7 +39,7 @@ There are different kind of microcontrollers, sensors and actuators available in
 
 ## Motors
 **Overview**
-| | Description | Link |
+| | Description|  | Link |
 | :-------------  | :------------- | :------------- |
 | #1 | Tower pro Mg995 180°  | https://www.towerpro.com.tw/product/mg995/ |
 | #2 | Tower pro Mg995 360° | https://funduinoshop.com/elektronische-module/elektromotoren-und-zubehoer/servomotoren/towerpro-mg995-servo-3600-version |
