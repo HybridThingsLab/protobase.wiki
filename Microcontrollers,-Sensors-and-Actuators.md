@@ -38,7 +38,7 @@ There are different kind of microcontrollers, sensors and actuators available in
 | #1 | name sensor | link to webpage |
 
 ## Motors
-**Overview**
+**Servo Motors**
 | | Description | Link |
 | :-------------  | :------------- | :------------- |
 | #1 | Tower pro Mg995 180°  | https://www.towerpro.com.tw/product/mg995/ |
