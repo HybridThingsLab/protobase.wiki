@@ -47,8 +47,8 @@ There are different kind of microcontrollers, sensors and actuators available in
 | #4 | Tower Pro SG92R | 180° |https://www.towerpro.com.tw/product/sg92r-7/|
 | #5 | Datan B2122 |180°  |  |
 | #6 | Feetech FS5106R| 180°  | https://www.pololu.com/product/3430 |
-| #7 | DYMOND DS 9500 BB MG digital Servo|? | https://wiki.rc-network.de/wiki/Dymond_DS_9500_BB_MG_digital |
-| #8 | Power-HD Analog Servo 6001HB|? | https://www.engelmt.de/mtrc-elektronik/power-hd-servos/power-hd-analog/power-hd-analog-servo-6001hb |
+| #7 | DYMOND DS 9500 BB MG digital Servo| 180° | https://wiki.rc-network.de/wiki/Dymond_DS_9500_BB_MG_digital |
+| #8 | Power-HD Analog Servo 6001HB| 180° | https://www.engelmt.de/mtrc-elektronik/power-hd-servos/power-hd-analog/power-hd-analog-servo-6001hb |
 | #9 | ROHS Step Motor 28BYJ-48 5VDC|? | https://www.reichelt.de/de/de/standard-schrittmotor-5-v-28byj-48-p282442.html |
 
 ## Power / Batteries
