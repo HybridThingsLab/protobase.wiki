@@ -44,7 +44,7 @@ There are different kind of microcontrollers, sensors and actuators available in
 | #1 | Tower Pro MG995 |180°  | https://www.towerpro.com.tw/product/mg995/ |
 | #2 | Tower Pro MG995 |360° | https://funduinoshop.com/elektronische-module/elektromotoren-und-zubehoer/servomotoren/towerpro-mg995-servo-3600-version |
 | #3 | Tower Pro SG90 | ? | https://ullisroboterseite.de/projekte-teedipper/SG90%209%20g%20Micro%20Servo.pdf |
-| #4 | Tower Pro SG92R | ?|https://www.towerpro.com.tw/product/sg92r-7/|
+| #4 | Tower Pro SG92R | 180° |https://www.towerpro.com.tw/product/sg92r-7/|
 | #5 | Datan B2122 |180°  |  |
 | #6 | Feetech FS5106R| 180°  | https://www.pololu.com/product/3430 |
 | #7 | DYMOND DS 9500 BB MG digital Servo|? | https://wiki.rc-network.de/wiki/Dymond_DS_9500_BB_MG_digital |
