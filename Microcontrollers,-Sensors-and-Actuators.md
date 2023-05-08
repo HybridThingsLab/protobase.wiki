@@ -51,7 +51,7 @@ There are different kind of microcontrollers, sensors and actuators available in
 | #8 | Power-HD Analog Servo 6001HB| 180° | https://www.engelmt.de/mtrc-elektronik/power-hd-servos/power-hd-analog/power-hd-analog-servo-6001hb |
 
 **Stepper Motors**
-| | Description | Degrees |Link |
+| | Description | - |Link |
 | :------------- | :------------- | :------------- | :------------- |
 | #1 | ROHS Step Motor 28BYJ-48 5VDC|? | https://www.reichelt.de/de/de/standard-schrittmotor-5-v-28byj-48-p282442.html |
 
