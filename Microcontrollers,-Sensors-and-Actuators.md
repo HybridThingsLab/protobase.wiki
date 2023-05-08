@@ -53,7 +53,7 @@ There are different kind of microcontrollers, sensors and actuators available in
 **Stepper Motors**
 | | Description | - |Link |
 | :------------- | :------------- | :------------- | :------------- |
-| #1 | ROHS Step Motor 28BYJ-48 5VDC|? | https://www.reichelt.de/de/de/standard-schrittmotor-5-v-28byj-48-p282442.html |
+| #1 | ROHS Step Motor 28BYJ-48 5VDC| - | https://www.reichelt.de/de/de/standard-schrittmotor-5-v-28byj-48-p282442.html |
 
 ## Power / Batteries
 **Overview**
