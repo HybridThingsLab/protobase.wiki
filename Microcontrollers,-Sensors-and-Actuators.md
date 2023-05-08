@@ -49,6 +49,7 @@ There are different kind of microcontrollers, sensors and actuators available in
 | #6 | Feetech FS5106R| 180°  | https://www.pololu.com/product/3430 |
 | #7 | DYMOND DS 9500 BB MG digital Servo| 180° | https://wiki.rc-network.de/wiki/Dymond_DS_9500_BB_MG_digital |
 | #8 | Power-HD Analog Servo 6001HB| 180° | https://www.engelmt.de/mtrc-elektronik/power-hd-servos/power-hd-analog/power-hd-analog-servo-6001hb |
+
 **Stepper Motors**
 | | Description | Degrees |Link |
 | :------------- | :------------- | :------------- | :------------- |
