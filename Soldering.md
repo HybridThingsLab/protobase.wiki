@@ -1,6 +1,6 @@
-## Was befindet sich im Lötkoffer?
+## What's inside the Soldering kit?
 
-![Lötkoffer](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/loetkoffer_de.jpg)
+![Lötkoffer](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/soldering_kit.png)
 
 
 
