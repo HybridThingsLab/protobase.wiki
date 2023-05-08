@@ -2,7 +2,7 @@
 
 ![3D Printer](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Lötkoffer_de.jpg)
 
-... coming soon
+![image](https://github.com/HybridThingsLab/protobase/raw/main/wiki/docs/Home/prototyping_lab.jpeg)
 
 
 
