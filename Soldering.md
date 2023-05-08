@@ -1,7 +1,6 @@
 # A complete beginner's guide
 
-### This tutorial covers the essentials of soldering:
-https://www.makerspaces.com/how-to-solder/
+[This tutorial covers the essentials of soldering.](https://www.makerspaces.com/how-to-solder/)
 
 # Hot to solder in the HybridThingsLab
 
