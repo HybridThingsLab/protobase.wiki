@@ -1,12 +1,19 @@
-# A complete beginner's guide
+## Before Soldering
 
-[This tutorial covers the essentials of soldering.](https://www.makerspaces.com/how-to-solder/)
+1. To work on the soldering work stations you need to have completed the **SAFETY BREEFING** of the prototyping lab.
+2. Get yourself a soldering kit from the Prototyping Labs Staff.
 
-# What's inside the Soldering kit?
+## What's inside the Soldering kit?
 
 ![Lötkoffer](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/solderingkit.png)
 
-# Hot to solder in the Prototyping Lab
+## The Solderingstation
+
+## A complete beginner's guide
+
+[This tutorial covers the essentials of soldering.](https://www.makerspaces.com/how-to-solder/)
+
+## Hot to solder in the Prototyping Lab
 
 ![Soldering_Tutorial (1)](https://user-images.githubusercontent.com/105109031/236880705-9ae8efbc-51e1-4d21-9725-e880c6218e68.png)
 
