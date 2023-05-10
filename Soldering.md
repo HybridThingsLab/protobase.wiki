@@ -3,11 +3,11 @@
 1. To work on the soldering work stations you need to have completed the **SAFETY BREEFING** of the prototyping lab.
 2. Get yourself a soldering kit from the Prototyping Labs Staff.
 
-## What's inside the Soldering kit?
+## Soldering Kit
 
 ![Lötkoffer](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/solderingkit.png)
 
-## The Solderingstation
+## Soldering Station
 
 ### A complete beginner's guide
 If you have never soldered in your Life before, check out the complete beginners guide.
