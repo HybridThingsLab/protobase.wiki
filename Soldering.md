@@ -8,6 +8,7 @@
 ![Lötkoffer](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/solderingkit.png)
 
 ## Soldering Station
+![Lötkoffer](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/solderingstation.png)
 
 
 # Tutorial
