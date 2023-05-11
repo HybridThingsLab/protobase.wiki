@@ -21,7 +21,7 @@ If you have never soldered in your Life before, check out the complete beginners
 
 ## Soldering in the Prototyping Lab
 
-![Soldering_Tutorial](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Soldering_Tutorial (1).png)
+![Soldering_Tutorial](wiki/docs/Soldering/Soldering_Tutorial (1).png)
 
 
 
