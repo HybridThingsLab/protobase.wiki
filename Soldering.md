@@ -2,7 +2,7 @@
 
 ## Requirements
 
-1. To work on the soldering work stations you need to have completed the **SAFETY BREEFING** of the prototyping lab.
+1. To work on the soldering work stations you need to have completed the **SAFETY BRIEFING** of the prototyping lab.
 2. Get yourself a **soldering kit** from the Prototyping Labs Staff.
 
 ## Soldering Kit
