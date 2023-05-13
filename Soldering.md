@@ -23,7 +23,7 @@ If you have never soldered in your Life before, check out the complete beginners
 
 ![Soldering_Tutorial](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Soldering_Tutorial.png)
 
-### Always switch off the power after operation!
+**Always switch off the power after operation!**
 
 
 
