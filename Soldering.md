@@ -57,6 +57,11 @@ If you have never soldered in your Life before, check out the complete beginners
 | ![Picture 4](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0400.png) | ![Picture 5](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0406.png) | ![Picture 6](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0409.png) |
 | Wet the soldering-sponge | Set up the soldering temperature | Take out the soldering rod <br>**ATTENTION**:  As soon as you take out the rod it starts heating up! |
 
+| STEP 7 | STEP 8 | STEP 9 |
+| :-------------: | :-------------: | :-------------: |
+| ![Picture 7](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0414.png) | ![Picture 8](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0431.png) |  |
+| Choose the right soldering-tip | You can now start soldering | **Always switch off the power after operation!** |
+
 ![Soldering_Tutorial](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Soldering_Tutorial.png)
 
 **Always switch off the power after operation!**
