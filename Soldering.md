@@ -27,6 +27,17 @@
 ## Soldering Station
 ![Lötkoffer](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/solderstation.png)
 
+**Overview**
+| | **Name** | **Description** |
+| :------------- | :-------------: | :------------- |
+| #1 | Fume Extraction | / |
+| #2 | Soldering Station | / |
+| #2.1 | Solder Tips | Here you can change your soldering tip. There are Tips with different scopes. Which one you need depends on how big your soldering point is. |
+| #2.2 | Tip Cleaner | When the soldering tip is inserted, it is cleaned and excess solder is removed. |
+| #2.3 | Sponge | During the soldering process, excess solder can be removed using the sponge. |
+| #2.4 | Terminal | Here you can specify your soldering settings. For instance setting up the temperature of the soldering iron. |
+| #3 | Solder Vise |  |
+
 
 # Tutorial
 ## Beginner's Guide
