@@ -7,7 +7,7 @@
 
 ## Soldering Kit
 
-![Lötkoffer](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/solderingkit.png)
+![Lötkoffer](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/solderingkit_new_01.png)
 
 **Overview**
 | | **Name** | **Description** |
@@ -25,7 +25,7 @@
 | #11 | Desoldering Pump| Extracting liquified solder when loosening a solder joint. |
 
 ## Soldering Station
-![Lötkoffer](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/solderstation.png)
+![Lötkoffer](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/solderstation_new_01.png)
 
 **Overview**
 | | **Name** | **Description** |
