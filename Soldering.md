@@ -62,10 +62,6 @@ If you have never soldered in your Life before, check out the complete beginners
 | ![Picture 7](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0414.png) | ![Picture 8](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0431.png) | ![Picture 9](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0451.png) |
 | Choose the right soldering-tip | You can now start soldering | **Always switch off the power after operation!** |
 
-![Soldering_Tutorial](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Soldering_Tutorial.png)
-
-**Always switch off the power after operation!**
-
 
 
 
