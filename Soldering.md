@@ -9,6 +9,15 @@
 
 ![Lötkoffer](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/solderingkit.png)
 
+**Overview**
+| | **Name** | **Description** |
+| :------------- | :-------------: | :------------- |
+| #1 | | |
+| #1 | | |
+| #1 | | |
+| #1 | | |
+| #1 | | |
+
 ## Soldering Station
 ![Lötkoffer](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/solderstation.png)
 
