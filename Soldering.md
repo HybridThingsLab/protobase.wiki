@@ -47,6 +47,12 @@ If you have never soldered in your Life before, check out the complete beginners
 
 ## Soldering in the Prototyping Lab
 
+| STEP 1 | STEP 2 | STEP 3 |
+| :-------------: | :-------------: | :-------------: |
+| ![Picture 1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0395.png) | ![Picture 2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0429.png) | ![Picture 3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0399.png) |
+| Start the fume extraction  **I**  = Fan Only  **II** = Fan & Light | Place your workpiece next to the fume extraction | Start the soldering station
+|
+
 ![Soldering_Tutorial](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Soldering_Tutorial.png)
 
 **Always switch off the power after operation!**
