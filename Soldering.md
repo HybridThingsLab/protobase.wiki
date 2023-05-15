@@ -36,7 +36,7 @@
 | #2.2 | Tip Cleaner | When the soldering tip is inserted, it is cleaned and excess solder is removed. |
 | #2.3 | Sponge | During the soldering process, excess solder can be removed using the sponge. |
 | #2.4 | Terminal | Here you can specify your soldering settings. For instance setting up the temperature of the soldering iron. |
-| #3 | Solder Vise |  |
+| #3 | Solder Vise | / |
 
 
 # Tutorial
