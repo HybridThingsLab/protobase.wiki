@@ -41,7 +41,7 @@
 
 # Tutorial
 ## Beginner's Guide
-If you have never soldered in your Life before, check out the complete beginners guide.
+If you have never soldered in your life before, check out the complete beginners guide.
 
 [This tutorial covers the essentials of soldering.](https://www.makerspaces.com/how-to-solder/)
 
