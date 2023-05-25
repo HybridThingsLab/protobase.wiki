@@ -1,29 +1,14 @@
 We do Lasercuttings for you!
 <table>
   <tr>
-    <td>One</td>
-    <td>Two</td>
+    <td>Step 1</td>
+    <td>Step 2</td>
+<td>Step 3</td>
   </tr>
   <tr>
     <td colspan="2">Three</td>
   </tr>
 </table>
-| Column 1 | Column 2 | Column 3 |
-| -------- | -------- | -------- |
-| Value 1  | Value 2  | Value 3  |
-| Headline that spans all three columns |
-| Value 4  | Value 5  | Value 6  |
-| Another headline that spans all three columns |
-
-| Column 1 | Column 2 | Column 3 |
-| -------- | -------- | -------- |
-| Value 1  | Value 2  | Value 3  |
-| Value 4  | Value 5  | Value 6  |
-
-| Column 1 and 2 | Column 3 |
-| -------------- | -------- |
-| Value 1        | Value 3  |
-| Value 4        | Value 6  |
 
 ## Lasercutting Step by Step
 
