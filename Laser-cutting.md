@@ -1,5 +1,10 @@
 We do Lasercuttings for you!
 
+| Column 1 | Column 2 | Column 3 |
+| -------- | -------- | -------- |
+| Value 1  | Value 2  | Value 3  |
+| Value 4  | Value 5  | Value 6  |
+
 | Column 1 and 2 | Column 3 |
 | -------------- | -------- |
 | Value 1        | Value 3  |
