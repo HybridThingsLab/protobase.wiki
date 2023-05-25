@@ -1,4 +1,10 @@
 We do Lasercuttings for you!
+| Column 1 | Column 2 | Column 3 |
+| -------- | -------- | -------- |
+| Value 1  | Value 2  | Value 3  |
+| Headline that spans all three columns |
+| Value 4  | Value 5  | Value 6  |
+| Another headline that spans all three columns |
 
 | Column 1 | Column 2 | Column 3 |
 | -------- | -------- | -------- |
