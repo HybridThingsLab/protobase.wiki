@@ -1,4 +1,13 @@
 We do Lasercuttings for you!
+<table>
+  <tr>
+    <td>One</td>
+    <td>Two</td>
+  </tr>
+  <tr>
+    <td colspan="2">Three</td>
+  </tr>
+</table>
 | Column 1 | Column 2 | Column 3 |
 | -------- | -------- | -------- |
 | Value 1  | Value 2  | Value 3  |
