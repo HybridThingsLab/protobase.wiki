@@ -1,5 +1,5 @@
 We do Lasercuttings for you!
-<table>
+<table width="100%">
   <tr>
     <td>Step 1</td>
     <td>Step 2</td>
