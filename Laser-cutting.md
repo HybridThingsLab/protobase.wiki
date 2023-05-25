@@ -6,7 +6,7 @@ We do Lasercuttings for you!
 <td>Step 3</td>
   </tr>
   <tr>
-    <td>![Picture 1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0395.jpg)</td>
+    <td>|![Picture 1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0395.jpg)|</td>
     <td>Step 2</td>
 <td>Step 3</td>
   </tr>
