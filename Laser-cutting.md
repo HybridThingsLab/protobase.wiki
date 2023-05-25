@@ -1,6 +1,14 @@
 We do Lasercuttings for you!
 
+| Column 1 and 2 | Column 3 |
+| -------------- | -------- |
+| Value 1        | Value 3  |
+| Value 4        | Value 6  |
+
 ## Lasercutting Step by Step
+
+
+
 
 | **STEP 1** | **STEP 2** | **STEP 3** |
 | :-------------: | :-------------: | :-------------: |
