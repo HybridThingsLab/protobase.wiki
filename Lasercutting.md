@@ -4,6 +4,9 @@ If you want to build a Prototype which includes electronic Parts it's convenient
 
 What you need to no about preparing files for the cutting watch the video below:
 
+[![Watch the video](https://img.youtube.com/vi/T-D1KVIuvjA/maxresdefault.jpg)](https://www.youtube.com/watch?v=eey2NS4q3AA)
+***
+
 
 
 ## Lasercutting Step by Step
@@ -22,3 +25,10 @@ What you need to no about preparing files for the cutting watch the video below:
 | **STEP 7** | **STEP 8** | **STEP 9** |
 | ![Picture 7](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0414.jpg) | ![Picture 8](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0431.jpg) | ![Picture 9](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0451.jpg) |
 | Choose the right soldering-tip | You can now start soldering | **Always switch off the power after operation!** |
+
+***
+
+***
+
+***
+``
