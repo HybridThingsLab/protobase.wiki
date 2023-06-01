@@ -1,19 +1,10 @@
-We do Lasercuttings for you!
-<table>
-  <tr>
-    <td>Step 1</td>
-    <td>Step 2</td>
-<td>Step 3</td>
-  </tr>
-  <tr>
-    <td>|![Picture 1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0395.jpg)|</td>
-    <td>Step 2</td>
-<td>Step 3</td>
-  </tr>
-  <tr>
-    <td colspan="2">Three</td>
-  </tr>
-</table>
+We do Lasercutting for you.
+
+If you want to build a Prototype which includes electronic Parts it's convenient to get yourself a Proper Case so that the components will be Protected from outer impacts. Moreover for aesthetic reasons. Your Prototype will just look better coming in a proper case.
+
+What you need to no about preparing files for the cutting watch the video below:
+
+
 
 ## Lasercutting Step by Step
 
