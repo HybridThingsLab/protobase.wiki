@@ -1,6 +1,6 @@
 We do Lasercutting for you.
 
-If you want to build a Prototype which includes electronic Parts it's convenient to get yourself a Proper Case so that the components will be Protected from outer impacts. Moreover for aesthetic reasons. Your Prototype will just look better coming in a proper case.
+If you want to build a Prototype which includes electronic Parts it's convenient to get yourself a case so that the components will be protected from outer impacts. Moreover for aesthetic reasons. Your Prototype will just look better coming in a proper case.
 
 What you need to know about preparing files for the cutting watch the video below:
 
