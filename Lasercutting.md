@@ -7,18 +7,12 @@ What you need to know about preparing files for the cutting watch the video belo
 https://github.com/HybridThingsLab/protobase/assets/64483226/514efc8c-afb5-4ce2-80d1-ac598fdfc111
 
 
-
-
-
-
-
-
 # PREPARATION
 ## COOLINGSYSTEM
 
 | **STEP 1.1** | **STEP 1.2** | Test |
 | :-------------: | :-------------: | :-------------: |
-| ![LC1.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.1.png) | ![LC1.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.2.png) | ![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png) |
+| ![LC1.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.1.png) | ![LC1.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.2.png) |  |
 Switch on Coolingsystem | Wait until the Columns in the display reach the green Area. | Test |
 
 ## COMPRESSOR
