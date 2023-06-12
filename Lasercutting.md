@@ -16,19 +16,17 @@ https://github.com/HybridThingsLab/protobase/assets/64483226/514efc8c-afb5-4ce2-
 # PREPARATION
 ## COOLINGSYSTEM
 
-| **STEP 1.1** | **STEP 1.2** |  |
+| **STEP 1.1** | **STEP 1.2** | Test |
 | :-------------: | :-------------: | :-------------: |
-| ![LC1.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.1.png) | ![LC1.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.2.png) | ![Empty](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Empty.png) |
-Switch on Coolingsystem | Wait until the Columns in the display reach the green Area. | 
-|
+| ![LC1.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.1.png) | ![LC1.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.2.png) | ![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png) |
+Switch on Coolingsystem | Wait until the Columns in the display reach the green Area. | Test |
 
 ## COMPRESSOR
 
 | **STEP 2.1** | **STEP 2.2** | **STEP 2.3** |
 | :-------------: | :-------------: | :-------------: |
-| ![LC2.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.1.png) | ![LC2.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.2.png) | ![LC2.3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.3.png) |
-|
-Switch on compressor| Turn all ventiles in to horizontal position. |Operate the Lever behind the coolingsystem |
+| ![LC2.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.1.png) | ![LC2.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.2.png) | ![LC2.3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.3.png) | 
+Switch on compressor | Turn all ventiles in to horizontal position. | Operate the Lever behind the coolingsystem |
 
 ## EXHAUSTAIR MANAGEMENT
 
