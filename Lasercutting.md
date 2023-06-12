@@ -13,13 +13,24 @@ https://github.com/HybridThingsLab/protobase/assets/64483226/514efc8c-afb5-4ce2-
 
 
 
-# Preparation
+# PREPARATION
+## COOLINGSYSTEM
 
+| **STEP 1.1** | **STEP 1.2** |  |
+| :-------------: | :-------------: | :-------------: |
+| ![LC1.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.1.png) | ![LC1.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.2.png) | ![Empty](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Empty.png) |
+| Kühlung anschalten | Warten bis sich die Anzeige im Grünen Bereich befindet | |
 
+## COMPRESSOR
 
+| **STEP 2.1** | **STEP 2.2** | **STEP 2.3** |
+| :-------------: | :-------------: | :-------------: |
+| ![LC2.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.1.png) | ![LC2.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.2.png) | ![LC2.3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.3.png) |
+| Kühlung anschalten | Warten bis sich die Anzeige im Grünen Bereich befindet |
 
-| **STEP 1** | **STEP 1.2** |
+## EXHAUSTAIR MANAGEMENT
+
+| **STEP 1.1** | **STEP 1.2** |
 | :-------------: | :-------------: |
-|Requirements | Column 1 and 2 |
-| ![Picture 1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0395.jpg) | ![LC1.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.2.png) |
+| ![LC1.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.1.png) | ![LC1.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.2.png) |
 | Kühlung anschalten | Warten bis sich die Anzeige im Grünen Bereich befindet |
