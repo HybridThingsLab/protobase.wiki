@@ -26,5 +26,5 @@ Switch on compressor | Turn all ventiles in to horizontal position. | Operate th
 
 | **STEP 3.1** | **STEP 3.2** ||
 | :-------------: | :-------------: |:-------------: |
-| ![LC1.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.1.png) | ![LC1.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.2.png) |![Platzhalter](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Platzhalter.png)|
+| ![LC3.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC3.1.png) | ![LC3.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC3.2.png) |![Platzhalter](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Platzhalter.png)|
 Hang the exhaust air hose out of the window. | Open and fix the door to generate a Draught ||
