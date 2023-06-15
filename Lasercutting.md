@@ -41,7 +41,7 @@ Hang the exhaust air hose out of the window. | Open and fix the door to generate
 
 | **STEP 6.1** | **STEP 6.2** ||
 | :-------------: | :-------------: |:-------------: |
-| ![LC6.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.1.png) | ![LC6.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.2.png) |  |  |  |  |
+| ![LC6.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.1.png) | ![LC6.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.2.png) | ![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png) |  |  |  |
 
 | **STEP 4** | **STEP 4.1** ||
 | :-------------: | :-------------: |:-------------: |
