@@ -12,7 +12,7 @@ https://github.com/HybridThingsLab/protobase/assets/64483226/514efc8c-afb5-4ce2-
 
 | **STEP 1.1** | **STEP 1.2** |  |
 | :-------------: | :-------------: | :-------------: |
-| ![LC1.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.1.png) | ![LC1.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.2.png) | ![Platzhalter](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Platzhalter.png) |
+| ![LC1.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.1.png) | ![LC1.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.2.png) |  |
 Switch on Coolingsystem | Wait until the Columns in the display reach the green Area. | |
 
 ### Compressor
@@ -26,5 +26,27 @@ Switch on compressor | Turn all ventiles in to horizontal position. | Operate th
 
 | **STEP 3.1** | **STEP 3.2** ||
 | :-------------: | :-------------: |:-------------: |
-| ![LC3.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC3.1.png) | ![LC3.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC3.2.png) |![Platzhalter](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Platzhalter.png)|
+| ![LC3.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC3.1.png) | ![LC3.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC3.2.png) |  |
 Hang the exhaust air hose out of the window. | Open and fix the door to generate a Draught ||
+
+### Lasercutter
+
+| **STEP 4.1** | **STEP 4.2** ||
+| :-------------: | :-------------: |:-------------: |
+| ![LC4.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC4.1.png) | ![LC4.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC4.2.png) |  |  |  |  |
+
+| **STEP 5.1** | **STEP 5.2** | **STEP 5.3** |
+| :-------------: | :-------------: |:-------------: |
+| ![LC5.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC5.1.png) | ![LC5.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC5.2.png) | ![LC5.3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC5.3.png) |  |  |  |
+
+| **STEP 6.1** | **STEP 6.2** ||
+| :-------------: | :-------------: |:-------------: |
+| ![LC6.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.1.png) | ![LC6.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.2.png) |  |  |  |  |
+
+| **STEP 4** | **STEP 4.1** ||
+| :-------------: | :-------------: |:-------------: |
+|  |  |  |  |  |  |
+
+| **STEP 4** | **STEP 4.1** ||
+| :-------------: | :-------------: |:-------------: |
+|  |  |  |  |  |  |
