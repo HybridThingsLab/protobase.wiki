@@ -10,10 +10,10 @@ https://github.com/HybridThingsLab/protobase/assets/64483226/514efc8c-afb5-4ce2-
 ## Preparation
 ### Coolingsystem
 
-| **STEP 1.1** | **STEP 1.2** | Test |
+| **STEP 1.1** | **STEP 1.2** |  |
 | :-------------: | :-------------: | :-------------: |
-| ![LC1.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.1.png) | ![LC1.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.2.png) |  |
-Switch on Coolingsystem | Wait until the Columns in the display reach the green Area. | Test |
+| ![LC1.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.1.png) | ![LC1.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.2.png) | ![Platzhalter](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Platzhalter.png) |
+Switch on Coolingsystem | Wait until the Columns in the display reach the green Area. | |
 
 ### Compressor
 
@@ -24,7 +24,7 @@ Switch on compressor | Turn all ventiles in to horizontal position. | Operate th
 
 ### Exhaust air management
 
-| **STEP 3.1** | **STEP 3.2** |
-| :-------------: | :-------------: |
-| ![LC1.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.1.png) | ![LC1.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.2.png) |
-Hang the exhaust air hose out of the window. | Open and fix the door to generate a Draught |
+| **STEP 3.1** | **STEP 3.2** ||
+| :-------------: | :-------------: |:-------------: |
+| ![LC1.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.1.png) | ![LC1.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.2.png) |![Platzhalter](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Platzhalter.png)|
+Hang the exhaust air hose out of the window. | Open and fix the door to generate a Draught ||
