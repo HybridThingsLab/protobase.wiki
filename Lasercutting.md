@@ -26,26 +26,29 @@ Switch on compressor | Turn all ventiles in to horizontal position. | Operate th
 
 | **STEP 3.1** | **STEP 3.2** ||
 | :-------------: | :-------------: |:-------------: |
-| ![LC3.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC3.1.png) | ![LC3.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC3.2.png) | ![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png) |
+| ![LC3.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC3.1.png) | ![LC3.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC3.2.png) | ![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png) | 
 Hang the exhaust air hose out of the window. | Open and fix the door to generate a Draught ||
 
 ### Lasercutter
 
 | **STEP 4.1** | **STEP 4.2** ||
 | :-------------: | :-------------: |:-------------: |
-| ![LC4.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC4.1.png) | ![LC4.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC4.2.png) | ![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png) |  |  |  |
+| ![LC4.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC4.1.png) | ![LC4.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC4.2.png) | ![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png) | 
+Schlüssel rein, Anschalten | Unten Rechts, “verbinden”. <br> Beide Lämpchen müssen Grün Leuchten. ||
 
 ### Material
 
 | **STEP 5.1** | **STEP 5.2** | **STEP 5.3** |
 | :-------------: | :-------------: |:-------------: |
-| ![LC5.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC5.1.png) | ![LC5.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC5.2.png) | ![LC5.3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC5.3.png) |  |  |  |
+| ![LC5.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC5.1.png) | ![LC5.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC5.2.png) | ![LC5.3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC5.3.png) | 
+Material in den Lasercutter legen. | Ansaugung aktivieren | Restplatz mit Plakaten abdecken. |
 
 ### Z-Axis Calibration
 
 | **STEP 6.1** | **STEP 6.2** ||
 | :-------------: | :-------------: |:-------------: |
-| ![LC6.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.1.png) | ![LC6.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.2.png) | ![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png) |  |  |  |
+| ![LC6.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.1.png) | ![LC6.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.2.png) | ![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png) | 
+Nadel aufsetzen | Tisch vorsichtig nach oben fahren bis die Nadel runterfällt. |  |
 
 | **STEP 4** | **STEP 4.1** ||
 | :-------------: | :-------------: |:-------------: |
