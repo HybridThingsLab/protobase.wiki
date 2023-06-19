@@ -34,21 +34,21 @@ Hang the exhaust air hose out of the window. | Open and fix the door to generate
 | **STEP 4.1** | **STEP 4.2** ||
 | :-------------: | :-------------: |:-------------: |
 | ![LC4.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC4.1.png) | ![LC4.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC4.2.png) | ![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png) | 
-Schlüssel rein, Anschalten | Unten Rechts, “verbinden”. <br> Beide Lämpchen müssen Grün Leuchten. ||
+Get the keys to turn on the lasercutter. | On the bottom right corner of the screen select “connect” <br> Both Green lights must be lit. ||
 
 ### Material
 
 | **STEP 5.1** | **STEP 5.2** | **STEP 5.3** |
 | :-------------: | :-------------: |:-------------: |
 | ![LC5.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC5.1.png) | ![LC5.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC5.2.png) | ![LC5.3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC5.3.png) | 
-Material in den Lasercutter legen. | Ansaugung aktivieren | Restplatz mit Plakaten abdecken. |
+Place your preffered Material inside the lasercutter. | Activate the suction by pressing the fan button. | Cover the leftover space with some poster material. |
 
 ### Z-Axis Calibration
 
 | **STEP 6.1** | **STEP 6.2** ||
 | :-------------: | :-------------: |:-------------: |
 | ![LC6.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.1.png) | ![LC6.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.2.png) | ![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png) | 
-Nadel aufsetzen | Tisch vorsichtig nach oben fahren bis die Nadel runterfällt. |  |
+To Calibrate the z axis, we use a small metall needle which you can find at the lasercuttercontol panel. You have to place the needle with the little screw on the these small metal part standing out on the laser head.  | When you placed the needle you have to move up the table CAREFULLY until the Needle falls down. To do so, use the corresponding buttons in the controll panel (Step 5.2 buttons in the middle).|  |
 
 | **STEP 4** | **STEP 4.1** ||
 | :-------------: | :-------------: |:-------------: |
