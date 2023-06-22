@@ -145,9 +145,9 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 </tr>
 
 <tr>
-<td></td>
-<td></td>
-<td></td>
+<td>ss</td>
+<td>ss</td>
+<td>ss</td>
 </tr>
 
 <tr>
@@ -167,9 +167,9 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 </tr>
 
 <tr>
-<td></td>
-<td></td>
-<td></td>
+<td>ss</td>
+<td>ss</td>
+<td>ss</td>
 </tr>
 
 <tr>
