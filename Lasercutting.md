@@ -102,32 +102,58 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 
 ## Software
 ### Software settings
-| **STEP 7.0** | **STEP 7.1** |**STEP 7.2**|
-| :-------------: | :-------------: |:-------------: |
-| ![LC7.0](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.0.png) |![LC7.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.1.png)|![LC7.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.2.png)|
-
-| **STEP 7.3** | **STEP 7.4** |**STEP 7.5**|
-| :-------------: | :-------------: |:-------------: |
-| ![LC7.3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.3.png) |![LC7.4](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.4.png)|![LC7.5](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.5.png)|
-
-| **STEP 7.6** | **STEP 7.7** ||
-| :-------------: | :-------------: |:-------------: |
-| ![LC7.6](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.6.png) |![LC7.7](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.7.png)|![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png)|
-Switch on Coolingsystem | Wait until the Columns in the display reach the green Area. ||
-
-
-
-
-
-
-
-
 
 <table table-layout="fixed" width="100%">
+
 <tr>
-<th width="33%">STEP </th>
-<th width="33%">STEP </th>
-<th width="33%">STEP </th>
+<th width="33%">STEP 7.0 </th>
+<th width="33%">STEP 7.1 </th>
+<th width="33%">STEP 7.2</th>
+<tr>
+
+<tr>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.0.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.1.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.2.png" alt="Italian Trulli"></td>
+</tr>
+
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td colspan="3" height="40px"></td>
+</tr>
+
+
+<tr>
+<th width="33%">STEP 7.3 </th>
+<th width="33%">STEP 7.4 </th>
+<th width="33%">STEP 7.5</th>
+<tr>
+
+<tr>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.3.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.4.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.5.png" alt="Italian Trulli"></td>
+</tr>
+
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td colspan="3" height="40px"></td>
+</tr>
+
+<tr>
+<th width="33%">STEP 7.6 </th>
+<th width="33%">STEP 7.7 </th>
+<th width="33%"></th>
 <tr>
 
 <tr>
@@ -137,9 +163,9 @@ Switch on Coolingsystem | Wait until the Columns in the display reach the green 
 </tr>
 
 <tr>
-<td>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. </td>
-<td>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet</td>
-<td>ljixejoejxpoxekoxek</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 
 <tr>
