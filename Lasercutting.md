@@ -118,7 +118,11 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 </tr>
 
 <tr>
-<td></td>
+<td><ul>
+<li>Open the file.</li>
+<li>Switch to the vector-view by pressing “strg+I”</li>
+</ul></td>
+
 <td></td>
 <td></td>
 </tr>
