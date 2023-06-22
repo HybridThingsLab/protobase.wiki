@@ -130,8 +130,10 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 <tr>
 <td colspan="3" height="40px"></td>
 </tr>
+</table>
 
 
+<table table-layout="fixed" width="100%">
 <tr>
 <th width="33%"> STEP 7.3 </th>
 <th width="33%"> STEP 7.4 </th>
@@ -153,7 +155,9 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 <tr>
 <td colspan="3" height="40px"></td>
 </tr>
+</table>
 
+<table table-layout="fixed" width="100%">
 <tr>
 <th width="33%">STEP 7.6 </th>
 <th width="33%">STEP 7.7 </th>
