@@ -79,7 +79,7 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 <tr>
 <th width="33%">STEP 6.1 </th>
 <th width="33%">STEP 6.2 </th>
-<th width="33%">STEP 6.3</th>
+<th width="33%"></th>
 <tr>
 
 <tr>
