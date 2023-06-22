@@ -2,12 +2,23 @@ We do Lasercutting for you.
 
 If you want to build a Prototype which includes electronic Parts it's convenient to get yourself a case so that the components will be protected from outer impacts. Moreover for aesthetic reasons. Your Prototype will just look better coming in a proper case.
 
+# Preparation
+
+
+
+## Material
+
+| MDF 3mm | ... | ... |
+| :-------------: | :-------------: | :-------------: |
+|Our Standartmaterial | ... | ... |
+
+## Vector file
 What you need to know about preparing files for the cutting watch the video below:
 
 https://github.com/HybridThingsLab/protobase/assets/64483226/514efc8c-afb5-4ce2-80d1-ac598fdfc111
 
 # Lasercutting Tutorial
-## Preparation
+## Preparing the Cutter
 ### Coolingsystem
 
 | **STEP 1.1** | **STEP 1.2** |  |
@@ -45,15 +56,22 @@ Place your preffered Material inside the lasercutter. | Activate the suction by 
 
 ### Z-Axis Calibration
 
-| **STEP 6.1** | **STEP 6.2** ||
+| **STEP 6.1** | **STEP 6.2** |**-**|
 | :-------------: | :-------------: |:-------------: |
-| ![LC6.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.1.png) | ![LC6.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.2.png) | ![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png) | 
+| ![LC6.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.1.png) | ![LC6.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.2.png) |![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png) | 
 To Calibrate the z axis, we use a small metall needle which you can find at the lasercuttercontol panel. You have to place the needle with the little screw on the these small metal part standing out on the laser head.  | When you placed the needle you have to move up the table CAREFULLY until the Needle falls down. To do so, use the corresponding buttons in the controll panel (Step 5.2 buttons in the middle).|  |
 
-| **STEP 4** | **STEP 4.1** ||
+## Software
+### Software settings
+| **STEP 7.0** | **STEP 7.1** |**STEP 7.2**|
 | :-------------: | :-------------: |:-------------: |
-|  |  |  |  |  |  |
+| ![LC7.0](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.0.png) |![LC7.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.1.png)|![LC7.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.2.png)|
 
-| **STEP 4** | **STEP 4.1** ||
+| **STEP 7.3** | **STEP 7.4** |**STEP 7.5**|
 | :-------------: | :-------------: |:-------------: |
-|  |  |  |  |  |  |
+| ![LC7.3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.3.png) |![LC7.4](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.4.png)|![LC7.5](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.5.png)|
+
+| **STEP 7.6** | **STEP 7.7** |** **|
+| :-------------: | :-------------: |:-------------: |
+| ![LC7.6](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.6.png) |![LC7.7](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.7.png)|![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png)|
+
