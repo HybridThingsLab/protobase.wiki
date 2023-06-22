@@ -49,17 +49,55 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 
 ### Material
 
-| **STEP 5.1** | **STEP 5.2** | **STEP 5.3** |
-| :-------------: | :-------------: |:-------------: |
-| ![LC5.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC5.1.png) | ![LC5.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC5.2.png) | ![LC5.3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC5.3.png) | 
-Place your preffered Material inside the lasercutter. | Activate the suction by pressing the fan button. | Cover the leftover space with some poster material. |
+<table table-layout="fixed" width="100%">
+<tr>
+<th width="33%">STEP 5.1 </th>
+<th width="33%">STEP 5.2 </th>
+<th width="33%">STEP 5.3</th>
+<tr>
+
+<tr>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC5.1.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC5.2.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC5.3.png" alt="Italian Trulli"></td>
+</tr>
+
+<tr>
+<td>Place your preffered Material inside the lasercutter.</td> 
+<td>Activate the suction by pressing the fan button. </td>
+<td>Cover the leftover space with some poster material. </td>
+</tr>
+
+<tr>
+<td colspan="3" height="40px"></td>
+</tr>
+</table>
 
 ### Z-Axis Calibration
 
-| **STEP 6.1** | **STEP 6.2** |**-**|
-| :-------------: | :-------------: |:-------------: |
-| ![LC6.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.1.png) | ![LC6.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.2.png) |![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png)|
-To Calibrate the z axis, we use a small metall needle <br>which you can find at the lasercuttercontol panel.<br>You have to place the needle with the little screw on the <br> small metal part standing out on the laser head. | When you placed the needle <br> you have to move up the table CAREFULLY until the Needle falls down. <br>To do so, use the corresponding buttons in the controll panel <br> (Step 5.2 buttons in the middle).||
+<table table-layout="fixed" width="100%">
+<tr>
+<th width="33%">STEP 6.1 </th>
+<th width="33%">STEP 6.2 </th>
+<th width="33%">STEP 6.3</th>
+<tr>
+
+<tr>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.1.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.2.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png" alt="Italian Trulli"></td>
+</tr>
+
+<tr>
+<td>To Calibrate the z axis, we use a small metall needle which you can find at the lasercuttercontol panel.<br><br>You have to place the needle with the little screw on the small metal part standing out on the laser head.</td> 
+<td>When you have placed the needle you have to move up the table CAREFULLY until the Needle falls down. <br><br>To do so, use the corresponding buttons in the controll panel <br> (Step 5.2 buttons in the middle).</td>
+<td></td>
+</tr>
+
+<tr>
+<td colspan="3" height="40px"></td>
+</tr>
+</table>
 
 
 ## Software
@@ -76,6 +114,11 @@ To Calibrate the z axis, we use a small metall needle <br>which you can find at 
 | :-------------: | :-------------: |:-------------: |
 | ![LC7.6](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.6.png) |![LC7.7](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.7.png)|![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png)|
 Switch on Coolingsystem | Wait until the Columns in the display reach the green Area. ||
+
+
+
+
+
 
 
 
