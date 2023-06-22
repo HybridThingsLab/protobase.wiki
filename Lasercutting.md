@@ -58,8 +58,9 @@ Place your preffered Material inside the lasercutter. | Activate the suction by 
 
 | **STEP 6.1** | **STEP 6.2** |**-**|
 | :-------------: | :-------------: |:-------------: |
-| ![LC6.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.1.png) | ![LC6.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.2.png) |![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png) | 
-To Calibrate the z axis, we use a small metall needle which you can find at the lasercuttercontol panel. You have to place the needle with the little screw on the these small metal part standing out on the laser head.  | When you placed the needle you have to move up the table CAREFULLY until the Needle falls down. To do so, use the corresponding buttons in the controll panel (Step 5.2 buttons in the middle).|  |
+| ![LC6.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.1.png) | ![LC6.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.2.png) |![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png)|
+To Calibrate the z axis, we use a small metall needle <br>which you can find at the lasercuttercontol panel.<br>You have to place the needle with the little screw on the <br> small metal part standing out on the laser head. | When you placed the needle <br> you have to move up the table CAREFULLY until the Needle falls down. <br>To do so, use the corresponding buttons in the controll panel <br> (Step 5.2 buttons in the middle).||
+
 
 ## Software
 ### Software settings
@@ -71,7 +72,8 @@ To Calibrate the z axis, we use a small metall needle which you can find at the 
 | :-------------: | :-------------: |:-------------: |
 | ![LC7.3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.3.png) |![LC7.4](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.4.png)|![LC7.5](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.5.png)|
 
-| **STEP 7.6** | **STEP 7.7** |** **|
+| **STEP 7.6** | **STEP 7.7** ||
 | :-------------: | :-------------: |:-------------: |
 | ![LC7.6](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.6.png) |![LC7.7](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.7.png)|![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png)|
+Switch on Coolingsystem | Wait until the Columns in the display reach the green Area. ||
 
