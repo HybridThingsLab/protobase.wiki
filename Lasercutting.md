@@ -77,3 +77,31 @@ To Calibrate the z axis, we use a small metall needle <br>which you can find at 
 | ![LC7.6](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.6.png) |![LC7.7](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.7.png)|![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png)|
 Switch on Coolingsystem | Wait until the Columns in the display reach the green Area. ||
 
+
+
+
+<table table-layout="fixed" width="100%">
+<tr>
+<th width="33%">STEP </th>
+<th width="33%">STEP </th>
+<th width="33%">STEP </th>
+<tr>
+
+<tr>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.6.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.7.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png" alt="Italian Trulli"></td>
+</tr>
+
+<tr>
+<td>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. </td>
+<td>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet</td>
+<td>ljixejoejxpoxekoxek</td>
+</tr>
+
+<tr>
+<td colspan="3" height="40px"></td>
+</tr>
+</table>
+
+
