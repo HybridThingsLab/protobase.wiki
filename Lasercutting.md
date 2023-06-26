@@ -181,4 +181,86 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 </tr>
 </table>
 
+## While Cutting
+
+### Precautions
+
+<table table-layout="fixed" width="100%">
+
+<tr>
+<th width="33%">STEP 7.0 </th>
+<th width="33%">STEP 7.1 </th>
+<th width="33%">STEP 7.2</th>
+<tr>
+
+<tr>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.0.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.1.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.2.png" alt="Italian Trulli"></td>
+</tr>
+
+<tr>
+<td>During the cutting process you need to stay at the machine!</td>
+<td>Take care that no offcuts are set up and block the laser head!</td>
+<td><ul>
+<li>Otherwise:</li>
+<li>Press pause.</li>
+<li>Open the cutter & remove part.</li>
+<li>Close</li>
+</ul></td>
+</tr>
+
+<tr>
+<td colspan="3" height="40px"></td>
+</tr>
+</table>
+
+
+<table table-layout="fixed" width="100%">
+<tr>
+<th width="33%"> STEP 7.3 </th>
+<th width="33%"> STEP 7.4 </th>
+<th width="33%"> STEP 7.5 </th>
+<tr>
+
+<tr>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.3.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.4.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.5.png" alt="Italian Trulli"></td>
+</tr>
+
+<tr>
+<td>ss</td>
+<td>ss</td>
+<td>ss</td>
+</tr>
+
+<tr>
+<td colspan="3" height="40px"></td>
+</tr>
+</table>
+
+<table table-layout="fixed" width="100%">
+<tr>
+<th width="33%">STEP 7.6 </th>
+<th width="33%">STEP 7.7 </th>
+<th width="33%"></th>
+<tr>
+
+<tr>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.6.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.7.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png" alt="Italian Trulli"></td>
+</tr>
+
+<tr>
+<td>ss</td>
+<td>ss</td>
+<td>ss</td>
+</tr>
+
+<tr>
+<td colspan="3" height="40px"></td>
+</tr>
+</table>
 
