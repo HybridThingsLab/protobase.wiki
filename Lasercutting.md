@@ -123,8 +123,11 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 <li>Switch to the vector-view by pressing “strg+I”</li>
 </ul></td>
 
-<td></td>
-<td></td>
+<td>On the vectorspace press the right mouse button and choose “Vektorsortierung” to sort the vectors.</td>
+<td><ul>
+<li>In the Drop-Down-Menu go to <b>“HS-Augsburg”</b></li>
+<li>Next to it choose your preferred Material.</li>
+</ul></td>
 </tr>
 
 <tr>
@@ -147,9 +150,15 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 </tr>
 
 <tr>
-<td>ss</td>
-<td>ss</td>
-<td>ss</td>
+<td><ul>
+<li>Move the laserhead in to the <b>upper left corner</b> by using the arrow contol in the user panel (Step 7.4)</li>
+<li>Take care that the <b>laser point</b> is just on the inside of the cutting material.</li>
+</ul></td>
+<td>Move the laserhead across the diagonal to the <b>lower right corner</b>.</td>
+<td><ul>
+<li>Inside Job-Control check whether all vector shapes are <b>in between</b> these corners.</li>
+<li>The <b>cross </b>inside the software symbolizes the laserhead's position.</li>
+</ul></td>
 </tr>
 
 <tr>
