@@ -89,8 +89,16 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 </tr>
 
 <tr>
-<td>To Calibrate the z axis, we use a small metall needle which you can find at the lasercuttercontol panel.<br><br>You have to place the needle with the little screw on the small metal part standing out on the laser head.</td> 
-<td>When you have placed the needle you have to move up the table CAREFULLY until the Needle falls down. <br><br>To do so, use the corresponding buttons in the controll panel <br> (Step 5.2 buttons in the middle).</td>
+<td><ul>
+<li>To <b>calibrate the z axis</b>, we use a small metal needle which you can find at the contol panel.</li>
+<li>Place the needle with the little screw on the small metal part standing out on the laser head.</li>
+</ul></td>
+
+<td><ul>
+<li>After placing the needle, move up the table <b>CAREFULLY</b> until the Needle falls down.</li>
+<li>To do so, use the corresponding buttons in the controll panel <br> <I>(Step 5.2 buttons in the middle).</I></li>
+</ul></td>
+
 <td></td>
 </tr>
 
