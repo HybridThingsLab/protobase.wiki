@@ -154,7 +154,9 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 <li>Move the laserhead in to the <b>upper left corner</b> by using the arrow contol in the user panel (Step 7.4)</li>
 <li>Take care that the <b>laser point</b> is just on the inside of the cutting material.</li>
 </ul></td>
+
 <td>Move the laserhead across the diagonal to the <b>lower right corner</b>.</td>
+
 <td><ul>
 <li>Inside Job-Control check whether all vector shapes are <b>in between</b> these corners.</li>
 <li>The <b>cross </b>inside the software symbolizes the laserhead's position.</li>
@@ -180,9 +182,9 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 </tr>
 
 <tr>
-<td>ss</td>
-<td>ss</td>
-<td>ss</td>
+<td>The <b>pressure display</b> in the user panel must be at 2 bar.</td>
+<td>Start laser cutting</td>
+<td></td>
 </tr>
 
 <tr>
