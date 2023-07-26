@@ -18,7 +18,7 @@ What you need to know about preparing files for the cutting watch the video belo
 https://github.com/HybridThingsLab/protobase/assets/64483226/514efc8c-afb5-4ce2-80d1-ac598fdfc111
 
 # Lasercutting Tutorial
-## Preparing the Cutter
+## 1 Preparing the Cutter
 ### Coolingsystem
 
 | **STEP 1.1** | **STEP 1.2** |  |
@@ -108,7 +108,7 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 </table>
 
 
-## Software
+## 2 Software
 ### Software settings
 
 <table table-layout="fixed" width="100%">
@@ -200,7 +200,7 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 </tr>
 </table>
 
-## While Cutting
+## 3 While Cutting
 
 ### Precautions
 
