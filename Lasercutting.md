@@ -220,7 +220,7 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 
 <tr>
 <td>During the cutting process you need to stay at the machine!</td>
-<td>Take care that no offcuts are set up and block the laser head!</td>
+<td>Don't look into the Laser!</td>
 <td><ul>
 <li>Otherwise:</li>
 <li>Press pause.</li>
@@ -245,13 +245,13 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 <tr>
 <td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.3.png" alt="Italian Trulli"></td>
 <td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.4.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.5.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.6.png" alt="Italian Trulli"></td>
 </tr>
 
 <tr>
 <td>ss</td>
 <td>ss</td>
-<td>ss</td>
+<td>Initiate measures in case of fire!</td>
 </tr>
 
 <tr>
