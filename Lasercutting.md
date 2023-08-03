@@ -277,9 +277,19 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 </tr>
 
 <tr>
-<td>ss</td>
-<td>ss</td>
-<td>ss</td>
+<td><ul>
+<li>Move the laser aside by using the arrows in the Panel.</li>
+</ul></td>
+
+<td><ul>
+<li><b>DON'T</b> open the cover before the <b>"beep-sound"</b>.</li>
+<li>This time is needed to exhaust the toxic fumes generated during the cutting process.</li>
+</ul></td>
+
+<td><ul>
+<li>Remove cut elements.</li>
+<li>Clean up templates.</li>
+</ul></td>
 </tr>
 
 <tr>
