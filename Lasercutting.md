@@ -282,8 +282,8 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 </ul></td>
 
 <td><ul>
-<li><b>DON'T</b> open the cover before the <b>"beep-sound"</b>.</li>
-<li>This time is needed to exhaust the toxic fumes generated during the cutting process.</li>
+<li><b>Don't open the cover before the "beep-sound"</b>.</li>
+<li>This time is needed to exhaust the <b>toxic fumes</b> generated during the cutting process.</li>
 </ul></td>
 
 <td><ul>
