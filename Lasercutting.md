@@ -285,5 +285,52 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 <tr>
 <td colspan="3" height="40px"></td>
 </tr>
+
+<tr>
+<th width="33%"> STEP 9.4 </th>
+<th width="33%"> STEP 9.5 </th>
+<th width="33%"></th>
+<tr>
+
+<tr>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.4.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.5.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png" alt="Italian Trulli"></td>
+</tr>
+
+<tr>
+<td>ss</td>
+<td>ss</td>
+<td></td>
+</tr>
+
+<tr>
+<td colspan="3" height="40px"></td>
+</tr>
+
+<tr>
+<th width="33%"> STEP 9.6 </th>
+<th width="33%"> STEP 9.7 </th>
+<th width="33%"> STEP 9.8 </th>
+<tr>
+
+<tr>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.6.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.7.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.8.png" alt="Italian Trulli"></td>
+</tr>
+
+<tr>
+<td>ss</td>
+<td>ss</td>
+<td></td>
+</tr>
+
+<tr>
+<td colspan="3" height="40px"></td>
+</tr>
+
 </table>
+
+
 
