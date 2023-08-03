@@ -259,17 +259,21 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 </tr>
 </table>
 
+## 4 After Cutting
+
+### Precautions
+
 <table table-layout="fixed" width="100%">
 <tr>
-<th width="33%">STEP 7.6 </th>
-<th width="33%">STEP 7.7 </th>
-<th width="33%"></th>
+<th width="33%">STEP 9.1 </th>
+<th width="33%">STEP 9.2 </th>
+<th width="33%">STEP 9.3</th>
 <tr>
 
 <tr>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.6.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.7.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.1.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.2.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.3.png" alt="Italian Trulli"></td>
 </tr>
 
 <tr>
