@@ -207,9 +207,9 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 <table table-layout="fixed" width="100%">
 
 <tr>
-<th width="33%">STEP 7.0 </th>
-<th width="33%">STEP 7.1 </th>
-<th width="33%">STEP 7.2</th>
+<th width="33%">PART 1</th>
+<th width="33%">PART 2</th>
+<th width="33%">PART 3</th>
 <tr>
 
 <tr>
@@ -220,12 +220,12 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 
 <tr>
 <td>During the cutting process you need to stay at the machine!</td>
-<td>Don't look into the Laser!</td>
-<td><ul>
-<li>Otherwise:</li>
-<li>Press pause.</li>
-<li>Open the cutter & remove part.</li>
-<li>Close</li>
+<td>Don't look into the Laser to prevent damage to the Eyes!</td>
+<td>
+If you need to open the lasercutter by any reason.
+<ul>
+<li>Make sure you keep the cover shut until the beep sound is occuring.</li>
+<li>This time will be needed to suck out all the toxic fumes.</li>
 </ul></td>
 </tr>
 
@@ -309,8 +309,15 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 </tr>
 
 <tr>
-<td>ss</td>
-<td>ss</td>
+<td><ul>
+<li>Wait until the <b>ventilation switches off</b>.</li>
+<li>Afterwards close its <b>valve</b>.</li>
+</ul></td>
+
+<td><ul>
+<li>Close the right outter valve of the <b>compressor</b>.</li>
+<li>Afterwards, <b>switch off</b> the compressor</li>
+</ul></td>
 <td></td>
 </tr>
 
@@ -331,9 +338,19 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 </tr>
 
 <tr>
-<td>ss</td>
-<td>ss</td>
-<td></td>
+<td><ul>
+<li>Switch of the cooling system.</li>
+</ul></td>
+
+<td><ul>
+<li>Turn off the lasercutter by pulling out the keys</li>
+<li>Stow the keys in the safe.</li>
+</ul></td>
+
+<td><ul>
+<li>Pull in the air hose and close the window.</li>
+</ul></td>
+
 </tr>
 
 <tr>
