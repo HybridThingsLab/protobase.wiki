@@ -214,20 +214,20 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 
 <tr>
 <td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.0.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.1.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.2.png" alt="Italian Trulli"></td>
 <td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.3.png" alt="Italian Trulli"></td>
 </tr>
 
 <tr>
-<td>During the cutting process you need to stay at the machine!</td>
+<td>During the cutting process you need to <b>stay at the machine!</b></td>
 
-<td>Don't look into the Laser to prevent damage to the Eyes!</td>
+<td><b>Don't look into the Laser </b>to prevent damage to the Eyes!</td>
 
 <td>
-If you need to open the lasercutter by any reason.
+If you need to <b>open the laser-cutter </b>by any reason.
 <ul>
-<li>Make sure you keep the cover shut until the beep sound is occuring.</li>
-<li>This time will be needed to suck out all the toxic fumes.</li>
+<li>Make sure you keep the cover shut until the <b>beep sound</b> is occuring.</li>
+<li>This time will be needed to suck out all the <b>toxic fumes</b>.</li>
 </ul></td>
 
 </tr>
@@ -252,11 +252,11 @@ If you need to open the lasercutter by any reason.
 </tr>
 
 <tr>
-<td>Make sure that no offcuts are set up and block the laser head. <br>
-If this happens anyway:
+<td>Make sure that no <b>offcuts</b> are set up and block the laser head. <br><br>
+<u>If this happens Anyway</u>:
 <ul>
-<li>Make sure you keep the cover shut until the beep sound is occuring.</li>
-<li>This time will be needed to suck out all the toxic fumes.</li>
+<li>Make sure you keep the cover shut until the <b>beep sound</b> is occuring.</li>
+<li><b>Remove offcut </b> and continue the cutting.</li>
 </ul></td>
 
 <td>Initiate measures in case of fire!</td>
