@@ -237,9 +237,9 @@ If you need to open the lasercutter by any reason.
 
 <table table-layout="fixed" width="100%">
 <tr>
-<th width="33%"> STEP 7.3 </th>
-<th width="33%"> STEP 7.4 </th>
-<th width="33%"> STEP 7.5 </th>
+<th width="33%"> PART 4 </th>
+<th width="33%"> PART 5 </th>
+<th width="33%"> </th>
 <tr>
 
 <tr>
@@ -249,9 +249,16 @@ If you need to open the lasercutter by any reason.
 </tr>
 
 <tr>
-<td>ss</td>
-<td>ss</td>
+<td>Make sure that no offcuts are set up and block the laser head. <br>
+If this happens anyway:
+<ul>
+<li>Make sure you keep the cover shut until the beep sound is occuring.</li>
+<li>This time will be needed to suck out all the toxic fumes.</li>
+</ul></td>
+
 <td>Initiate measures in case of fire!</td>
+
+<td> </td>
 </tr>
 
 <tr>
@@ -261,7 +268,7 @@ If you need to open the lasercutter by any reason.
 
 ## 4 After Cutting
 
-### Precautions
+### Cleaning up
 
 <table table-layout="fixed" width="100%">
 <tr>
