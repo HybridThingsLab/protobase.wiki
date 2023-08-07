@@ -215,18 +215,21 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 <tr>
 <td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.0.png" alt="Italian Trulli"></td>
 <td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.1.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.2.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.3.png" alt="Italian Trulli"></td>
 </tr>
 
 <tr>
 <td>During the cutting process you need to stay at the machine!</td>
+
 <td>Don't look into the Laser to prevent damage to the Eyes!</td>
+
 <td>
 If you need to open the lasercutter by any reason.
 <ul>
 <li>Make sure you keep the cover shut until the beep sound is occuring.</li>
 <li>This time will be needed to suck out all the toxic fumes.</li>
 </ul></td>
+
 </tr>
 
 <tr>
@@ -244,8 +247,8 @@ If you need to open the lasercutter by any reason.
 
 <tr>
 <td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.3.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.4.png" alt="Italian Trulli"></td>
 <td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.6.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder" alt="Italian Trulli"></td>
 </tr>
 
 <tr>
