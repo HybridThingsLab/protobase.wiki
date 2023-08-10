@@ -19,18 +19,40 @@ https://github.com/HybridThingsLab/protobase/assets/64483226/514efc8c-afb5-4ce2-
 
 
 
+<h1> Boxes.py</h1>
 <div width="100%" display="inline">
 <img height="100px" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy1.png" alt="Boxes Py Font">
 <img height="100px" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy2.png" alt="Boxes Py Logo">
 </div>
-
-<h1> Boxes.py</h1>
 Boxes.py is an Open-Source box generator written in Python. It features both finished parametrized generators as well as a Python API for writing your own.
 
-There are many shapes of different Boxes already available probably including the box you are looking for.
-<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy3.png" alt="Boxes Py Logo">
+<br>
 
-It's super easy.   
+
+<h2>It's super easy.</h2>
+There are many shapes of different Boxes already available probably including the box you are looking for.
+
+<table table-layout="fixed" width="100%">
+<tr>
+<th width="50%">Choose your Box </th>
+<th width="50%">Parameters</th>
+<tr>
+
+<tr>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy3.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC5.2.png" alt="Italian Trulli"></td>
+</tr>
+
+<tr>
+<td>Place your preffered Material inside the lasercutter.</td> 
+<td>Activate the suction by pressing the fan button. </td>
+</tr>
+
+<tr>
+<td colspan="3" height="40px"></td>
+</tr>
+</table>
+  
 
 
 
