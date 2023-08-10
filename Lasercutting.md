@@ -17,6 +17,9 @@ What you need to know about preparing files for the cutting watch the video belo
 
 https://github.com/HybridThingsLab/protobase/assets/64483226/514efc8c-afb5-4ce2-80d1-ac598fdfc111
 
+
+## Boxes.py
+
 # Lasercutting Tutorial
 ## 1 Preparing the Cutter
 ### Coolingsystem
