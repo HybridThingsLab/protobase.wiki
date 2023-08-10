@@ -18,7 +18,26 @@ What you need to know about preparing files for the cutting watch the video belo
 https://github.com/HybridThingsLab/protobase/assets/64483226/514efc8c-afb5-4ce2-80d1-ac598fdfc111
 
 
-## Boxes.py
+# BOXES.PY
+
+<div width="100%" display="inline" background-color="coral">
+<img height="100px" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy1.png" alt="Boxes Py Font">
+<img height="100px" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy2.png" alt="Boxes Py Logo">
+</div>
+<p style="color:red;">This is a paragraph.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # Lasercutting Tutorial
 ## 1 Preparing the Cutter
