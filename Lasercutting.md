@@ -39,13 +39,13 @@ There are many shapes of different Boxes already available probably including th
 <tr>
 
 <tr>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy3.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC5.2.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy3.png" alt="StartPage"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy4.png" alt="Parameters"></td>
 </tr>
 
 <tr>
-<td>Place your preffered Material inside the lasercutter.</td> 
-<td>Activate the suction by pressing the fan button. </td>
+<td>There are many different styles of Boxes available. Just scroll through the List of already programmed Boxes or simply create your own template. By Clicking on one of the Boxes you will get to a Page which shows a lot of Parameters </td> 
+<td>Here you have all the necessary Parameters to define the chosen box-style exactly to your personal needs. </td>
 </tr>
 
 <tr>
