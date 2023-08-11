@@ -23,8 +23,8 @@ https://github.com/HybridThingsLab/protobase/assets/64483226/514efc8c-afb5-4ce2-
 <div width="100%" display="inline">
 <a href="https://www.festi.info/boxes.py/?language=en">
 <img height="100px" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy1.png" alt="Boxes Py Font">
-</a>
 <img height="100px" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy2.png" alt="Boxes Py Logo">
+</a>
 </div>
 
 Essential for laser cutting is a vector file in which the cutting edges are drawn. 
