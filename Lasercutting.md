@@ -8,9 +8,37 @@ If you want to build a Prototype which includes electronic Parts it's convenient
 
 ## Material
 
-| MDF 3mm | ... | ... |
-| :-------------: | :-------------: | :-------------: |
-|Our Standartmaterial | ... | ... |
+Important for the Material:
+* The **material size** must not exceed the value <u>70cm x 120cm</u>
+
+<table table-layout="fixed" width="100%">
+<tr>
+<th width="33%">MDF 3mm </th>
+<th width="33%"></th>
+<th width="33%"></th>
+</tr>
+
+<tr>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Material_mdf.jpg" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png" alt="Italian Trulli"></td>
+</tr>
+
+<tr>
+<td> Our Standartmaterial
+<ul>
+<li></li>
+<li></li>
+</ul>
+</td>
+
+<td></td>
+
+<td></td>
+</tr>
+
+</table>
+
 
 ## Vector file
 What you need to know about preparing files for the cutting watch the video below:
@@ -84,31 +112,97 @@ There are many different styles of Boxes available.
 ## 1 Preparing the Cutter
 ### Coolingsystem
 
-| **STEP 1.1** | **STEP 1.2** |  |
-| :-------------: | :-------------: | :-------------: |
-| ![LC1.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.1.png) | ![LC1.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.2.png) | ![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png) |
-Switch on Coolingsystem | Wait until the Columns in the display reach the green Area. | |
+<table table-layout="fixed" width="100%">
+
+<tr>
+<th width="33%">STEP 1.1 </th>
+<th width="33%">STEP 1.2 </th>
+<th width="33%"></th>
+<tr>
+
+<tr>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.1.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.2.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png" alt="Italian Trulli"></td>
+</tr>
+
+<tr>
+<td>Switch on Coolingsystem</td>
+<td>Wait until the Columns in the display reach the green Area.</td>
+<td></td>
+</tr>
+
+</table>
+
 
 ### Compressor
 
-| **STEP 2.1** | **STEP 2.2** | **STEP 2.3** |
-| :-------------: | :-------------: | :-------------: |
-| ![LC2.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.1.png) | ![LC2.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.2.png) | ![LC2.3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.3.png) | 
-Switch on compressor | Turn all ventiles in to horizontal position. | Operate the Lever behind the coolingsystem |
+<table table-layout="fixed" width="100%">
+<tr>
+<th width="33%">STEP 2.1 </th>
+<th width="33%">STEP 2.2 </th>
+<th width="33%">STEP 2.3 </th>
+<tr>
+
+<tr>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.1.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.2.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.3.png" alt="Italian Trulli"></td>
+</tr>
+
+<tr>
+<td>Switch on compressor</td>
+<td>Turn all ventiles in to horizontal position.</td>
+<td>Operate the Lever behind the coolingsystem</td>
+</tr>
+</table>
 
 ### Exhaust air management
 
-| **STEP 3.1** | **STEP 3.2** ||
-| :-------------: | :-------------: |:-------------: |
-| ![LC3.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC3.1.png) | ![LC3.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC3.2.png) | ![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png) | 
-Hang the exhaust air hose out of the window. | Open and fix the door to generate a Draught ||
+<table table-layout="fixed" width="100%">
+<tr>
+<th width="33%">STEP 3.1 </th>
+<th width="33%">STEP 3.2 </th>
+<th width="33%"></th>
+<tr>
+
+<tr>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC3.1.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC3.2.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png" alt="Italian Trulli"></td>
+</tr>
+
+<tr>
+<td>Hang the exhaust air hose out of the window.</td>
+<td>Open and fix the door to generate a Draught</td>
+<td></td>
+</tr>
+</table>
 
 ### Lasercutter
 
-| **STEP 4.1** | **STEP 4.2** ||
-| :-------------: | :-------------: |:-------------: |
-| ![LC4.1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC4.1.png) | ![LC4.2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC4.2.png) | ![Placeholder](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png) | 
-Get the keys to turn on the lasercutter. | On the bottom right corner of the screen select “connect” <br> Both Green lights must be lit. ||
+<table table-layout="fixed" width="100%">
+<tr>
+<th width="33%">STEP 4.1 </th>
+<th width="33%">STEP 4.2 </th>
+<th width="33%"></th>
+<tr>
+
+<tr>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC4.1.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC4.2.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png" alt="Italian Trulli"></td>
+</tr>
+
+<tr>
+<td>Get the keys to turn on the lasercutter.</td>
+<td><ul>
+<li>On the bottom right corner of the screen select <b>“connect”.</b></li>
+<li> Both <b>Green lights</b> must be lit.</li>
+</ul></td>
+<td></td>
+</tr>
+</table>
 
 ### Material
 
@@ -143,7 +237,7 @@ Get the keys to turn on the lasercutter. | On the bottom right corner of the scr
 <th width="33%">STEP 6.1 </th>
 <th width="33%">STEP 6.2 </th>
 <th width="33%"></th>
-<tr>
+</tr>
 
 <tr>
 <td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.1.png" alt="Italian Trulli"></td>
