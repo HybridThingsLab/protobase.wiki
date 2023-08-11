@@ -56,13 +56,11 @@ There are many different styles of Boxes available.
 
 <td><ul>
 <li>Set the Parameters how you need them to be for your Project</li>
+<li><b>Important:</b> set the burn-correction = 0 </li>
 <li>Next, click on the <b>Download</b> button and you will find a .svg file in your download folder</li>
 </ul></td>
 </tr>
 
-<tr>
-<td colspan="3" height="40px"></td>
-</tr>
 </table>
   
 
