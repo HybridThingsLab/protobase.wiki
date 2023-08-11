@@ -24,10 +24,13 @@ https://github.com/HybridThingsLab/protobase/assets/64483226/514efc8c-afb5-4ce2-
 <img height="100px" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy1.png" alt="Boxes Py Font">
 <img height="100px" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy2.png" alt="Boxes Py Logo">
 </div>
-Boxes.py is an Open-Source box generator written in Python. It features both finished parametrized generators as well as a Python API for writing your own.
 
-<br>
+Essential for laser cutting is a vector file in which the cutting edges are drawn. 
 
+Boxes.py is an internet application that provides you with exactly these vector files for a wide range of **standard boxes**.  
+The **box dimensions**, such as height, width and depth are customizable.
+
+The Open-Source box generator is written in Python. It features both finished parametrized generators as well as a Python API for writing your own.
 
 <h2>It's super easy.</h2>
 There are many shapes of different Boxes already available probably including the box you are looking for.
@@ -44,8 +47,17 @@ There are many shapes of different Boxes already available probably including th
 </tr>
 
 <tr>
-<td>There are many different styles of Boxes available. Just scroll through the List of already programmed Boxes or simply create your own template. By Clicking on one of the Boxes you will get to a Page which shows a lot of Parameters </td> 
-<td>Here you have all the necessary Parameters to define the chosen box-style exactly to your personal needs. </td>
+<td>
+There are many different styles of Boxes available.
+<ul>
+<li>Just scroll through the List of already programmed Boxes and choose one or simply create your own template.</li>
+<li>By Clicking on one of the Boxes you will get to the page in which you can customize the boxes parameters</li>
+</ul></td>
+
+<td><ul>
+<li>Set the Parameters how you need them to be for your Project</li>
+<li>Next, click on the <b>Download</b> button and you will find a .svg file in your download folder</li>
+</ul></td>
 </tr>
 
 <tr>
