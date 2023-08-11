@@ -370,7 +370,7 @@ There are many different styles of Boxes available.
 <tr>
 
 <tr>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.0.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.1.png" alt="Italian Trulli"></td>
 <td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.2.png" alt="Italian Trulli"></td>
 <td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.3.png" alt="Italian Trulli"></td>
 </tr>
