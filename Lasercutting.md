@@ -20,7 +20,7 @@ https://github.com/HybridThingsLab/protobase/assets/64483226/514efc8c-afb5-4ce2-
 
 
 <h1> Boxes.py</h1>
-<div width="100%" display="inline">
+<div width="100%" align="left">
 <a href="https://www.festi.info/boxes.py/?language=en">
 <img height="100px" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy1.png" alt="Boxes Py Font">
 <img height="100px" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy2.png" alt="Boxes Py Logo">
