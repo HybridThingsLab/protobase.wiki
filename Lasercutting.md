@@ -60,6 +60,13 @@ For other Materials send us an Email or visit us in the Prototyping Lab.
 
 
 ## Vector file
+Lasercutting works with a cutting-Map containing all the shapes to be cut or engraved. .  
+This Map is a **vector file (.svg).**
+
+This means that **CUTTING MAPS** can be created in any **vector-based graphic software**.
++ e.g. Illustrator, Inkscape, ...
+
+
 What you need to know about preparing files for the cutting watch the video below:
 
 https://github.com/HybridThingsLab/protobase/assets/64483226/514efc8c-afb5-4ce2-80d1-ac598fdfc111
