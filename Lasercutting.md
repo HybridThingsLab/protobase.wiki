@@ -26,9 +26,10 @@ Important for the Material:
 
 <tr>
 <td> Our Standartmaterial
-<ul>
-<li></li>
-<li></li>
+<ul><li>Its super light and thin. </li></ul>
+Perfect for <b>BOXES</b> or <b>FACINGS</b> of Prototyps.
+<ul><li>Anywhere you would use cardboard to cover a prototype. MDF is super sturdy and makes your prototype look more premium.</li></ul>
+
 </ul>
 </td>
 
@@ -37,7 +38,25 @@ Important for the Material:
 <td></td>
 </tr>
 
+<tr>
+<th colspan="3" align="left" >Where can I get those Materials?</th>
+</tr>
+
+<tr>
+<td> <a href="https://www.mahler.de/Standorte/Augsburg"> Mahler Göggingen </a><br>
+Gögginger Str. 13A<br>
+86159 Augsburg<br>
+</ul>
+</td>
+<td></td>
+<td></td>
+</tr>
+
+
 </table>
+
+For other Materials send us an Email or visit us in the Prototyping Lab.
+
 
 
 ## Vector file
