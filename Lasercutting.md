@@ -66,6 +66,63 @@ This Map is a **vector file (.svg).**
 This means that **CUTTING MAPS** can be created in any **vector-based graphic software**.
 + e.g. Illustrator, Inkscape, ...
 
+<table table-layout="fixed" width="100%">
+<tr>
+<th  colspan="3"> 1 Colormode</th>
+</tr>
+
+<tr>
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/VF1.1.png"></td>
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/VF1.2.png"></td>
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png"></td>
+</tr>
+
+<tr>
+<td colspan="2"> Our Standartmaterial
+<ul><li>Its super light and thin. </li></ul>
+Perfect for <b>BOXES</b> or <b>FACINGS</b> of Prototyps.
+<ul><li>Anywhere you would use cardboard to cover a prototype. MDF is super sturdy and makes your prototype look more premium.</li></ul>
+
+</ul>
+</td>
+
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<th  colspan="3">2 Stroke-Settings</th>
+</tr>
+
+<tr>
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/VF2.1.png"></td>
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/VF2.2.png"></td>
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/VF2.3.png"></td>
+</tr>
+
+<tr>
+<td colspan="2" > Colorvalues</td>
+<td>Strokeweight</td>
+
+</tr>
+
+<tr>
+<th  align="left" colspan="3">3 Close Paths</th>
+</tr>
+
+<tr>
+<td width="33%" colspan="2"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/VF3.1.png"></td>
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png"></td>
+
+</tr>
+
+<tr>
+<td colspan="2" > Closing Paths</td>
+<td>Avoid Duplicates</td>
+
+</table>
+
 
 What you need to know about preparing files for the cutting watch the video below:
 
@@ -76,8 +133,8 @@ https://github.com/HybridThingsLab/protobase/assets/64483226/514efc8c-afb5-4ce2-
 <h1> Boxes.py</h1>
 <div width="70%" align="left">
 <a href="https://www.festi.info/boxes.py/?language=en">
-<img height="100px" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy1.png" alt="Boxes Py Font">
-<img height="100px" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy2.png" alt="Boxes Py Logo">
+<img height="100px" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy1.png">
+<img height="100px" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy2.png">
 </a>
 </div>
 
@@ -147,9 +204,9 @@ There are many different styles of Boxes available.
 <tr>
 
 <tr>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.1.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.2.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.1.png" ></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC1.2.png" ></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png"></td>
 </tr>
 
 <tr>
@@ -171,9 +228,9 @@ There are many different styles of Boxes available.
 <tr>
 
 <tr>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.1.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.2.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.3.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.1.png" ></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.2.png" ></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.3.png" ></td>
 </tr>
 
 <tr>
