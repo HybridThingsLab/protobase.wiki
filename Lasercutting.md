@@ -66,9 +66,10 @@ This Map is a **vector file (.svg).**
 This means that **CUTTING MAPS** can be created in any **vector-based graphic software**.
 + e.g. Illustrator, Inkscape, ...
 
+
 <table table-layout="fixed" width="100%">
 <tr>
-<th  colspan="3"> 1 Colormode</th>
+<th  align="left" colspan="3"> 1 Colormode</th>
 </tr>
 
 <tr>
@@ -79,20 +80,15 @@ This means that **CUTTING MAPS** can be created in any **vector-based graphic so
 
 <tr>
 <td colspan="2"> Our Standartmaterial
-<ul><li>Its super light and thin. </li></ul>
-Perfect for <b>BOXES</b> or <b>FACINGS</b> of Prototyps.
-<ul><li>Anywhere you would use cardboard to cover a prototype. MDF is super sturdy and makes your prototype look more premium.</li></ul>
-
-</ul>
 </td>
-
-<td></td>
-
 <td></td>
 </tr>
+</table>
 
+
+<table table-layout="fixed" width="100%">
 <tr>
-<th  colspan="3">2 Stroke-Settings</th>
+<th  align="left" colspan="3">2 Stroke-Settings</th>
 </tr>
 
 <tr>
@@ -102,29 +98,75 @@ Perfect for <b>BOXES</b> or <b>FACINGS</b> of Prototyps.
 </tr>
 
 <tr>
-<td colspan="2" > Colorvalues</td>
-<td>Strokeweight</td>
-
+<th colspan="2" > Colorvalues</th>
+<th>Strokeweight</th>
 </tr>
 
 <tr>
-<th  align="left" colspan="3">3 Close Paths</th>
+<td colspan="2" > 
+You can engrave or cut lines. You can specify that by choosing the right color for a path in your vector-file. Double Click on the <b>Rectangle-Stroke Sign</b> in Adobe Illustrator to call up the color settings.
+
+<hr>
+<b>To Cut Lines:</b>
+<li>Lines that are to be cut must be created in pure RGB-Red. <br>
+<b>Color-Code = #ff0000</b></li>
+<br>
+
+<b>To Engrave Lines:</b>
+<li>Lines that are to be engraved must be created in pure RGB-Blue.<br>
+<b>Color-Code = #0000ff</b></li>
+</td>
+
+
+<td>
+The stroke-weight must be set to <b>0.001 pt</b>.
+<br>
+<hr>
+<b>Tip:</b>
+The lines with Stirch thickness 0.001 pt are difficult to recognize. It is therefore advisable to set the line width as the very last step of editing.
+<br><br><br><br><br>
+</td>
+
 </tr>
-
-<tr>
-<td width="33%" colspan="2"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/VF3.1.png"></td>
-<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png"></td>
-
-</tr>
-
-<tr>
-<td colspan="2" > Closing Paths</td>
-<td>Avoid Duplicates</td>
-
 </table>
 
 
-What you need to know about preparing files for the cutting watch the video below:
+<table table-layout="fixed" width="100%">
+<tr>
+<th  align="left" colspan="3">3 CLOSE PATHS</th>
+</tr>
+
+<tr>
+<td width="66%" colspan="2"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/VF3.1.png"></td>
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/VF3.2.png"></td>
+</tr>
+
+<tr>
+<th colspan="2" > Closing Paths</th>
+<th>Avoid Duplicates</th>
+</tr>
+
+<tr>
+<td colspan="2" > The paths must be closed.
+<hr>
+<b>To Close Paths in Adobe Illustrator:</b>
+<li>Choose Direct Selection Tool (A) to select the anchor points to be merged.</li>
+<li>CMD + J To join these points.</li>
+</td>
+
+<td>Care must be taken that shapes do not overlap, or that you do not have duplicates on top of each other.
+This often happens when you work a lot with copy & paste.</td>
+</tr>
+</table>
+
+<hr>
+<table table-layout="fixed" width="100%">
+<tr></tr>
+<tr>
+<td>For more detailed information and exact proceeding in Adobe Illustrator, watch the Video below:</td>
+</tr>
+</table>
+
 
 https://github.com/HybridThingsLab/protobase/assets/64483226/514efc8c-afb5-4ce2-80d1-ac598fdfc111
 
@@ -173,23 +215,8 @@ There are many different styles of Boxes available.
 <li>Next, click on the <b>Download</b> button and you will find a .svg file in your download folder</li>
 </ul></td>
 </tr>
-
 </table>
   
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 # Lasercutting Tutorial
 ## 1 Preparing the Cutter
@@ -285,7 +312,9 @@ There are many different styles of Boxes available.
 </ul></td>
 <td></td>
 </tr>
-</table>
+</table>c
+
+
 
 ### Material
 
@@ -608,6 +637,3 @@ If you need to <b>open the laser-cutter </b>by any reason.
 </tr>
 
 </table>
-
-
-
