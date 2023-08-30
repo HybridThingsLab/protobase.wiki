@@ -548,7 +548,7 @@ If you need to <b>open the laser-cutter </b>by any reason.
 </tr>
 
 
-<tr><td colspan="3"><hr></td></tr>
+<tr><th colspan="3"><hr></th></tr>
 
 <tr>
 <th width="33%"> PART 4 </th>
