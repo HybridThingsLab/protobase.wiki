@@ -69,19 +69,20 @@ This means that **CUTTING MAPS** can be created in any **vector-based graphic so
 
 <table table-layout="fixed" width="100%">
 <tr>
-<th  align="left" colspan="3"> 1 Colormode</th>
+<th  align="left" colspan="2"> 1 Colormode</th>
 </tr>
 
 <tr>
-<td width="100%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/VF1.0.png"></td>
-
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/VF1.0.png"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/VF.Ph.png"></td>
 </tr>
 
 <tr>
 <td colspan="2"> Our Standartmaterial
 </td>
-<td></td>
+
 </tr>
+
 </table>
 
 
