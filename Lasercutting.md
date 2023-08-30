@@ -73,13 +73,32 @@ This means that **CUTTING MAPS** can be created in any **vector-based graphic so
 </tr>
 
 <tr>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/VF1.0.png"></td>
+<td width="66%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/VF1.0.png"></td>
 <td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/VF.Ph.png"></td>
 </tr>
 
 <tr>
-<td colspan="2"> Our Standartmaterial
+<th colspan="1">Colormode to RGB </th>
+<th></th>
+</tr>
+
+<tr>
+<td>
+The Documents Colormode must be set to RGB-Color.
+In Adobe Illustrator there are <b>two ways</b> to set up the Colormode of your file.
+<hr>
+
+<b>Directly when creating the a new document by:</b><br>
+<i>Preset Details >Advanced Options >Color Mode >RGB Color</I>
+
+
+
+<b>Or in a already existing document by:</b><br>
+<i>File > Document Color Mode > RGB Color</I>
+
+
 </td>
+<td></td>
 
 </tr>
 
