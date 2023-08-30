@@ -242,9 +242,12 @@ There are many different styles of Boxes available.
 
 # Lasercutting Tutorial
 ## 1 Preparing the Cutter
-### Coolingsystem
 
 <table table-layout="fixed" width="100%">
+
+<tr>
+<th colspan="3" align="left" >Coolingsystem</th>
+</tr>
 
 <tr>
 <th width="33%">STEP 1.1 </th>
@@ -258,18 +261,23 @@ There are many different styles of Boxes available.
 <td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png"></td>
 </tr>
 
+<tr><td colspan="3"></td></tr>
+
 <tr>
 <td>Switch on Coolingsystem</td>
 <td>Wait until the Columns in the display reach the green Area.</td>
 <td></td>
 </tr>
-
 </table>
 
 
-### Compressor
+
 
 <table table-layout="fixed" width="100%">
+<tr>
+<th colspan="3" align="left" >Compressor</th>
+</tr>
+
 <tr>
 <th width="33%">STEP 2.1 </th>
 <th width="33%">STEP 2.2 </th>
@@ -282,6 +290,8 @@ There are many different styles of Boxes available.
 <td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC2.3.png" ></td>
 </tr>
 
+<tr><td colspan="3"></td></tr>
+
 <tr>
 <td>Switch on compressor</td>
 <td>Turn all ventiles in to horizontal position.</td>
@@ -289,20 +299,26 @@ There are many different styles of Boxes available.
 </tr>
 </table>
 
-### Exhaust air management
 
 <table table-layout="fixed" width="100%">
+
 <tr>
-<th width="33%">STEP 3.1 </th>
-<th width="33%">STEP 3.2 </th>
-<th width="33%"></th>
+<th colspan="3" align="left" >Exhaust air management</th>
+</tr>
+
+<tr>
+<th>STEP 3.1 </th>
+<th>STEP 3.2 </th>
+<th></th>
 <tr>
 
 <tr>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC3.1.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC3.2.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC3.1.png"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC3.2.png"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png"></td>
 </tr>
+
+<tr><td colspan="3"></td></tr>
 
 <tr>
 <td>Hang the exhaust air hose out of the window.</td>
@@ -311,9 +327,14 @@ There are many different styles of Boxes available.
 </tr>
 </table>
 
-### Lasercutter
+
 
 <table table-layout="fixed" width="100%">
+
+<tr>
+<th colspan="3" align="left" >Lasercutter</th>
+</tr>
+
 <tr>
 <th width="33%">STEP 4.1 </th>
 <th width="33%">STEP 4.2 </th>
@@ -326,6 +347,8 @@ There are many different styles of Boxes available.
 <td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png" alt="Italian Trulli"></td>
 </tr>
 
+<tr><td colspan="3"></td></tr>
+
 <tr>
 <td>Get the keys to turn on the lasercutter.</td>
 <td><ul>
@@ -334,13 +357,16 @@ There are many different styles of Boxes available.
 </ul></td>
 <td></td>
 </tr>
-</table>c
+</table>
 
 
 
-### Material
 
 <table table-layout="fixed" width="100%">
+<tr>
+<th colspan="3" align="left" >Material</th>
+</tr>
+
 <tr>
 <th width="33%">STEP 5.1 </th>
 <th width="33%">STEP 5.2 </th>
@@ -353,20 +379,22 @@ There are many different styles of Boxes available.
 <td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC5.3.png" alt="Italian Trulli"></td>
 </tr>
 
+<tr><td colspan="3"></td></tr>
+
 <tr>
 <td>Place your preffered Material inside the lasercutter.</td> 
 <td>Activate the suction by pressing the fan button. </td>
 <td>Cover the leftover space with some poster material. </td>
 </tr>
-
-<tr>
-<td colspan="3" height="40px"></td>
-</tr>
 </table>
 
-### Z-Axis Calibration
+
 
 <table table-layout="fixed" width="100%">
+<tr>
+<th colspan="3" align="left" >Z-Axis Calibration</th>
+</tr>
+
 <tr>
 <th width="33%">STEP 6.1 </th>
 <th width="33%">STEP 6.2 </th>
@@ -374,27 +402,26 @@ There are many different styles of Boxes available.
 </tr>
 
 <tr>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.1.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.2.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.1.png"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC6.2.png"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png"></td>
 </tr>
 
+<tr><td colspan="3"></td></tr>
+
+
 <tr>
-<td><ul>
+<td>
 <li>To <b>calibrate the z axis</b>, we use a small metal needle which you can find at the contol panel.</li>
 <li>Place the needle with the little screw on the small metal part standing out on the laser head.</li>
-</ul></td>
+</td>
 
-<td><ul>
+<td>
 <li>After placing the needle, move up the table <b>CAREFULLY</b> until the Needle falls down.</li>
 <li>To do so, use the corresponding buttons in the controll panel <br> <I>(Step 5.2 buttons in the middle).</I></li>
-</ul></td>
+</td>
 
 <td></td>
-</tr>
-
-<tr>
-<td colspan="3" height="40px"></td>
 </tr>
 </table>
 
@@ -411,10 +438,12 @@ There are many different styles of Boxes available.
 <tr>
 
 <tr>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.0.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.1.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.2.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.0.png" ></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.1.png" ></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.2.png" ></td>
 </tr>
+
+<tr><td colspan="3"></td></tr>
 
 <tr>
 <td><ul>
@@ -443,10 +472,12 @@ There are many different styles of Boxes available.
 <tr>
 
 <tr>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.3.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.4.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.5.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.3.png" ></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.4.png" ></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.5.png" ></td>
 </tr>
+
+<tr><td colspan="3"></td></tr>
 
 <tr>
 <td><ul>
@@ -461,10 +492,6 @@ There are many different styles of Boxes available.
 <li>The <b>cross </b>inside the software symbolizes the laserhead's position.</li>
 </ul></td>
 </tr>
-
-<tr>
-<td colspan="3" height="40px"></td>
-</tr>
 </table>
 
 <table table-layout="fixed" width="100%">
@@ -475,10 +502,12 @@ There are many different styles of Boxes available.
 <tr>
 
 <tr>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.6.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.7.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.6.png"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC7.7.png"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png"></td>
 </tr>
+
+<tr><td colspan="3"></td></tr>
 
 <tr>
 <td>The <b>pressure display</b> in the user panel must be at 2 bar.</td>
@@ -506,10 +535,12 @@ There are many different styles of Boxes available.
 <tr>
 
 <tr>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.1.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.2.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.3.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.1.png" ></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.2.png" ></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.3.png" ></td>
 </tr>
+
+<tr><td colspan="3"></td></tr>
 
 <tr>
 <td>During the cutting process you need to <b>stay at the machine!</b></td>
@@ -539,10 +570,12 @@ If you need to <b>open the laser-cutter </b>by any reason.
 <tr>
 
 <tr>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.4.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.6.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.4.png"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC8.6.png"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png"></td>
 </tr>
+
+<tr><td colspan="3"></td></tr>
 
 <tr>
 <td>Make sure that no <b>offcuts</b> are set up and block the laser head. <br><br>
@@ -553,13 +586,9 @@ If you need to <b>open the laser-cutter </b>by any reason.
 </ul></td>
 
 <td>Initiate measures in case of fire!</td>
-
-<td> </td>
+<td></td>
 </tr>
 
-<tr>
-<td colspan="3" height="40px"></td>
-</tr>
 </table>
 
 ## 4 After Cutting
@@ -576,10 +605,12 @@ If you need to <b>open the laser-cutter </b>by any reason.
 <tr>
 
 <tr>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.1.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.2.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.3.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.1.png"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.2.png"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.3.png"></td>
 </tr>
+
+<tr><td colspan="3"></td></tr>
 
 <tr>
 <td><ul>
@@ -608,10 +639,12 @@ If you need to <b>open the laser-cutter </b>by any reason.
 <tr>
 
 <tr>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.4.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.5.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.4.png"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.5.png"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png"></td>
 </tr>
+
+<tr><td colspan="3"></td></tr>
 
 <tr>
 <td><ul>
