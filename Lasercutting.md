@@ -73,9 +73,8 @@ This means that **CUTTING MAPS** can be created in any **vector-based graphic so
 </tr>
 
 <tr>
-<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/VF1.1.png"></td>
-<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/VF1.2.png"></td>
-<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png"></td>
+<td width="100%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/VF1.0.png"></td>
+
 </tr>
 
 <tr>
