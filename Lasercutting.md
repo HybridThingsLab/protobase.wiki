@@ -423,7 +423,9 @@ There are many different styles of Boxes available.
 </table>
 
 
+
 ## 2 Software
+
 
 
 <table table-layout="fixed" width="100%">
@@ -537,25 +539,17 @@ There are many different styles of Boxes available.
 
 <tr>
 <td>During the cutting process you need to <b>stay at the machine!</b></td>
-
 <td><b>Don't look into the Laser </b>to prevent damage to the Eyes!</td>
-
 <td>
 If you need to <b>open the laser-cutter </b>by any reason.
-<ul>
 <li>Make sure you keep the cover shut until the <b>beep sound</b> is occuring.</li>
 <li>This time will be needed to suck out all the <b>toxic fumes</b>.</li>
-</ul></td>
-
+</td>
 </tr>
 
-<tr>
-<td colspan="3" height="40px"></td>
-</tr>
-</table>
 
+<tr><td colspan="3"><hr></td></tr>
 
-<table table-layout="fixed" width="100%">
 <tr>
 <th width="33%"> PART 4 </th>
 <th width="33%"> PART 5 </th>
@@ -571,17 +565,16 @@ If you need to <b>open the laser-cutter </b>by any reason.
 <tr><td colspan="3"></td></tr>
 
 <tr>
-<td>Make sure that no <b>offcuts</b> are set up and block the laser head. <br><br>
-<u>If this happens Anyway</u>:
-<ul>
+<td>Make sure that no <b>offcuts</b> are set up and block the laser head. <br>
+<hr>
+<b>If this happens Anyway</b>:
 <li>Make sure you keep the cover shut until the <b>beep sound</b> is occuring.</li>
 <li><b>Remove offcut </b> and continue the cutting.</li>
-</ul></td>
+</td>
 
 <td>Initiate measures in case of fire!</td>
 <td></td>
 </tr>
-
 </table>
 
 ## 4 After Cutting
@@ -606,24 +599,20 @@ If you need to <b>open the laser-cutter </b>by any reason.
 <tr><td colspan="3"></td></tr>
 
 <tr>
-<td><ul>
-<li>Move the laser aside by using the arrows in the Panel.</li>
-</ul></td>
+<td><li>Move the laser aside by using the arrows in the Panel.</li></td>
 
-<td><ul>
+<td>
 <li><b>Don't open the cover before the "beep-sound"</b>.</li>
 <li>This time is needed to exhaust the <b>toxic fumes</b> generated during the cutting process.</li>
-</ul></td>
+</td>
 
-<td><ul>
+<td>
 <li>Remove cut elements.</li>
 <li>Clean up templates.</li>
-</ul></td>
+</td>
 </tr>
 
-<tr>
-<td colspan="3" height="40px"></td>
-</tr>
+<tr><th colspan="3" align="right"><hr></th></tr>
 
 <tr>
 <th width="33%"> STEP 9.4 </th>
@@ -640,21 +629,19 @@ If you need to <b>open the laser-cutter </b>by any reason.
 <tr><td colspan="3"></td></tr>
 
 <tr>
-<td><ul>
+<td>
 <li>Wait until the <b>ventilation switches off</b>.</li>
 <li>Afterwards close its <b>valve</b>.</li>
-</ul></td>
+</td>
 
-<td><ul>
+<td>
 <li>Close the right outter valve of the <b>compressor</b>.</li>
 <li>Afterwards, <b>switch off</b> the compressor</li>
-</ul></td>
+</td>
 <td></td>
 </tr>
 
-<tr>
-<td colspan="3" height="40px"></td>
-</tr>
+<tr><th colspan="3" align="right"><hr></th></tr>
 
 <tr>
 <th width="33%"> STEP 9.6 </th>
@@ -663,29 +650,20 @@ If you need to <b>open the laser-cutter </b>by any reason.
 <tr>
 
 <tr>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.6.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.7.png" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.8.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.6.png"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.7.png"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.8.png"></td>
 </tr>
 
-<tr>
-<td><ul>
-<li>Switch of the cooling system.</li>
-</ul></td>
+<tr><td colspan="3"></td></tr>
 
-<td><ul>
+<tr>
+<td><li>Switch of the cooling system.</li></td>
+<td>
 <li>Turn off the lasercutter by pulling out the keys</li>
 <li>Stow the keys in the safe.</li>
-</ul></td>
-
-<td><ul>
-<li>Pull in the air hose and close the window.</li>
-</ul></td>
-
-</tr>
-
-<tr>
-<td colspan="3" height="40px"></td>
+</td>
+<td><li>Pull in the air hose and close the window.</li></td>
 </tr>
 
 </table>
