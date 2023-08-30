@@ -409,27 +409,28 @@ There are many different styles of Boxes available.
 
 <tr><td colspan="3"></td></tr>
 
-
 <tr>
 <td>
 <li>To <b>calibrate the z axis</b>, we use a small metal needle which you can find at the contol panel.</li>
 <li>Place the needle with the little screw on the small metal part standing out on the laser head.</li>
 </td>
-
 <td>
 <li>After placing the needle, move up the table <b>CAREFULLY</b> until the Needle falls down.</li>
 <li>To do so, use the corresponding buttons in the controll panel <br> <I>(Step 5.2 buttons in the middle).</I></li>
 </td>
-
 <td></td>
 </tr>
 </table>
 
 
 ## 2 Software
-### Software settings
+
 
 <table table-layout="fixed" width="100%">
+
+<tr>
+<th colspan="3" align="left" >Software settings</th>
+</tr>
 
 <tr>
 <th width="33%">STEP 7.0 </th>
@@ -458,13 +459,8 @@ There are many different styles of Boxes available.
 </ul></td>
 </tr>
 
-<tr>
-<td colspan="3" height="40px"></td>
-</tr>
-</table>
+<tr><th colspan="3" align="right"><hr></th></tr>
 
-
-<table table-layout="fixed" width="100%">
 <tr>
 <th width="33%"> STEP 7.3 </th>
 <th width="33%"> STEP 7.4 </th>
@@ -492,9 +488,9 @@ There are many different styles of Boxes available.
 <li>The <b>cross </b>inside the software symbolizes the laserhead's position.</li>
 </ul></td>
 </tr>
-</table>
 
-<table table-layout="fixed" width="100%">
+<tr><th colspan="3" align="right"><hr></th></tr>
+
 <tr>
 <th width="33%">STEP 7.6 </th>
 <th width="33%">STEP 7.7 </th>
@@ -515,9 +511,6 @@ There are many different styles of Boxes available.
 <td></td>
 </tr>
 
-<tr>
-<td colspan="3" height="40px"></td>
-</tr>
 </table>
 
 ## 3 While Cutting
