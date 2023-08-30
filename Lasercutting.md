@@ -493,9 +493,11 @@ There are many different styles of Boxes available.
 
 ## 3 While Cutting
 
-### Precautions
-
 <table table-layout="fixed" width="100%">
+
+<tr>
+<th colspan="3" align="left">Precautions</th>
+</tr>
 
 <tr>
 <th width="33%">PART 1</th>
@@ -562,9 +564,11 @@ If you need to <b>open the laser-cutter </b>by any reason.
 
 ## 4 After Cutting
 
-### Cleaning up
-
 <table table-layout="fixed" width="100%">
+<tr>
+<th>Cleaning Up</th>
+</tr>
+
 <tr>
 <th width="33%">STEP 9.1 </th>
 <th width="33%">STEP 9.2 </th>
