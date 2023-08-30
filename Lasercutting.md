@@ -581,7 +581,7 @@ If you need to <b>open the laser-cutter </b>by any reason.
 
 <table table-layout="fixed" width="100%">
 <tr>
-<th>Cleaning Up</th>
+<th colspan="3" align="left">Cleaning Up</th>
 </tr>
 
 <tr>
