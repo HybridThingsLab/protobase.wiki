@@ -57,6 +57,7 @@ Gögginger Str. 13A<br>
 
 For other Materials send us an Email or visit us in the Prototyping Lab.
 
+<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC.Sep.png">
 
 
 ## Vector file
@@ -190,9 +191,7 @@ This often happens when you work a lot with copy & paste.</td>
 
 https://github.com/HybridThingsLab/protobase/assets/64483226/514efc8c-afb5-4ce2-80d1-ac598fdfc111
 
-
-<hr>
-<hr>
+<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC.Sep.png">
 
 ### Boxes.py
 
