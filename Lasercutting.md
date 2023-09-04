@@ -195,6 +195,8 @@ https://github.com/HybridThingsLab/protobase/assets/64483226/514efc8c-afb5-4ce2-
 <hr>
 
 ### Boxes.py
+
+
 <div width="70%" align="left">
 <a href="https://www.festi.info/boxes.py/?language=en">
 <img height="100px" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy1.png">
@@ -209,7 +211,7 @@ The **box dimensions**, such as height, width and depth are customizable.
 
 The Open-Source box generator is written in Python. It features both finished parametrized generators as well as a Python API for writing your own.
 
-<h2>It's super easy.</h2>
+<h4>It's super easy.</h4>
 There are many shapes of different Boxes already available probably including the box you are looking for.
 
 <table table-layout="fixed" width="100%">
