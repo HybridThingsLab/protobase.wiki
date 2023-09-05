@@ -141,18 +141,6 @@ If you have never soldered in your life before, check out the complete beginners
 
 ## Soldering in the Prototyping Lab
 
-| **STEP 1** | **STEP 2** | **STEP 3** |
-| :-------------: | :-------------: | :-------------: |
-| ![Picture 1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0395.jpg) | ![Picture 2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0429.jpg) | ![Picture 3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0399.jpg) |
-| Start the fume extraction <br>**I**  = Fan Only <br>**II** = Fan & Light | Place your workpiece next to the fume extraction | Start the soldering station |
-| **STEP 4** | **STEP 5** | **STEP 6** |
-| ![Picture 4](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0453.jpg) | ![Picture 5](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0406.jpg) | ![Picture 6](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0409.jpg) |
-| Wet the soldering-sponge | Set up the soldering temperature | Take out the soldering rod <br>**ATTENTION**:  As soon as you take out the rod it starts heating up! |
-| **STEP 7** | **STEP 8** | **STEP 9** |
-| ![Picture 7](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0414.jpg) | ![Picture 8](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0431.jpg) | ![Picture 9](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0451.jpg) |
-| Choose the right soldering-tip | You can now start soldering | **Always switch off the power after operation!** |
-
-
 <table table-layout="fixed" width="100%">
 
 <tr>
@@ -162,79 +150,66 @@ If you have never soldered in your life before, check out the complete beginners
 <tr>
 
 <tr>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0395.jpg"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0429.jpg"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0399.jpg"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/S.1.jpg"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/S.2.jpg"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/S.3.jpg"></td>
 </tr>
 
 <tr><td colspan="3"></td></tr>
 
 <tr>
-<td><li>Move the laser aside by using the arrows in the Panel.</li></td>
-
-<td>
-<li><b>Don't open the cover before the "beep-sound"</b>.</li>
-<li>This time is needed to exhaust the <b>toxic fumes</b> generated during the cutting process.</li>
+<td align="left">
+Start the fume extraction <hr>
+<b> Settings:</b><br> 
+I = Fan Only <br>
+II= Fan & Light
 </td>
+<td>Place your workpiece next to the fume extraction</td>
+<td>Start the soldering station</td></tr>
 
-<td>
-<li>Remove cut elements.</li>
-<li>Clean up templates.</li>
-</td>
+<tr><th colspan="3"><hr></th></tr>
+
+<tr>
+<th width="33%"> STEP 4</th>
+<th width="33%"> STEP 5</th>
+<th width="33%"> STEP 6</th>
+<tr>
+
+<tr>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/S.4.jpg"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/S.5.jpg"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/S.6.jpg"></td>
 </tr>
+
+<tr><td colspan="3"></td></tr>
+
+<tr>
+<td>Wet the soldering-sponge</td>
+<td>Set up the soldering temperature</td>
+<td>Take out the soldering rod <hr>
+<b>ATTENTION</b>:  
+<br>As soon as you take out the rod it starts heating up!</td></tr>
 
 <tr><th colspan="3" align="right"><hr></th></tr>
 
 <tr>
-<th width="33%"> STEP 9.4 </th>
-<th width="33%"> STEP 9.5 </th>
-<th width="33%"></th>
+<th width="33%"> STEP 7 </th>
+<th width="33%"> STEP 8 </th>
+<th width="33%"> STEP 9 </th>
 <tr>
 
 <tr>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.4.png"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.5.png"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/S.7.jpg"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/S.8.jpg"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/S.9.jpg"></td>
 </tr>
 
 <tr><td colspan="3"></td></tr>
 
 <tr>
-<td>
-<li>Wait until the <b>ventilation switches off</b>.</li>
-<li>Afterwards close its <b>valve</b>.</li>
-</td>
-
-<td>
-<li>Close the right outter valve of the <b>compressor</b>.</li>
-<li>Afterwards, <b>switch off</b> the compressor</li>
-</td>
-<td></td>
-</tr>
-
-<tr><th colspan="3" align="right"><hr></th></tr>
-
-<tr>
-<th width="33%"> STEP 9.6 </th>
-<th width="33%"> STEP 9.7 </th>
-<th width="33%"> STEP 9.8 </th>
-<tr>
-
-<tr>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.6.png"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.7.png"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.8.png"></td>
-</tr>
-
-<tr><td colspan="3"></td></tr>
-
-<tr>
-<td><li>Switch of the cooling system.</li></td>
-<td>
-<li>Turn off the lasercutter by pulling out the keys</li>
-<li>Stow the keys in the safe.</li>
-</td>
-<td><li>Pull in the air hose and close the window.</li></td>
+<td>Choose the right soldering-tip</td>
+<td>You can now start soldering</td>
+<td>Always <b>switch off power</b> after usage!</td>
 </tr>
 
 </table>
