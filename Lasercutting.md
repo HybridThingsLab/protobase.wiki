@@ -4,8 +4,8 @@ If you want to build a Prototype which includes electronic Parts it's convenient
 
 # PREPARATION
 
-<table table-layout="fixed" width="100%">
-<th width="100%">MDF 3mm </th>
+<table table-layout="fixed">
+<th min-width="100%">MDF 3mm </th>
 </table>
 
 ## Material
