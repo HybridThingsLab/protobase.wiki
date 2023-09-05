@@ -102,9 +102,7 @@ In Adobe Illustrator there are <b>two ways</b> to set up the Colormode of your f
 
 </td>
 <td></td>
-
 </tr>
-
 </table>
 
 
@@ -183,7 +181,7 @@ This often happens when you work a lot with copy & paste.</td>
 
 <hr>
 <table table-layout="fixed">
-<th width="1%">For more detailed information and exact proceeding in Adobe Illustrator, watch the Video below:</th>
+<th width="5000">For more detailed information and exact proceeding in Adobe Illustrator, watch the Video below:</th>
 </table>
 
 
@@ -192,6 +190,9 @@ https://github.com/HybridThingsLab/protobase/assets/64483226/514efc8c-afb5-4ce2-
 
 <img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC.Sep.png">
 
+<table table-layout="fixed">
+<th width="5000" align="left"><h3>It's super easy!</h3></th>
+</table>
 ### Boxes.py
 
 
@@ -210,7 +211,7 @@ The **box dimensions**, such as height, width and depth are customizable.
 The Open-Source box generator is written in Python. It features both finished parametrized generators as well as a Python API for writing your own.
 
 <table table-layout="fixed">
-<th width="1%" align="left">It's super easy!</th>
+<th width="5000" align="left">It's super easy!</th>
 </table>
 
 There are many shapes of different Boxes already available probably including the box you are looking for.
