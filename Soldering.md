@@ -1,31 +1,82 @@
-# Before Soldering
+# BEFORE SOLDERING
 
 ## Requirements
 
 1. To work on the soldering work stations you need to have completed the **SAFETY BRIEFING** of the prototyping lab.
 2. Get yourself a **soldering kit** from the Prototyping Labs Staff.
 
+<br><br>
 ## Soldering Kit
 
-![Lötkoffer](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/solderingkit_new_01.jpg)
+<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/solderingkit_new_01.jpg">
 
-**Overview**
-| | **Name** | **Description** |
-| :------------- | :-------------: | :------------- |
-| **#1** | Solder | / |
-| **#2** | Cutter Knife | / |
-| **#3** | Wire Stripper | / |
-| **#4** | Side Cutter | / |
-| **#5** | Voltmeter | / |
-| **#6** | Cables | / |
-| **#7** | Solder Remover | Removal of solder connections: Desoldering tin is used to remove solder connections between electronic components without damaging them|
-| **#8** | Flux | Improvement of wetting: Fluxes promotes wetting of the solder at the surface of the solder joint. In this way, an even distribution of the solder can be ensured. |
-| **#9** | Crimpling Pliers| The crimpling tool is used to connect wires together |
-| **#10** | Breadboard | Plug-in board to fix electronic components|
-| **#11** | Desoldering Pump| Extracting liquified solder when loosening a solder joint. |
+<table table-layout="fixed" width="100%">
+<tr>
+<th width="5%"></th>
+<th width="10%">Name</th>
+<th width="85%">Description</th>
+</tr>
 
+<tr><th>1</th>
+<td>Solder</td>
+<td></td>
+</tr>
+
+<tr><th>2</th>
+<td>Cutter Knife</td>
+<td></td>
+</tr>
+
+<tr><th>3</th>
+<td>Wire Stripper</td>
+<td></td>
+</tr>
+
+<tr><th>4</th>
+<td>Side Cutter</td>
+<td></td>
+</tr>
+
+<tr><th>5</th>
+<td>Voltmeter</td>
+<td></td>
+</tr>
+
+<tr><th>6</th>
+<td>Cables</td>
+<td></td>
+</tr>
+
+<tr><th>7</th>
+<td>Solder Remover</td>
+<td>Removal of solder connections: Desoldering tin is used to remove solder connections between electronic components without damaging them</td>
+</tr>
+
+<tr><th>8</th>
+<td>Flux</td>
+<td>Improvement of wetting: Fluxes promotes wetting of the solder at the surface of the solder joint. In this way, an even distribution of the solder can be ensured.</td>
+</tr>
+
+<tr><th>9</th>
+<td>Crimpling Pliers</td>
+<td>The crimpling tool is used to connect wires together</td>
+</tr>
+
+<tr><th>10</th>
+<td>Breadboard</td>
+<td>Plug-in board to fix electronic components</td>
+</tr>
+
+<tr><th>11</th>
+<td>Desoldering Pump</td>
+<td>Extracting liquified solder when loosening a solder joint.</td>
+</tr>
+</table>
+
+<br><br>
 ## Soldering Station
-![Lötkoffer](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/solderstation_new_01.jpg)
+
+<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Solderingstation_new_01.jpg">
 
 **Overview**
 | | **Name** | **Description** |
@@ -39,7 +90,7 @@
 | **#3** | Solder Vise | / |
 
 
-# Tutorial
+# TUTORIAL
 ## Beginner's Guide
 If you have never soldered in your life before, check out the complete beginners guide.
 
