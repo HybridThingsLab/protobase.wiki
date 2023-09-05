@@ -132,7 +132,7 @@ Makes it much easier to get a clean joint </td>
 
 
 <br><br>
-# TUTORIAL
+# TUTORIALS
 ## Beginner's Guide
 If you have never soldered in your life before, check out the complete beginners guide.
 
