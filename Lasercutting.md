@@ -28,11 +28,9 @@ Important for the Material:
 
 <tr>
 <td> Our Standartmaterial
-<ul><li>Its super light and thin. </li></ul>
+<li>Its super light and thin. </li>
 Perfect for <b>BOXES</b> or <b>FACINGS</b> of Prototyps.
-<ul><li>Anywhere you would use cardboard to cover a prototype. MDF is super sturdy and makes your prototype look more premium.</li></ul>
-
-</ul>
+<li>Anywhere you would use cardboard to cover a prototype. MDF is super sturdy and makes your prototype look more premium.</li>
 </td>
 
 <td></td>
@@ -59,9 +57,7 @@ Gögginger Str. 13A<br>
 
 For other Materials send us an Email or visit us in the Prototyping Lab.
 
-<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC.Sep.png">
-
-
+<br><br>
 ## Vector file
 Lasercutting works with a cutting-Map containing all the shapes to be cut or engraved. .  
 This Map is a **vector file (.svg).**
@@ -241,7 +237,7 @@ Afterwards click on the <b>Download</b> button and you will find a .svg file in 
 </td></tr>
 </table>
   
-
+<br><br>
 # Lasercutting Tutorial
 ## 1 Preparing the Cutter
 
