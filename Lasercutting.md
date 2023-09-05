@@ -188,12 +188,11 @@ This often happens when you work a lot with copy & paste.</td>
 
 https://github.com/HybridThingsLab/protobase/assets/64483226/514efc8c-afb5-4ce2-80d1-ac598fdfc111
 
-<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC.Sep.png">
 
+<br><br>
 <table table-layout="fixed">
-<th width="5000" align="left"><h3>It's super easy!</h3></th>
+<th width="5000" align="left"><h3>Boxes.py</h3></th>
 </table>
-### Boxes.py
 
 
 <div width="70%" align="left">
