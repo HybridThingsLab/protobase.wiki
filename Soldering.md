@@ -13,62 +13,66 @@
 <table table-layout="fixed" width="100%">
 <tr>
 <th width="5%"></th>
-<th width="10%">Name</th>
-<th width="85%">Description</th>
+<th width="15%">Name</th>
+<th width="80%">Description</th>
 </tr>
 
+<tr><td colspan="3"></td></tr>
+
 <tr><th>1</th>
-<td>Solder</td>
+<th align="left">Solder</th>
 <td></td>
 </tr>
 
 <tr><th>2</th>
-<td>Cutter Knife</td>
+<th align="left">Cutter Knife</th>
 <td></td>
 </tr>
 
 <tr><th>3</th>
-<td>Wire Stripper</td>
+<th align="left">Wire Stripper</th>
 <td></td>
 </tr>
 
 <tr><th>4</th>
-<td>Side Cutter</td>
+<th align="left">Side Cutter</th>
 <td></td>
 </tr>
 
 <tr><th>5</th>
-<td>Voltmeter</td>
+<th align="left">Voltmeter</th>
 <td></td>
 </tr>
 
 <tr><th>6</th>
-<td>Cables</td>
+<th align="left">Cables</th>
 <td></td>
 </tr>
 
 <tr><th>7</th>
-<td>Solder Remover</td>
-<td>Removal of solder connections: Desoldering tin is used to remove solder connections between electronic components without damaging them</td>
+<th align="left">Solder Remover</th>
+<td><b>Removal of solder connections:</b> <br>
+Desoldering tin is used to remove solder connections between electronic components without damaging them</td>
 </tr>
 
 <tr><th>8</th>
-<td>Flux</td>
-<td>Improvement of wetting: Fluxes promotes wetting of the solder at the surface of the solder joint. In this way, an even distribution of the solder can be ensured.</td>
+<th align="left">Flux</th>
+<td><b>Improvement of wetting:</b> <br>
+Fluxes promotes wetting of the solder at the surface of the solder joint. In this way, an even distribution of the solder can be ensured.</td>
 </tr>
 
 <tr><th>9</th>
-<td>Crimpling Pliers</td>
+<th align="left">Crimpling Pliers</th>
 <td>The crimpling tool is used to connect wires together</td>
 </tr>
 
 <tr><th>10</th>
-<td>Breadboard</td>
+<th align="left">Breadboard</th>
 <td>Plug-in board to fix electronic components</td>
 </tr>
 
 <tr><th>11</th>
-<td>Desoldering Pump</td>
+<th align="left">Desoldering Pump</th>
 <td>Extracting liquified solder when loosening a solder joint.</td>
 </tr>
 </table>
