@@ -4,7 +4,9 @@ If you want to build a Prototype which includes electronic Parts it's convenient
 
 # PREPARATION
 
-
+<table table-layout="fixed" width="100%">
+<th width="1%">MDF 3mm </th>
+</table>
 
 ## Material
 
@@ -180,11 +182,8 @@ This often happens when you work a lot with copy & paste.</td>
 </table>
 
 <hr>
-<table table-layout="fixed" width="100%">
-<tr></tr>
-<tr>
-<td>For more detailed information and exact proceeding in Adobe Illustrator, watch the Video below:</td>
-</tr>
+<table table-layout="fixed">
+<th width="1%">For more detailed information and exact proceeding in Adobe Illustrator, watch the Video below:</th>
 </table>
 
 
@@ -210,13 +209,16 @@ The **box dimensions**, such as height, width and depth are customizable.
 
 The Open-Source box generator is written in Python. It features both finished parametrized generators as well as a Python API for writing your own.
 
-<h4>It's super easy.</h4>
+<table table-layout="fixed">
+<th width="1%" align="left">It's super easy!</th>
+</table>
+
 There are many shapes of different Boxes already available probably including the box you are looking for.
 
 <table table-layout="fixed" width="100%">
 <tr>
 <th width="50%">Choose your Box </th>
-<th width="50%">Parameters</th>
+<th width="50%">Set the Parameters</th>
 <tr>
 
 <tr>
@@ -224,20 +226,19 @@ There are many shapes of different Boxes already available probably including th
 <td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy4.png" alt="Parameters"></td>
 </tr>
 
-<tr>
-<td>
+<tr><td>
 There are many different styles of Boxes available.
-<ul>
+<hr>
 <li>Just scroll through the List of already programmed Boxes and choose one or simply create your own template.</li>
 <li>By Clicking on one of the Boxes you will get to the page in which you can customize the boxes parameters</li>
-</ul></td>
+</td>
 
-<td><ul>
-<li>Set the Parameters how you need them to be for your Project</li>
+<td>
+Set the Parameters how you need them to be for your Project.
+Afterwards click on the <b>Download</b> button and you will find a .svg file in your download folder.
+<hr>
 <li><b>Important:</b> set the burn-correction = 0 </li>
-<li>Next, click on the <b>Download</b> button and you will find a .svg file in your download folder</li>
-</ul></td>
-</tr>
+</td></tr>
 </table>
   
 
