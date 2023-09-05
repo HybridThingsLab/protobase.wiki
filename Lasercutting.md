@@ -46,7 +46,7 @@ Perfect for <b>BOXES</b> or <b>FACINGS</b> of Prototyps.
 <td> <a href="https://www.mahler.de/Standorte/Augsburg"> Mahler Göggingen </a><br>
 Gögginger Str. 13A<br>
 86159 Augsburg<br>
-</ul>
+
 </td>
 <td></td>
 <td></td>
@@ -238,7 +238,7 @@ Afterwards click on the <b>Download</b> button and you will find a .svg file in 
 </table>
   
 <br><br>
-# Lasercutting Tutorial
+# LASERCUTTING TUTORIAL
 ## 1 Preparing the Cutter
 
 <table table-layout="fixed" width="100%">
@@ -349,10 +349,10 @@ Afterwards click on the <b>Download</b> button and you will find a .svg file in 
 
 <tr>
 <td>Get the keys to turn on the lasercutter.</td>
-<td><ul>
+<td>
 <li>On the bottom right corner of the screen select <b>“connect”.</b></li>
 <li> Both <b>Green lights</b> must be lit.</li>
-</ul></td>
+</td>
 <td></td>
 </tr>
 </table>
@@ -447,16 +447,16 @@ Afterwards click on the <b>Download</b> button and you will find a .svg file in 
 <tr><td colspan="3"></td></tr>
 
 <tr>
-<td><ul>
+<td>
 <li>Open the file.</li>
 <li>Switch to the vector-view by pressing “strg+I”</li>
-</ul></td>
+</td>
 
 <td>On the vectorspace press the right mouse button and choose “Vektorsortierung” to sort the vectors.</td>
-<td><ul>
+<td>
 <li>In the Drop-Down-Menu go to <b>“HS-Augsburg”</b></li>
 <li>Next to it choose your preferred Material.</li>
-</ul></td>
+</td>
 </tr>
 
 <tr><th colspan="3" align="right"><hr></th></tr>
@@ -476,17 +476,17 @@ Afterwards click on the <b>Download</b> button and you will find a .svg file in 
 <tr><td colspan="3"></td></tr>
 
 <tr>
-<td><ul>
+<td>
 <li>Move the laserhead in to the <b>upper left corner</b> by using the arrow contol in the user panel (Step 7.4)</li>
 <li>Take care that the <b>laser point</b> is just on the inside of the cutting material.</li>
-</ul></td>
+</td>
 
 <td>Move the laserhead across the diagonal to the <b>lower right corner</b>.</td>
 
-<td><ul>
+<td>
 <li>Inside Job-Control check whether all vector shapes are <b>in between</b> these corners.</li>
 <li>The <b>cross </b>inside the software symbolizes the laserhead's position.</li>
-</ul></td>
+</td>
 </tr>
 
 <tr><th colspan="3" align="right"><hr></th></tr>
