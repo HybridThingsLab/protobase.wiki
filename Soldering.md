@@ -153,5 +153,92 @@ If you have never soldered in your life before, check out the complete beginners
 | Choose the right soldering-tip | You can now start soldering | **Always switch off the power after operation!** |
 
 
+<table table-layout="fixed" width="100%">
+
+<tr>
+<th width="33%">STEP 1 </th>
+<th width="33%">STEP 2 </th>
+<th width="33%">STEP 3</th>
+<tr>
+
+<tr>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0395.jpg"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0429.jpg"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/Tutorial/IMG_0399.jpg"></td>
+</tr>
+
+<tr><td colspan="3"></td></tr>
+
+<tr>
+<td><li>Move the laser aside by using the arrows in the Panel.</li></td>
+
+<td>
+<li><b>Don't open the cover before the "beep-sound"</b>.</li>
+<li>This time is needed to exhaust the <b>toxic fumes</b> generated during the cutting process.</li>
+</td>
+
+<td>
+<li>Remove cut elements.</li>
+<li>Clean up templates.</li>
+</td>
+</tr>
+
+<tr><th colspan="3" align="right"><hr></th></tr>
+
+<tr>
+<th width="33%"> STEP 9.4 </th>
+<th width="33%"> STEP 9.5 </th>
+<th width="33%"></th>
+<tr>
+
+<tr>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.4.png"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.5.png"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png"></td>
+</tr>
+
+<tr><td colspan="3"></td></tr>
+
+<tr>
+<td>
+<li>Wait until the <b>ventilation switches off</b>.</li>
+<li>Afterwards close its <b>valve</b>.</li>
+</td>
+
+<td>
+<li>Close the right outter valve of the <b>compressor</b>.</li>
+<li>Afterwards, <b>switch off</b> the compressor</li>
+</td>
+<td></td>
+</tr>
+
+<tr><th colspan="3" align="right"><hr></th></tr>
+
+<tr>
+<th width="33%"> STEP 9.6 </th>
+<th width="33%"> STEP 9.7 </th>
+<th width="33%"> STEP 9.8 </th>
+<tr>
+
+<tr>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.6.png"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.7.png"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/LC9.8.png"></td>
+</tr>
+
+<tr><td colspan="3"></td></tr>
+
+<tr>
+<td><li>Switch of the cooling system.</li></td>
+<td>
+<li>Turn off the lasercutter by pulling out the keys</li>
+<li>Stow the keys in the safe.</li>
+</td>
+<td><li>Pull in the air hose and close the window.</li></td>
+</tr>
+
+</table>
+
+
 
 
