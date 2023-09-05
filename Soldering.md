@@ -82,18 +82,53 @@ Fluxes promotes wetting of the solder at the surface of the solder joint. In thi
 
 <img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/solderstation_new_01.jpg">
 
+<table table-layout="fixed" width="100%">
+<tr>
+<th width="5%"></th>
+<th width="15%">Name</th>
+<th width="80%">Description</th>
+</tr>
 
-![](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Soldering/solderstation_new_01.jpg)
-**Overview**
-| | **Name** | **Description** |
-| :------------- | :-------------: | :------------- |
-| **#1** | Fume Extraction | / |
-| **#2** | Soldering Station | / |
-| **#2.1** | Solder Tips | Here you can change your soldering tip. There are Tips with different scopes. Which one you need depends on how big your soldering point is. |
-| **#2.2** | Tip Cleaner | When the soldering tip is inserted, it is cleaned and excess solder is removed. |
-| **#2.3** | Sponge | During the soldering process, excess solder can be removed using the sponge. |
-| **#2.4** | Terminal | Here you can specify your soldering settings. For instance setting up the temperature of the soldering iron. |
-| **#3** | Solder Vise | / |
+<tr><td colspan="3"></td></tr>
+
+<tr><th>1</th>
+<th align="left">Fume Extraction</th>
+<td>Should always be running while you solder, to suck all the toxic fumes</td>
+</tr>
+
+<tr><th>2</th>
+<th align="left">Soldering Station</th>
+<td></td>
+</tr>
+
+<tr><th>2.1</th>
+<th align="left">Solder Tips</th>
+<td>Here you can change your soldering tip. <br>
+There are Tips with different scopes. Which one you need depends on how big your soldering point is.</td>
+</tr>
+
+<tr><th>2.2</th>
+<th align="left">Tip Cleaner</th>
+<td>When the soldering tip is inserted, it is cleaned and excess solder is removed.</td>
+</tr>
+
+<tr><th>2.3</th>
+<th align="left">Sponge</th>
+<td>During the soldering process, excess solder can be removed using the sponge.</td>
+</tr>
+
+<tr><th>2.4</th>
+<th align="left">Terminal</th>
+<td>Here you can specify your soldering settings. For instance setting up the temperature of the soldering iron.</td>
+</tr>
+
+<tr><th>3</th>
+<th align="left">Solder Vise</th>
+<td>The Solder Vise is used to fix the individual components. <br>
+Makes it much easier to get a clean joint </td>
+</tr>
+
+
 
 <br><br>
 # TUTORIAL
