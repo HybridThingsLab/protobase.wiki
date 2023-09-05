@@ -127,6 +127,7 @@ There are Tips with different scopes. Which one you need depends on how big your
 <td>The Solder Vise is used to fix the individual components. <br>
 Makes it much easier to get a clean joint </td>
 </tr>
+</table>
 
 
 
