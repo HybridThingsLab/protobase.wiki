@@ -4,7 +4,7 @@ If you want to build a Prototype which includes electronic Parts it's convenient
 
 # PREPARATION
 
-## Material
+## Which Material should I use?
 
 Important for the Material:
 * The **material size** must not exceed the value <u>70cm x 120cm</u>
@@ -54,7 +54,9 @@ Gögginger Str. 13A<br>
 For other Materials send us an Email or visit us in the Prototyping Lab.
 
 <br><br>
-## Vector file
+## How to set up the Vector file?
+
+
 Lasercutting works with a cutting-Map containing all the shapes to be cut or engraved. .  
 This Map is a **vector file (.svg).**
 
