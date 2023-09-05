@@ -64,8 +64,7 @@ This means that **CUTTING MAPS** can be created in any **vector-based graphic so
 + e.g. Illustrator, Inkscape, ...
 
 <table table-layout="fixed">
-<th width="5000">What is important when you set up your Vector File</th>
-</table>
+<th width="5000">What is important when you set up your Vector File?</th> </table>
 
 
 <table table-layout="fixed" width="100%">
