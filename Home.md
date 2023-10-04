@@ -16,7 +16,6 @@ M3.03
 # Team
 * Prof. Andreas Muxel
 * Elias Naphausen (Research Associate)
-* Lucas Jahn (Tutor)
 * Elias Ginter (Student Assistant)
 * Johannes Dejori (Student Assistant)
 * Timo Holzmann (Student Assistant)
