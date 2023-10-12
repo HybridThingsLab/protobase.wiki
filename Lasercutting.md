@@ -88,7 +88,7 @@ The Documents Colormode must be set to RGB-Color.
 In Adobe Illustrator there are <b>two ways</b> to set up the Colormode of your file.
 <hr>
 
-<b>Directly when creating the a new document by:</b><br>
+<b>Directly when creating a new document by:</b><br>
 <i>Preset Details >Advanced Options >Color Mode >RGB Color</I>
 
 
