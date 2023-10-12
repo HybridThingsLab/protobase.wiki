@@ -140,7 +140,7 @@ The stroke-weight must be set to <b>0.001 pt</b>.
 <br>
 <hr>
 <b>Tip:</b>
-The lines with Stirch thickness 0.001 pt are difficult to recognize. It is therefore advisable to set the line width as the very last step of editing.
+The lines with stroke thickness set to 0.001 pt are difficult to recognize. Therefore its advisable to set the line width as the very last step of editing.
 <br><br><br><br><br>
 </td>
 
@@ -171,8 +171,8 @@ The lines with Stirch thickness 0.001 pt are difficult to recognize. It is there
 <li>CMD + J To join these points.</li>
 </td>
 
-<td>Care must be taken that shapes do not overlap, or that you do not have duplicates on top of each other.
-This often happens when you work a lot with copy & paste.</td>
+<td>Take care that shapes don't overlap and also that no duplicates are stacked on top of each other.
+This often happens when you work a lot by copying & pasting.</td>
 </tr>
 </table>
 
