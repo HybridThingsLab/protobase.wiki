@@ -1,1 +1,29 @@
-Crimp tutorial
+Crimping is a crucial skill in the laboratory, essential for securely and reliably connecting cables, wires, and connectors. This tutorial will explain step-by-step how to perform crimping correctly, accompanied by images to help you achieve the best results.
+
+https://www.wikihow.com/Crimp-a-Wire
+
+# TOOLS IN THE LAB
+
+<table table-layout="fixed" width="100%">
+
+<tr>
+<th width="33%">Crimper </th>
+<th width="33%">Wire </th>
+<th width="33%">Connectors </th>
+<tr>
+
+<tr>
+<td><img src=""></td>
+<td><img src=""></td>
+<td><img src=""></td>
+</tr>
+
+<tr><td colspan="3"></td></tr>
+
+<tr>
+<td align="left">
+</td>
+<td></td>
+<td></td>
+</tr>
+</table>
