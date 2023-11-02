@@ -18,12 +18,14 @@ https://www.wikihow.com/Crimp-a-Wire
 <td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Connectors.png"></td>
 </tr>
 
-<tr><td colspan="3"></td></tr>
+<tr>
+<td colspan="3"></td>
+</tr>
 
 <tr>
-<td align="left">
-</td>
-<td></td>
-<td></td>
+<td align="left">In the Lab we have two different types of crimping tools, which work the same way.</td>
+<td>We provide different wires with different diameters and colors.</td>
+<td>We have many different connectors and isolators for connecting your crimped wires.</td>
+
 </tr>
 </table>
