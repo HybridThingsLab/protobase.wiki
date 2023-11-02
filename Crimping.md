@@ -14,7 +14,7 @@ https://www.wikihow.com/Crimp-a-Wire
 
 <tr>
 <td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Crimper.png"></td>
-<td><img src=""></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Wire.png"></td>
 <td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Connectors.png"></td>
 </tr>
 
