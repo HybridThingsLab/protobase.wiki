@@ -12,7 +12,7 @@ Another option would be to check one of the webpages specified for 3D-Print-Mode
 
 ## Assets from the Web
 
-### Printable
+### PRINTABLES
 
 
-### Other Webpage
+### THINGYVERSE
