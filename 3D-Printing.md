@@ -24,4 +24,4 @@ Another option would be to check one of the webpages specified for 3D-Print-Mode
 ## Slicing 
 
 
-# PRINTED IN THE PROTOTYPE LAB
+# PRINTED INSIDE PROLAB
