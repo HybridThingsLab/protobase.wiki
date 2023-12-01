@@ -25,11 +25,16 @@ Another option would be to check one of the webpages specified for 3D-Print-Mode
 </tr>
 
 <tr>
-<td> The oficial page for printable models launched from PRUSA the Brand of our 3D-Printers.
+<td> <b>The oficial page for printable models launched from PRUSA the Brand of our 3D-Printers.</b>
+<br><br>
 <li>The Database contains more than 500.000 objects for different Areas like “living”, “learning” and even “clothing”.</li>
 </td>
 
-<td></td>
+<td>
+<b>UltiMakers's Thingiverse is a thriving design community for discovering, making, and sharing 3D printable things.</b>
+<br><br>
+<li>Thingiverse contains more than 2.5 million things, and that number is growing every day.</li>
+</td>
 </tr>
 
 <tr>
