@@ -13,7 +13,7 @@ Another option would be to check one of the webpages specified for 3D-Print-Mode
 ## Assets from the Web
 
 
-<table table-layout="fixed" width="100%">
+<table table-layout="fixed" width="300px">
 <tr>
 <th width="50%">PRINTABLES</th>
 <th width="50%">THINGYVERSE</th>
@@ -25,10 +25,8 @@ Another option would be to check one of the webpages specified for 3D-Print-Mode
 </tr>
 
 <tr>
-<td> Our Standartmaterial
-<li>Its super light and thin. </li>
-Perfect for <b>BOXES</b> or <b>FACINGS</b> of Prototyps.
-<li>Anywhere you would use cardboard to cover a prototype. MDF is super sturdy and makes your prototype look more premium.</li>
+<td> The oficial page for printable models launched from PRUSA the Brand of our 3D-Printers.
+<li>The Database contains more than 500.000 objects for different Areas like “living”, “learning” and even “clothing”.</li>
 </td>
 
 <td></td>
