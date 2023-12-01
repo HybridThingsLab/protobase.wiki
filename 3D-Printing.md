@@ -13,10 +13,10 @@ Another option would be to check one of the webpages specified for 3D-Print-Mode
 ## Assets from the Web
 
 
-<table table-layout="fixed" width="300px">
+<table table-layout="fixed" width="100%">
 <tr>
-<th>PRINTABLES</th>
-<th>THINGYVERSE</th>
+<th width="50%">PRINTABLES</th>
+<th width="50%">THINGYVERSE</th>
 </tr>
 
 <tr>
@@ -33,19 +33,15 @@ Another option would be to check one of the webpages specified for 3D-Print-Mode
 </tr>
 
 <tr>
-<th colspan="3" align="left" >Get Models Here:</th>
+<th colspan="2" align="left" >Get Models Here:</th>
 </tr>
 
 <tr>
-<td> <a href="https://www.printables.com/de">Printables</a><br></td>
-<td> <a href="https://www.thingiverse.com">Thingyverse</a></td>
-
+<td align="center"> <a href="https://www.printables.com/de">Printables</a><br></td>
+<td align="center"> <a href="https://www.thingiverse.com">Thingyverse</a></td>
 </tr>
 
-
 </table>
-
-
 
 ### printables.com
 
