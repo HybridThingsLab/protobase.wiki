@@ -15,8 +15,8 @@ Another option would be to check one of the webpages specified for 3D-Print-Mode
 
 <table table-layout="fixed" width="300px">
 <tr>
-<th width="50%">PRINTABLES</th>
-<th width="50%">THINGYVERSE</th>
+<th>PRINTABLES</th>
+<th>THINGYVERSE</th>
 </tr>
 
 <tr>
