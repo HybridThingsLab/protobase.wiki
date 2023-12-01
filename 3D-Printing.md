@@ -66,6 +66,8 @@ Another option would be to check one of the webpages specified for 3D-Print-Mode
 <td>s</td>
 <td>s</td>
 </tr>
+</table>
+
 
 <tr>
 <td colspan="2">
@@ -75,8 +77,6 @@ The printers need a format which is called .gcode. To transfer the .stl files in
 </td>
 
 </tr>
-
-</table>
 
 
 
