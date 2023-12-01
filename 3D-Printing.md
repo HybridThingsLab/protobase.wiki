@@ -65,24 +65,7 @@ wbhjbwkjbwskjbwxbnkjnwxjklbwxkjbw
 # bnnn
 wbhjbwkjbwskjbwxbnkjnwxjklbwxkjbw
 
-<table table-layout="fixed" width="100%">
-<tr>
-<th width="33%"></th>
-<th width="33%"></th>
-<th width="33%"></th>
 
-</tr>
-<tr>
-<td>
-When you have chosen a model, you can observe the single parts by going on Files. Also you gonna find a Download Button for each of the Elements within your preffered Model.
-<li>The Dataformat of the Parts will be a .stl file format. However, this file format can’t be transfered to the printer. </li>
-<li>The printers need a format which is called .gcode. </li>
-To transfer the .stl files into .gcode we use a method called slicing. Therefore we need a tool which is called PRUSA SLICER.
-</td>
-
-<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/assets/printables_files.png" alt="page printables></td>
-</tr>
-</table>
 
 
 
@@ -97,3 +80,9 @@ To transfer the .stl files into .gcode we use a method called slicing. Therefore
 
 
 # PRINTED INSIDE PROLAB
+<td>
+When you have chosen a model, you can observe the single parts by going on Files. Also you gonna find a Download Button for each of the Elements within your preffered Model.
+<li>The Dataformat of the Parts will be a .stl file format. However, this file format can’t be transfered to the printer. </li>
+<li>The printers need a format which is called .gcode. </li>
+To transfer the .stl files into .gcode we use a method called slicing. Therefore we need a tool which is called PRUSA SLICER.
+</td>
