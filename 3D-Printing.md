@@ -20,8 +20,8 @@ Another option would be to check one of the webpages specified for 3D-Print-Mode
 </tr>
 
 <tr>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Material_mdf.jpg" alt="Italian Trulli"></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/Placeholder.png" alt="Italian Trulli"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/assets/logo_printables.png" alt="logo printables"></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/assets/logo_thingyverse.png" alt="logo thingyverse"></td>
 </tr>
 
 <tr>
@@ -32,20 +32,16 @@ Perfect for <b>BOXES</b> or <b>FACINGS</b> of Prototyps.
 </td>
 
 <td></td>
-
-<td></td>
 </tr>
 
 <tr>
-<th colspan="3" align="left" >Where can I get those Materials?</th>
+<th colspan="3" align="left" >Get Models Here:</th>
 </tr>
 
 <tr>
-<td> <a href="https://www.mahler.de/Standorte/Augsburg"> Mahler Göggingen </a><br>
+<td> <a href="https://www.printables.com/de">Printables</a><br></td>
+<td> <a href="https://www.thingiverse.com">Thingyverse</a></td>
 
-</td>
-<td></td>
-<td></td>
 </tr>
 
 
