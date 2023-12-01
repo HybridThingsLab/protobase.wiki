@@ -53,32 +53,31 @@ Another option would be to check one of the webpages specified for 3D-Print-Mode
 
 <table table-layout="fixed" width="100%">
 <tr>
-<th>After you have chosen your model</th>
-<th>dddd</th>
+<th colspan="3">After you have chosen your model</th>
 </tr>
 
 <tr>
-<td width="66%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/assets/printables_page.png" alt="page printables>
+<td colspan="3"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/assets/printables_page.png" alt="page printables>
 </td>
-<td>dddd</td>
 </tr>
 
+<tr>
+<td>s</td>
+<td>s</td>
+<td>s</td>
+</tr>
 
 <tr>
-<td>
+<td colspan="2">
 When you have chosen a model, you can observe the single parts by going on Files. Also you gonna find a Download Button for each of the Elements within your preffered Model.
 The Dataformat of the Parts will be a .stl file format. However, this file format can’t be transfered to the printer. 
 The printers need a format which is called .gcode. To transfer the .stl files into .gcode we use a method called slicing. Therefore we need a tool which is called PRUSA SLICER.
 </td>
 
-<td td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/assets/printables_files.png" alt="logo printables"></td>
 </tr>
 
 </table>
 
-When you have chosen a model, you can observe the single parts by going on Files. Also you gonna find a Download Button for each of the Elements within your preffered Model.
-The Dataformat of the Parts will be a .stl file format. However, this file format can’t be transfered to the printer. 
-The printers need a format which is called .gcode. To transfer the .stl files into .gcode we use a method called slicing. Therefore we need a tool which is called PRUSA SLICER.
 
 
 
