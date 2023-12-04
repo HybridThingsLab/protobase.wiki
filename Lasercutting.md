@@ -7,10 +7,11 @@ If you want to build a Prototype which includes electronic Parts it can be conve
 <li>that components will be <b>protected</b> from outer impacts</li>
 <li>could <b>improve the aesthetic</b> of your prototype <br><i>if you want to show it in an exhibition or 
 put it inside your portfolio.</i></li>
+<br>
 
-
-
-In the Prototyping Lab we can do Lasercutting for you. 
+<table table-layout="fixed">
+<th width="5000">In the Prototyping Lab we can do Lasercutting for you!</th> </table>
+<br>
 Where to find <b>inspiration</b> and how to <b>set up the files</b> necessary for us to cut your stuff you will find below. 
 # PREPARATION
 
