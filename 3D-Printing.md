@@ -1,8 +1,7 @@
-![3D Printer](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/printer.jpg)
+<img align="center" height="500px" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/printer_main.png" alt="3D Printer while printing">
 
 
 
-... coming soon
 
 
 # WHERE TO GET ASSETS
