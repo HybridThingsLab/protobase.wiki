@@ -1,4 +1,4 @@
-<img align="center" height="400px" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/printer_main.png" alt="3D Printer while printing">
+<img align="center" width="100%" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/printer_main.png" alt="3D Printer while printing">
 
 
 
