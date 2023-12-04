@@ -1,11 +1,6 @@
 <img align="center" width="100%" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/lasercutter_main.png" alt="image of lasercutter">
 
-<br>
-
-
-
-<table table-layout="fixed">
-<th width="5000">We do Lasercutting for you!</th> </table>
+# WE DO LASERCUTTING FOR YOU
 If you want to build a Prototype which includes electronic Parts it's convenient to get yourself a case so that the components will be protected from outer impacts. Moreover for aesthetic reasons. Your Prototype will just look better coming in a proper case.
 
 # PREPARATION
