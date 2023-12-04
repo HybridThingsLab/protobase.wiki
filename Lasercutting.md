@@ -11,7 +11,6 @@ put it inside your portfolio.</i></li>
 
 <table table-layout="fixed">
 <th width="5000">In the Prototyping Lab we can do Lasercutting for you!</th> </table>
-<br>
 Where to find <b>inspiration</b> and how to <b>set up the files</b> necessary for us to cut your stuff you will find below. 
 # PREPARATION
 
