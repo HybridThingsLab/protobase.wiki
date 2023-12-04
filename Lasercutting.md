@@ -69,7 +69,27 @@ This means that **CUTTING MAPS** can be created in any **vector-based graphic so
 
 <table table-layout="fixed" width="100%">
 <tr>
-<th  align="left" colspan="2"> 1 Colormode</th>
+<th  align="left" colspan="2"> 1 Filesize</th>
+</tr>
+
+<tr>
+<td width="66%"> First of all its important to set the right filesize. 
+<hr>
+<li>The surface of the laser-cutter is limited to <b>70cm x 120cm</b></li>
+<li>in Illustrator you can set the filesiz when you open a new document.</li>
+<li>to be on the <b>right scale</b> pick the millimeter option in the dropdown on the right.</li>
+
+</td>
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/filesize.png"></td>
+</tr>
+
+
+</table>
+
+
+<table table-layout="fixed" width="100%">
+<tr>
+<th  align="left" colspan="2"> 2 Colormode</th>
 </tr>
 
 <tr>
@@ -105,7 +125,7 @@ In Adobe Illustrator there are <b>two ways</b> to set up the Colormode of your f
 
 <table table-layout="fixed" width="100%">
 <tr>
-<th  align="left" colspan="3">2 Stroke-Settings</th>
+<th  align="left" colspan="3">3 Stroke-Settings</th>
 </tr>
 
 <tr>
@@ -150,7 +170,7 @@ The lines with stroke thickness set to 0.001 pt are difficult to recognize. Ther
 
 <table table-layout="fixed" width="100%">
 <tr>
-<th  align="left" colspan="3">3 CLOSE PATHS</th>
+<th  align="left" colspan="3">4 CLOSE PATHS</th>
 </tr>
 
 <tr>
