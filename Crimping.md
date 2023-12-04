@@ -1,4 +1,4 @@
-<img width="80%" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/CRIMP2.JPG">
+<img width="100%" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/CRIMP2.JPG">
 
 ## CRIMPING
 Crimping is a crucial skill in the laboratory, essential for securely and reliably connecting cables, wires, and connectors. This tutorial will explain step-by-step how to perform crimping correctly, accompanied by images to help you achieve the best results.
