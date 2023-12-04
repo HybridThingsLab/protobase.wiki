@@ -96,9 +96,3 @@ When you have chosen a model, you can observe the single parts by going on Files
 
 
 # PRINTED INSIDE PROLAB
-<td>
-When you have chosen a model, you can observe the single parts by going on Files. Also you gonna find a Download Button for each of the Elements within your preffered Model.
-<li>The Dataformat of the Parts will be a .stl file format. However, this file format can’t be transfered to the printer. </li>
-<li>The printers need a format which is called .gcode. </li>
-To transfer the .stl files into .gcode we use a method called slicing. Therefore we need a tool which is called PRUSA SLICER.
-</td>
