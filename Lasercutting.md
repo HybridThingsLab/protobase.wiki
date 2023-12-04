@@ -3,9 +3,14 @@
 # LASERCUTTING
 Using laser cutting, any 2D shapes can be cut from various materials in a matter of seconds.
 
-If you want to build a Prototype which includes electronic Parts its convenient to get yourself a case so that components will be protected from outer impacts. Moreover a case could improve the aesthetic of your Prototype if you want to show it in an exhibition or 
-put it inside your portfolio.
+If you want to build a Prototype which includes electronic Parts it can be convenient to get yourself a case 
+<li>that components will be <b>protected</b> from outer impacts</li>
+<li>could <b>improve the aesthetic</b> of your prototype <br><i>if you want to show it in an exhibition or 
+put it inside your portfolio.</i></li>
 
+In the Prototyping Lab we can do Lasercutting for you. 
+
+Where to find <b>inspiration</b> and how to <b>set up the files</b> necessary for us to cut your stuff you will find below. 
 # PREPARATION
 
 ## Material
