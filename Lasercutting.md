@@ -451,7 +451,9 @@ Afterwards click on the <b>Download</b> button and you will find a .svg file in 
 
 
 <br>
+
 ## 2 Software
+
 <table table-layout="fixed" width="100%">
 
 <tr>
@@ -539,6 +541,7 @@ Afterwards click on the <b>Download</b> button and you will find a .svg file in 
 
 </table>
 <br>
+
 ## 3 While Cutting
 
 <table table-layout="fixed" width="100%">
@@ -602,6 +605,7 @@ If you need to <b>open the laser-cutter </b>by any reason.
 </table>
 
 <br>
+
 ## 4 After Cutting
 
 <table table-layout="fixed" width="100%">
