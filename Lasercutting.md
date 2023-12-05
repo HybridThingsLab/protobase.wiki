@@ -219,8 +219,8 @@ https://github.com/HybridThingsLab/protobase/assets/64483226/514efc8c-afb5-4ce2-
 
 
 <br><br>
+### ASSETS FROM THE WEB
 <table table-layout="fixed">
-<th width="5000" align="left"><h3>Boxes.py</h3></th>
 </table>
 
 
