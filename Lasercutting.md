@@ -265,6 +265,22 @@ Afterwards click on the <b>Download</b> button and you will find a .svg file in 
 <li><b>Important:</b> set the burn-correction = 0 </li>
 </td></tr>
 </table>
+
+
+<br><br>
+# CUTTED INSIDE PROLAB
+
+<table table-layout="fixed" width="100%">
+
+<tr>
+<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy3.png"></td>
+<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy4.png"></td>
+<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy3.png"></td>
+<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy4.png"></td>
+<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy3.png"></td>
+</tr>
+
+</table>
   
 <br><br>
 # LASERCUTTING TUTORIAL
