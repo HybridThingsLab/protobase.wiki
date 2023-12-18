@@ -97,3 +97,18 @@ When you have chosen a model, you can observe the single parts by going on Files
 
 
 # PRINTED INSIDE PROLAB
+
+<table table-layout="fixed" width="100%">
+
+<tr>
+<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/printed/textiles.png"></td>
+<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/printed/tabs.png"></td>
+<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/printed/placeholder.png"></td>
+<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/printed/placeholder.png"></td>
+<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/printed/placeholder.png"></td>
+</tr>
+
+
+
+</tr>
+</table>
