@@ -273,11 +273,11 @@ Afterwards click on the <b>Download</b> button and you will find a .svg file in 
 <table table-layout="fixed" width="100%">
 
 <tr>
-<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy3.png"></td>
-<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy4.png"></td>
-<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy3.png"></td>
-<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy4.png"></td>
-<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/BoxesPy3.png"></td>
+<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/cutted/boxpy.png"></td>
+<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/cutted/boxtimo.png"></td>
+<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/cutted/litho.png"></td>
+<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/cutted/placeholder.png"></td>
+<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Lasercutting/cutted/placeholder.png"></td>
 </tr>
 
 </table>
