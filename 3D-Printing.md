@@ -103,8 +103,8 @@ When you have chosen a model, you can observe the single parts by going on Files
 <tr>
 <td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/printed/textiles.png"></td>
 <td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/printed/tabs.png"></td>
-<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/printed/placeholder.png"></td>
-<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/printed/placeholder.png"></td>
+<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/printed/linear_aktuator.png"></td>
+<td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/printed/litho.png"></td>
 <td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/printed/placeholder.png"></td>
 </tr>
 
