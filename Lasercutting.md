@@ -268,7 +268,7 @@ Afterwards click on the <b>Download</b> button and you will find a .svg file in 
 
 
 <br><br>
-## CUTTED INSIDE PROLAB
+## Cutted inside Pro-Lab
 
 <table table-layout="fixed" width="100%">
 
