@@ -96,7 +96,7 @@ When you have chosen a model, you can observe the single parts by going on Files
 ## Filamentwechsel
 
 
-# PRINTED INSIDE PROLAB
+# PRINTED INSIDE PROTOTYPING LAB
 
 <table table-layout="fixed" width="100%">
 
