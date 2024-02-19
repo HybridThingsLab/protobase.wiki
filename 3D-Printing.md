@@ -93,6 +93,12 @@ When you have chosen a model, you can observe the single parts by going on Files
 
 # TUTORIAL
 ## Slicing
+First of all you need to install the app PRUSA SLICER on your device.
+<table table-layout="fixed"><a href="https://www.prusa3d.com/de/page/prusaslicer_424/">
+<th width="5000">Download Prusa Slicer!</th></a> </table>
+
+
+
 ## Filamentwechsel
 
 
