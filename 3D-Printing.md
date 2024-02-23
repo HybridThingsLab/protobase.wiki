@@ -131,9 +131,37 @@ Both works, but the surface tool is a little easier to use.
 </td>
 <td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/align-object-2.svg"></td>
 </tr>
+</table>
 
 
+<table table-layout="fixed" width="100%">
+<tr>
+<th  align="left" colspan="2"> 2 Print Settings</th>
+</tr>
 
+<tr>
+<td width="66%"> After opening the PRUSA SLICER you can drag and drop your downloaded .stl file in to the working space.
+The alignment of the 3d model on the stage is very important.  
+<hr>
+<li><b>You can't print in air.</b></li>
+<li>Floating areas must be supported.</li>
+<li>Rotate the model in a way so that there are as little floating parts as possible </li>
+
+</td>
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/print-settings-1.svg"></td>
+</tr>
+
+<tr>
+<td width="66%">To rotate the Modell you can either choose the rotation tool or the surface-tool.
+Both works, but the surface tool is a little easier to use.
+<hr>
+<li>When you select the surface-tool Prusa Slicer will automatically highlight all plain surffaces.</li>
+<li>If you click on one of the marked areas, the model is automatically aligned so that this specific area is grounded.</li>
+
+
+</td>
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/align-object-2.svg"></td>
+</tr>
 </table>
 
 
