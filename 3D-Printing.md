@@ -148,7 +148,7 @@ The alignment of the 3d model on the stage is very important.
 <li>Rotate the model in a way so that there are as little floating parts as possible </li>
 
 </td>
-<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/print-settings-1.svg"></td>
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/print-settings-1.png"></td>
 </tr>
 
 <tr>
