@@ -140,27 +140,30 @@ Both works, but the surface tool is a little easier to use.
 </tr>
 
 <tr>
-<td width="66%"> After opening the PRUSA SLICER you can drag and drop your downloaded .stl file in to the working space.
-The alignment of the 3d model on the stage is very important.  
-<hr>
-<li><b>You can't print in air.</b></li>
-<li>Floating areas must be supported.</li>
-<li>Rotate the model in a way so that there are as little floating parts as possible </li>
+<td width="66%"> On the right side of the window you find a menue containing various settings you have to determine before you can start the slicing process. 
 
 </td>
 <td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/print-settings-1.png"></td>
 </tr>
 
 <tr>
-<td width="66%">To rotate the Modell you can either choose the rotation tool or the surface-tool.
-Both works, but the surface tool is a little easier to use.
+<td width="66%">
+<b>1. Print-Settings</b>
+<br>
+The first dropdown parameter determines two things:
+<li>Layer-Height</li>
+<li>Speed-Property (UPPERCASE)</li>
 <hr>
-<li>When you select the surface-tool Prusa Slicer will automatically highlight all plain surffaces.</li>
-<li>If you click on one of the marked areas, the model is automatically aligned so that this specific area is grounded.</li>
 
+The two Properties will influence two main properties of the Print:<br>
+The <b>vertical-resolution</b> and the <b>print-time</b>.
+
+The vertical Resolution increases the lower <b>layer-height</b> is set. However its not recommended to go less than 0.1mm because then the improvement in level of detail is small compared to the increased printing time.
+<br>
+Within a specific layer-height sometimes you can choose between the <b>speed-propertys</b> QUALITY and SPEED. This will primarily change the speed of the print head and affect both: resolution and layer-height
 
 </td>
-<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/align-object-2.svg"></td>
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/layer-height-1.png"></td>
 </tr>
 </table>
 
