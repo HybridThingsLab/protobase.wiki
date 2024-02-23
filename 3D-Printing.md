@@ -134,10 +134,9 @@ Both works, but the surface tool is a little easier to use.
 </table>
 
 
+### Print Settings
+
 <table table-layout="fixed" width="100%">
-<tr>
-<th  align="left" colspan="2"> 2 Print Settings</th>
-</tr>
 
 <tr>
 <td width="66%"> On the right side of the window you find a menue containing various settings you have to determine before you can start the slicing process. 
@@ -146,10 +145,16 @@ Both works, but the surface tool is a little easier to use.
 <td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/print-settings-1.png"></td>
 </tr>
 
+</table>
+
+
+<table table-layout="fixed" width="100%">
+<tr>
+<th  align="left" colspan="2"> 1 Print Settings</th>
+</tr>
+
 <tr>
 <td width="66%">
-<b>1. Print-Settings</b>
-<br>
 The first dropdown parameter determines two things:
 <li>Layer-Height</li>
 <li>Speed-Property (UPPERCASE)</li>
@@ -166,6 +171,86 @@ Within a specific layer-height sometimes you can choose between the <b>speed-pro
 <td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/layer-height-1.png"></td>
 </tr>
 </table>
+
+
+<table table-layout="fixed" width="100%">
+<tr>
+<th  align="left" colspan="2"> 2 Fillament</th>
+</tr>
+
+<tr>
+<td width="66%">
+Select the material you prefer. In the Prototyping Lab we offer the following materials:
+<hr>
+<li> <b>PLA</b> - the standart Material</li>
+Hard, strong, but brittle. Low resistance to heat.
+<li> <b>PETG</b> </li>
+Resistance to humidity and chemicals. High transparency & Food safe
+</td>
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/print-settings-ph.png"></td>
+</tr>
+</table>
+
+<table table-layout="fixed" width="100%">
+<tr>
+<th  align="left" colspan="2"> 3 Printer</th>
+</tr>
+
+<tr>
+<td width="66%">
+Here you need to select the right Printer.
+<br>
+In our case its: 
+<li>Original Prusa i3 MK3S & MK3S+</li>
+<hr>
+Take care that the right NOZZLE SIZE is selected.
+<li>The option without nozzle-specification within the name: =>  0.4mm nozzle</li>
+
+</td>
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/print-settings-printer.png"></td>
+</tr>
+</table>
+
+<table table-layout="fixed" width="100%">
+<tr>
+<th  align="left" colspan="2"> 4 Supports</th>
+</tr>
+
+<tr>
+<td width="66%">
+Here you need to select the right Printer.
+<br>
+In our case its: 
+<li>Original Prusa i3 MK3S & MK3S+</li>
+<hr>
+Take care that the right NOZZLE SIZE is selected.
+<li>The option without nozzle-specification within the name: =>  0.4mm nozzle</li>
+
+</td>
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/print-settings-ph.png"></td>
+</tr>
+</table>
+
+<table table-layout="fixed" width="100%">
+<tr>
+<th  align="left" colspan="2"> 5 Infill Printer</th>
+</tr>
+
+<tr>
+<td width="66%">
+Here you need to select the right Printer.
+<br>
+In our case its: 
+<li>Original Prusa i3 MK3S & MK3S+</li>
+<hr>
+Take care that the right NOZZLE SIZE is selected.
+<li>The option without nozzle-specification within the name: =>  0.4mm nozzle</li>
+
+</td>
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/print-settings-ph.png"></td>
+</tr>
+</table>
+
 
 
 
