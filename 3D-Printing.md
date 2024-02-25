@@ -121,7 +121,7 @@ The alignment of the 3d model on the stage is very important.
 </tr>
 
 <tr>
-<td width="66%">To rotate the Modell you can either choose the rotation tool or the surface-tool.
+<td width="66%">To <b>rotate the Modell</b> you can either choose the rotation tool or the surface-tool.
 Both works, but the surface tool is a little easier to use.
 <hr>
 <li>When you select the surface-tool Prusa Slicer will automatically highlight all plain surffaces.</li>
@@ -156,15 +156,18 @@ Both works, but the surface tool is a little easier to use.
 <tr>
 <td width="66%">
 The first dropdown parameter determines two things:
-<li>Layer-Height</li>
-<li>Speed-Property (UPPERCASE)</li>
+<li><b>Layer-Height</b></li>
+<li><b>Speed-Property</b>(UPPERCASE)</li>
 <hr>
 
 The two Properties will influence two main properties of the Print:<br>
 The <b>vertical-resolution</b> and the <b>print-time</b>.
 
-The vertical Resolution increases the lower <b>layer-height</b> is set. However its not recommended to go less than 0.1mm because then the improvement in level of detail is small compared to the increased printing time.
-<br>
+<li><b>The layer height determines the vertical resolution!</b></li>
+In the 3D-print-process the extruder stacks lines of material on top of each other.
+The thinner those lines are the better the resolution of the surface.<br>
+However its recommended to <b>not go less than 0.1mm</b> because the improvement in level of detail is small compared to the increased printing time.
+<br><br>
 Within a specific layer-height sometimes you can choose between the <b>speed-propertys</b> QUALITY and SPEED. This will primarily change the speed of the print head and affect both: resolution and layer-height
 
 </td>
