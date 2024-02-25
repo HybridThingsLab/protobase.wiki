@@ -246,21 +246,39 @@ To not run in this problem you should always use the on-build-plate option if yo
 
 <table table-layout="fixed" width="100%">
 <tr>
-<th  align="left" colspan="2"> 5 Infill Printer</th>
+<th  align="left" colspan="2"> 5 Infill</th>
 </tr>
 
 <tr>
 <td width="66%">
-Here you need to select the right Printer.
-<br>
-In our case its: 
-<li>Original Prusa i3 MK3S & MK3S+</li>
+The infill determines how densely your model is filled with material and which structure is used.
+Inner supports are important for the stability of the model. Without inner fill the top layers would float. <br><br>
+The infill influences:
+<li><b>Print time</b></li>
+<li><b>Structural strength of the print</b></li>
+<li><b>Filament usage</b></li>
+
 <hr>
-Take care that the right NOZZLE SIZE is selected.
-<li>The option without nozzle-specification within the name: =>  0.4mm nozzle</li>
+<li><b>Filling density</b></li>
+Most Modells can be print with <b>10 - 15% infill</b>.<br>
+If you need the model to be heavier, want more compression resistance or higher stiffness, you can increase the infill. 
+More than 30% infill is super rare (100% infill would force the inner structure to be linear). 
+<br><br>
+<li><b>Mesh-structure</b></li>
+There are a lot of 
+<a href="https://help.prusa3d.com/article/infill-patterns_177130">different mesh-types</a> for infill.<br>
+The <b>Gyroid</b> is one of the best infills.
+Its 3D which results in equal strength in all directions. It can be printed fairly quickly and it has a good strength/weight ratio.<br>
+</td>
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/print-settings-infill.png"></td>
+<tr>
+<td colspan="2">
+<b>To choose the Gyroid you need to do the following:</b> <br>
+In the top middle part of the working area choose<br>
+Printsettings > Infill > Fill pattern.
 
 </td>
-<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/print-settings-ph.png"></td>
+</tr>
 </tr>
 </table>
 
@@ -286,7 +304,6 @@ Take care that the right NOZZLE SIZE is selected.
 <td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/printed/litho.png"></td>
 <td width="20%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/printed/placeholder.png"></td>
 </tr>
-
 
 
 </tr>
