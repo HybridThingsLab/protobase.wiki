@@ -201,7 +201,7 @@ Resistance to humidity and chemicals. High transparency & Food safe
 Here you need to select the right Printer.
 <br>
 In our case its: 
-<li>Original Prusa i3 MK3S & MK3S+</li>
+<li><b>Original Prusa i3 MK3S & MK3S+</b></li>
 <hr>
 Take care that the right NOZZLE SIZE is selected.
 <li>The option without nozzle-specification within the name: =>  0.4mm nozzle</li>
@@ -218,16 +218,26 @@ Take care that the right NOZZLE SIZE is selected.
 
 <tr>
 <td width="66%">
-Here you need to select the right Printer.
-<br>
-In our case its: 
-<li>Original Prusa i3 MK3S & MK3S+</li>
+Floating areas must be supported. It cant be printed in air. To automatically generate supports you can use two options.
+
+<li><b>Support on build plate only.</b></li>
+<li><b>Everywhere</b></li>
 <hr>
-Take care that the right NOZZLE SIZE is selected.
-<li>The option without nozzle-specification within the name: =>  0.4mm nozzle</li>
+
+<li><b>Fast approach: supports everywhere</b></li>
+Prusa-Slicer automatically calculates the Areas which need to be supported and builds supports.
+Keep in mind that supports need to be printed, meaning they will <b>increase the print time</b>.<br>
+Moreover in the <b>post-print-process</b> it will take time to remove the supports. 
+<br><br>
+<li><b>Avoid residue: supports on-build-plate only</b></li>
+Keep in mind that supports might not be removable without residue.
+To not run in this problem you should always use the on-build-plate option if your model allows it.
 
 </td>
-<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/print-settings-ph.png"></td>
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/print-settings-supports1.png"></td>
+</tr>
+<tr>
+<th colspan="2"> More Information about custom-supports below</th>
 </tr>
 </table>
 
