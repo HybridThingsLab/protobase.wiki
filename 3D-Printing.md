@@ -282,6 +282,8 @@ Printsettings > Infill > Fill pattern.
 </tr>
 </table>
 
+### Custom Supports
+
 
 
 
