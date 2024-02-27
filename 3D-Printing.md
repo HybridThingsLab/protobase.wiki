@@ -282,7 +282,11 @@ Printsettings > Infill > Fill pattern.
 </tr>
 </table>
 
+
+### Bridging
+
 ### Custom Supports
+
 
 
 
