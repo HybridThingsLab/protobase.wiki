@@ -248,7 +248,6 @@ To not run in this problem you should always use the on-build-plate option if yo
 <tr>
 <th  align="left" colspan="2"> 5 Infill</th>
 </tr>
-
 <tr>
 <td width="66%">
 The infill determines how densely your model is filled with material and which structure is used.
@@ -284,6 +283,62 @@ Printsettings > Infill > Fill pattern.
 
 
 ### Bridging
+Floating areas can actually be printed, at least up to a certain distance.  
+Bridging describes the ability of newer 3D printers to bridge the void between two supports. The floating part does not require any extra supports.
+
+<table table-layout="fixed" width="100%">
+<tr>
+<td width="100%">
+This provides two advantages:
+<li><b>time savings</b></li>
+<li><b>material savings</b></li>
+</td>
+</table>
+
+On one hand the printer has to print less support-material (Time/Material). On the other hand the time for post-processing and cleanup is omitted(Time).
+
+Bridging works by cooling the extruded plastic directly via the extruder's fans.
+* This requires the first layer of the bridge to be printed with a **low material flow** and **reduced speed**. This ensures that this first layer does not sag.
+***
+#### Bridge-Test
+<table table-layout="fixed" width="100%">
+<tr>
+<td width="100%">
+The Behaviour of the bridging is affected by two parameters.
+<li><b>material flow</b></li>
+<li><b>printing speed</b></li>
+</td>
+</table>
+
+<table table-layout="fixed" width="100%">
+
+<tr>
+<td width="50%"> 
+<b>Those Paramters vary based on the material is used.</b>
+<br><br>
+It is therefore recommended that you carry out a bridge test to determine the best parameter settings for your printer and the respective material.
+<hr>
+<li>bridge-test are printable models, which cover different distances by means of bridging.</li>
+<li>the test is carried out using various pairs of paramters (material flow/speed) to determine which length of distance can be covered without using supports.</li></td> 
+<td width="50%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/bridging/bridging-test.png"></td>
+</tr>
+</table>
+
+To be able to set these parameters, you must be in **expert mode**.
+* This mode can be accessed by clicking on the Expert button on the workspace.
+* The parameter settings can then be called up by right-clicking on the model.
+
+<table table-layout="fixed" width="100%">
+<tr>
+<td align="center" colspan="2"><img width="30%" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/bridging/bridging-expert.png"></td>
+</tr>
+
+<tr>
+<td align="center"><img  src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/bridging/bridging-mf.png"></td>
+<td align="center"><img  src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/bridging/bridging-speed.png"></td>
+</tr>
+</table>
+
 
 ### Custom Supports
 
