@@ -190,7 +190,7 @@ Hard, strong, but brittle. Low resistance to heat.
 <li> <b>PETG</b> </li>
 Resistance to humidity and chemicals. High transparency & Food safe
 </td>
-<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/print-settings-ph.png"></td>
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/print-settings-fillament.JPG"></td>
 </tr>
 </table>
 
@@ -335,7 +335,12 @@ To be able to set these parameters, you must be in **expert mode**.
 </tr>
 
 <tr>
-<td align="center"><img  src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/bridging/bridging-mf.png"></td>
+<td align="center">
+<a href="
+![](https://raw.githubusercontent.com/HybridThingsLab/protobase/main/wiki/docs/3D-Printing/slicing/bridging/bridging-mf.png)
+"
+<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/bridging/bridging-mf.png">
+</a></td>
 <td align="center"><img  src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/bridging/bridging-speed.png"></td>
 </tr>
 </table>
