@@ -335,7 +335,8 @@ To be able to set these parameters, you must be in **expert mode**.
 </tr>
 
 <tr>
-<td align="center"><a href="https://raw.githubusercontent.com/HybridThingsLab/protobase/main/wiki/docs/3D-Printing/slicing/bridging/bridging-speed.png
+<td align="center"><a href="
+![](https://raw.githubusercontent.com/HybridThingsLab/protobase/main/wiki/docs/3D-Printing/slicing/bridging/bridging-speed.png)
 ">
 <img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/bridging/bridging-mf.png"/>
 </a>
