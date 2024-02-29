@@ -317,9 +317,7 @@ The Behaviour of the bridging is affected by two parameters.
 <b>Those Paramters vary based on the material is used.</b>
 <br><br>
 It is therefore recommended that you carry out a 
-<a href="https://www.thingiverse.com/thing:476845">bridge test</a>
-
-to determine the best parameter settings for your printer and the respective material.
+<a href="https://www.thingiverse.com/thing:476845">bridge test</a> to determine the best parameter settings for your printer and the respective material.
 <hr>
 <li>bridge-test are printable models, which cover different distances by means of bridging.</li>
 <li>the test is carried out using various pairs of paramters (material flow/speed) to determine which length of distance can be covered without using supports.</li></td> 
