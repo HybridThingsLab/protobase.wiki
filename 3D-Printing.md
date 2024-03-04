@@ -283,34 +283,40 @@ Printsettings > Infill > Fill pattern.
 
 
 ### Bridging
-Floating areas can actually be printed, at least up to a certain distance.  
-Bridging describes the ability of newer 3D printers to bridge the void between two supports. The floating part does not require any extra supports.
-
 <table table-layout="fixed" width="100%">
 <tr>
 <td width="100%">
-This provides two advantages:
-<li><b>time savings</b></li>
-<li><b>material savings</b></li>
-</td>
-</table>
 
+Horizontally floating Areas (between two enforcers) can actually be printed, at least up to a certain distance.
+ 
+Bridging describes the ability of newer 3D printers to bridge the void between two supports. The floating part does not require any extra supports.
+</td>
+</tr>
+<tr><td width="100%">
+
+**This provides two advantages:**
+
+* time savings
+* material savings
+</td></tr>
+
+<tr><td>
 On one hand the printer has to print less support-material (Time/Material). On the other hand the time for post-processing and cleanup is omitted(Time).
 
 Bridging works by cooling the extruded plastic directly via the extruder's fans.
-* This requires the first layer of the bridge to be printed with a **low material flow** and **reduced speed**. This ensures that this first layer does not sag.
-***
+
+This requires the first layer of the bridge to be printed with a **low material flow** and **reduced speed**. This ensures that this first layer does not sag.
+</td></tr>
+</table>
+
 #### Bridge-Test
+
 <table table-layout="fixed" width="100%">
-<tr>
-<td width="100%">
+<tr><td colspan="2">
 The Behaviour of the bridging is affected by two parameters.
 <li><b>material flow</b></li>
 <li><b>printing speed</b></li>
-</td>
-</table>
-
-<table table-layout="fixed" width="100%">
+</td></tr>
 
 <tr>
 <td width="50%"> 
@@ -325,11 +331,15 @@ It is therefore recommended that you carry out a
 </tr>
 </table>
 
+<table table-layout="fixed" width="100%">
+
+<tr>
+<td colspan="2">
+
 To be able to set these parameters, you must be in **expert mode**.
 * This mode can be accessed by clicking on the Expert button on the workspace.
 * The parameter settings can then be called up by right-clicking on the model.
-
-<table table-layout="fixed" width="100%">
+</td></tr>
 <tr>
 <td align="center" colspan="2"><img width="30%" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/bridging/bridging-expert.png"></td>
 </tr>
