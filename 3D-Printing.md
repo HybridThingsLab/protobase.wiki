@@ -361,16 +361,14 @@ To be able to set these parameters, you must be in **expert mode**.
 <table table-layout="fixed" width="100%">
 <tr><th align="left" colspan="2">1 Basic Functionality </th></tr>
 <tr>
-<td width="33%">
-
-</td>
-
 <td width="33%" align="center" colspan="2">
-<img width="30%" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/supports/supports-paint.png"></td>
+<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/supports/supports-paint.png"></td>
 <td align="center">
 <img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/supports/supports-block.png"/>
 </td>
-
+<td align="center">
+<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/supports/supports-remove.png"/>
+</td>
 </tr>
 
 </table>
