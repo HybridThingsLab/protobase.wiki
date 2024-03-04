@@ -283,12 +283,14 @@ Printsettings > Infill > Fill pattern.
 
 
 ### Bridging
-<table table-layout="fixed" width="100%">
+<table table-layout="fixed" width="5000">
+<tr>
+<th align="left">1 Whats Bridging </th>
+</tr>
 <tr>
 <td width="100%">
 
-Horizontally floating Areas (between two enforcers) can actually be printed, at least up to a certain distance.
- 
+Horizontally floating Areas (between two enforcers) can actually be printed, at least up to a certain distance.  
 Bridging describes the ability of newer 3D printers to bridge the void between two supports. The floating part does not require any extra supports.
 </td>
 </tr>
@@ -309,9 +311,8 @@ This requires the first layer of the bridge to be printed with a **low material 
 </td></tr>
 </table>
 
-#### Bridge-Test
-
 <table table-layout="fixed" width="100%">
+<tr><th align="left" colspan="2">2 Bridge-Test </th></tr>
 <tr><td colspan="2">
 The Behaviour of the bridging is affected by two parameters.
 <li><b>material flow</b></li>
@@ -332,7 +333,7 @@ It is therefore recommended that you carry out a
 </table>
 
 <table table-layout="fixed" width="100%">
-
+<tr><th align="left" colspan="2">3 Bridging Parameters </th></tr>
 <tr>
 <td colspan="2">
 
