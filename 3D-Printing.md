@@ -101,7 +101,7 @@ First of all you need to install the app PRUSA SLICER on your device.
 </a></th> </table>
 
 
-### First Steps
+### Getting started
 
 <table table-layout="fixed" width="100%">
 <tr>
