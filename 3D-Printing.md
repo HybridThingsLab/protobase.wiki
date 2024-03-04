@@ -281,6 +281,114 @@ Printsettings > Infill > Fill pattern.
 </tr>
 </table>
 
+### Custom Supports
+
+<table table-layout="fixed" width="5000">
+<tr>
+<td width="66%">
+
+**The most intuitiv way to add custom supports is the Paint on supports tool from Prusa Slicer.**
+* To use the Tool you need to be in either **advanced- or expertmode**
+* In combination with support setting for **support enforcers only**, it allows you to paint on supported areas on where you need them to be.
+* In combination with support setting **everywhere**, or on build-plate only _(automatic supports)_ it allows you to block specific areas which you think dont need to be supported.
+
+</td>
+<td width="33%">
+<img width="50%" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/supports/icon.png"/>
+</td>
+</tr>
+
+</table>
+
+
+
+
+<table table-layout="fixed" width="100%">
+<tr><th align="left" colspan="3">1 Basic Functionality </th></tr>
+
+<tr>
+<th width="33%">Paint On Supports</th>
+<th width="33%">Block supports</th>
+<th width="33%">Remove selection</th>
+
+</tr>
+
+<td>
+
+Paint on Areas which you think should be enforced.
+
+* holding the **left mouse button**
+</td>
+<td>
+
+Define Areas which should not be enforced.
+* holding the **right mouse button**.
+* often used in combination with **supports everywhere** in the print settings, when you only want a specific area to not be supported.
+</td>
+
+<td>
+
+Get rid of areas which already has been painted.
+* holding **Shift + left mouse button**
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/supports/paint.png"></td>
+<td align="center">
+<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/supports/block.png"/>
+</td>
+<td align="center">
+<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/supports/remove.png"/>
+</td>
+</tr>
+
+</table>
+
+
+<table table-layout="fixed" width="100%">
+<tr><th align="left" colspan="3">2 Support-Placement</th></tr>
+
+<tr>
+<td width="66%">
+
+**Highlight Overhangs:**  
+Realtime Visualisation of the overhangs of your model. This can be really helpfull to spot the areas which might need enforcers and support. 
+
+* By using the **slider** you are able to determine until which degree a specific area counts as overhang.
+
+* By clicking on **"enforce"** the highlighted areas will be painted.
+
+* After enforcing the painted areas are **still editable**. So you can remove parts which wont need to be supported.
+</td>
+
+<td colspan="2" width="33%">
+<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/supports/overhang.png"/>
+</td>
+</tr>
+</table>
+
+<table table-layout="fixed" width="100%">
+<tr>
+<th width="50%">Supports needed</th>
+<th width="50%">Supports not needed</th>
+
+<tr>
+<td>
+
+* Bigger areas like the circled ones in the image must be supported.</td>
+<td>
+
+* Very small areas (circled) which are highlighted as overhangs, are propably fine and the printer can handle them without supports.</td>
+<tr>
+</tr>
+<tr>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/supports/support-needed.png"/></td>
+<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/supports/support-not-needed.png"/></td>
+</tr>
+</table>
+
 
 ### Bridging
 <table table-layout="fixed" width="5000">
@@ -355,97 +463,7 @@ To be able to set these parameters, you must be in **expert mode**.
 </table>
 
 
-### Custom Supports
-
-
-<table table-layout="fixed" width="100%">
-<tr><th align="left" colspan="3">1 Basic Functionality </th></tr>
-<tr>
-<tr>
-<th>Paint On Supports</th>
-<th>Block supports</th>
-<th>Remove selection</th>
-
-</tr>
-
-<td>
-
-Paint on Areas which you think should be enforced.
-
-* holding the **left mouse button**
-</td>
-<td>
-
-Define Areas which should not be enforced.
-* holding the **right mouse button**.
-* often used in combination with **supports everywhere** in the print settings, when you only want a specific area to not be supported.
-</td>
-
-<td>
-
-Get rid of areas which already has been painted.
-* holding **Shift + left mouse button**
-</td>
-</tr>
-
-<tr>
-<td align="center">
-<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/supports/paint.png"></td>
-<td align="center">
-<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/supports/block.png"/>
-</td>
-<td align="center">
-<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/supports/remove.png"/>
-</td>
-</tr>
-
-</table>
-
-
-<table table-layout="fixed" width="100%">
-<tr><th align="left" colspan="3">2 Support-Placement</th></tr>
-
-<tr>
-<td width="66%">
-
-**Highlight Overhangs:**  
-Realtime Visualisation of the overhangs of your model. This can be really helpfull to spot the areas which might need enforcers and support. 
-
-* By using the **slider** you are able to determine until which degree a specific area counts as overhang.
-
-* By clicking on **"enforce"** the highlighted areas will be painted.
-
-* After enforcing the painted areas are **still editable**. So you can remove parts which wont need to be supported.
-</td>
-
-<td colspan="2" width="33%">
-<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/supports/overhang.png"/>
-</td>
-</tr>
-</table>
-
-<table table-layout="fixed" width="100%">
-<tr>
-<th width="50%">Supports needed</th>
-<th width="50%">Supports not needed</th>
-</tr>
-<tr>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/supports/support-needed.png"/></td>
-<td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/supports/support-not-needed.png"/></td>
-</tr>
-
-</table>
-
-
-
-
-
-
-
-
-
-
-## Filamentwechsel
+## Changing Filament
 
 
 # PRINTED INSIDE PROTOTYPING LAB
