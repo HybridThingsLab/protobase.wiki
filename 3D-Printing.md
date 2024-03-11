@@ -320,6 +320,29 @@ You can then check whether you still have, for example, any floating parts. </td
 <tr>
 <td align="center">
 <img width="80%" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/slice-export/preview.png"></td>
+</tr>
+</table>
+
+<table table-layout="fixed" width="100%">
+<tr>
+<th  width="5000" align="left" colspan="2">3 Exporting</th>
+</tr>
+<tr>
+<td colspan="2">
+
+If you want to **further edit the model**, you can switch back to 3D editing.
+* click the **cube icon** at the bottom left to toggle viewport.
+***
+If the model is fine, you can **export the file** as g-code.
+* g-code is the format the printer is working on.
+* On the bottom right you find the export button.  </td></tr>
+
+<tr>
+<td width="20%">
+<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/slice-export/view-button.png"></td>
+</td>
+<td width="80%">
+<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/slice-export/export-button.png"></td>
 </td>
 </tr>
 </table>
@@ -363,7 +386,6 @@ You can then check whether you still have, for example, any floating parts. </td
 <th width="33%">Paint On Supports</th>
 <th width="33%">Block supports</th>
 <th width="33%">Remove selection</th>
-
 </tr>
 
 <td>
