@@ -341,7 +341,8 @@ If you want to **further edit the model**, you can switch back to 3D editing.
 ***
 If the model is fine, you can **export the file** as g-code.
 * g-code is the format the printer is working on.
-* On the bottom right you find the export button.  </td></tr>
+* On the bottom right you find the export button.  
+</td></tr>
 
 <tr>
 <td width="20%">
@@ -351,17 +352,9 @@ If the model is fine, you can **export the file** as g-code.
 <img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/slice-export/export-button.png"></td>
 </td>
 </tr>
+
+<tr> <th colspan="3" align="center">The g-code file now can be moved on an ssd card and put inside the printer.  </th></tr>
 </table>
-
-
-
-
-
-<table table-layout="fixed">
-<th width="5000">
-<a href="https://www.prusa3d.com/de/page/prusaslicer_424/">
-<img height="50%" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/download.svg">
-</a></th> </table>
 
 ### Custom Supports
 
