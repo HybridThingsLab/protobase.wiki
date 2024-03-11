@@ -318,8 +318,8 @@ You can then check whether you still have, for example, any floating parts. </td
 </tr>
 
 <tr>
-<td width="100%">
-<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/slice-export/preview.png"></td>
+<td align="center">
+<img width="80%" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/slice-export/preview.png"></td>
 </td>
 </tr>
 </table>
