@@ -281,6 +281,59 @@ Printsettings > Infill > Fill pattern.
 </tr>
 </table>
 
+### 3 Slicing & Exporting
+
+<table table-layout="fixed" width="100%">
+<tr>
+<th  align="left" colspan="2">1 Slice the model</th>
+</tr>
+<tr>
+<td width="50%">
+
+Once you have defined all the print settings from above, you can “slice” the model.  
+* On the bottom right you find the slice now button. </td>
+
+<td width="50%">
+<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/slice-export/slice-button.png"></td>
+</td>
+</tr>
+</table>
+
+<table table-layout="fixed" width="5000">
+<tr>
+<th width="5000" align="left" colspan="3">2 Preview</th>
+</tr>
+<tr>
+<td colspan="3">
+
+After slicing, you automatically land in preview mode.
+
+***
+  
+By using the **slider** on the right side of the plater-view you have the possibility to check every single layer of your model.
+* different areas are highlighted in color
+* the **legend** on the left specifies the different areas and provides various information like the filament usage for single areas.
+
+You can then check whether you still have, for example, any floating parts. </td>
+</tr>
+
+<tr>
+<td width="100%">
+<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/slice-export/preview.png"></td>
+</td>
+</tr>
+</table>
+
+
+
+
+
+<table table-layout="fixed">
+<th width="5000">
+<a href="https://www.prusa3d.com/de/page/prusaslicer_424/">
+<img height="50%" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/download.svg">
+</a></th> </table>
+
 ### Custom Supports
 
 <table table-layout="fixed" width="5000">
