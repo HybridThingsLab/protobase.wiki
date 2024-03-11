@@ -221,7 +221,8 @@ Take care that the right NOZZLE SIZE is selected.
 
 <tr>
 <td width="66%">
-Floating areas must be supported. It cant be printed in air. To automatically generate supports you can use two options.
+Floating areas must be supported. It cant be printed in air.  
+To automatically generate supports you can use two options.
 
 <li><b>Support on build plate only.</b></li>
 <li><b>Everywhere</b></li>
