@@ -354,7 +354,7 @@ If the model is fine, you can **export the file** as g-code.
 </td>
 </tr>
 
-<tr> <th colspan="3" align="center">The g-code file now can be moved on an ssd card and put inside the printer.  </th></tr>
+<th colspan="3" align="center">The g-code file now can be moved on an ssd card and put inside the printer.  </th>
 </table>
 
 ### Custom Supports
