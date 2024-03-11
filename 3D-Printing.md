@@ -101,7 +101,7 @@ First of all you need to install the app PRUSA SLICER on your device.
 </a></th> </table>
 
 
-### Getting started
+### 1 Getting started
 
 <table table-layout="fixed" width="100%">
 <tr>
@@ -134,7 +134,7 @@ Both works, but the surface tool is a little easier to use.
 </table>
 
 
-### Print Settings
+### 2 Print Settings
 
 <table table-layout="fixed" width="100%">
 
