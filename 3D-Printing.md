@@ -318,8 +318,14 @@ You can then check whether you still have, for example, any floating parts. </td
 </tr>
 
 <tr>
-<td align="center">
-<img width="80%" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/slice-export/preview.png"></td>
+<td width="33%" align="center">
+<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/slice-export/legend.png"></td>
+
+<td width="33%" align="center">
+<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/slice-export/layer-view.png"></td>
+
+<td width="33%" align="center">
+<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/slice-export/slider.png"></td>
 </tr>
 </table>
 
