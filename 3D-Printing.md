@@ -88,7 +88,55 @@ When you have chosen a model, you can observe the single parts by going on Files
 
 
 
-## Modelling
+## Material
+
+<table table-layout="fixed" width="100%">
+<tr>
+<th  align="left" colspan="2">1 PLA-Basic</th>
+</tr>
+<tr>
+<td colspan="2" >
+
+PLA is the most commonly used material, it is biodegradable and easy to print. It is suitable for large objects due to its low thermal expansion.
+Wet sanding should be used for post-processing, as the plastic melts locally and is therefore difficult to control. Available in various basic colors.
+</tr>
+<tr>
+
+<th>Advantages</th>
+<th>Disadvantages</th>
+</tr>
+
+<tr>
+<td width=50%>
+
+* easy to print
+* high details in small prints
+* hard, low flexibility
+* odorless ( doesnt smell)
+* cheap
+</td>
+
+
+<td width=50%>
+
+* **brittle**
+* **low temperature resistance**
+* **difficult in post-processing**
+* **not suitable for outdoor-use**
+</td></tr>
+<tr><th align="left" colspan="2">When to use</th></tr>
+<tr>
+<td colspan="2">
+
+* prototyping
+* Toys
+* Figures & jewlery (high-details)
+* architectural models
+
+</td>
+
+</tr>
+</table>
 
 
 # TUTORIAL
