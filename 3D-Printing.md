@@ -134,9 +134,72 @@ Wet sanding should be used for post-processing, as the plastic melts locally and
 * Figures & jewlery (high-details)
 * architectural models
 
+</td></tr>
+</table>
+
+<table table-layout="fixed" width="100%">
+<tr>
+<th  align="left" colspan="2">2 PLA-Thermo</th>
+</tr>
+<tr>
+<td colspan="2" >
+
+In the Prototyping-Lab we also have thermoactive PLA, a Material which **changes its color based on ambient temperature**.  
+This special property makes Thermoactive PLA filament perfect for printing objects where temperature changes need to be visually perceived. This material is therefore suitable for:
+* **Educational projects**
+* **Temperature sensors**
+
+</td></tr>
+</table>
+
+
+
+
+## PET/ PETG
+<table table-layout="fixed" width="100%">
+<tr>
+<th  align="left" colspan="2">1 PETG</th>
+</tr>
+<tr>
+<td colspan="2" >
+
+PETG is well suited for printing mechanical components, as it is **less brittle** and therefore **more flexible than PLA**.  
+It also has a higher temperature resistance.  The material is **waterproof** and therefore suitable for outdoor use. It is also **food-safe**.
+</tr>
+<tr>
+
+<th>Advantages</th>
+<th>Disadvantages</th>
+</tr>
+
+<tr>
+<td width=50%>
+
+* easy to print
+* high details in small prints
+* hard, low flexibility
+* odorless ( doesnt smell)
+* cheap
 </td>
 
-</tr>
+
+<td width=50%>
+
+* **brittle**
+* **low temperature resistance**
+* **difficult in post-processing**
+* **not suitable for outdoor-use**
+</td></tr>
+<tr><th align="left" colspan="2">When to use</th></tr>
+<tr>
+<td colspan="2">
+
+* prototyping
+* Toys
+* Figures & jewlery (high-details)
+* architectural models
+
+</td></tr>
 </table>
 
 
