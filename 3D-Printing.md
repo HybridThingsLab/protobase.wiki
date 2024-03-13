@@ -90,7 +90,7 @@ When you have chosen a model, you can observe the single parts by going on Files
 
 # MATERIAL
 
-## Pla
+## PLA
 <table table-layout="fixed" width="100%">
 <tr>
 <th  align="left" colspan="2">1 PLA-Basic</th>
