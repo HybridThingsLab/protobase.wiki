@@ -98,8 +98,8 @@ When you have chosen a model, you can observe the single parts by going on Files
 <tr>
 <td colspan="2" >
 
-PLA is the most commonly used material, it is biodegradable and easy to print. It is suitable for large objects due to its low thermal expansion.
-Wet sanding should be used for post-processing, as the plastic melts locally and is therefore difficult to control. Available in various basic colors.
+PLA is the most commonly used material, it is **biodegradable** and **easy to print**. It is suitable for **large objects** due to its low thermal expansion.  
+**Wet-sanding** should be used for post-processing, as the plastic melts locally and is therefore difficult to control. Available in various basic colors.
 </tr>
 <tr>
 
@@ -120,19 +120,19 @@ Wet sanding should be used for post-processing, as the plastic melts locally and
 
 <td width=50%>
 
-* **brittle**
-* **low temperature resistance**
-* **difficult in post-processing**
-* **not suitable for outdoor-use**
+* brittle
+* low temperature resistance
+* difficult in post-processing
+* not suitable for outdoor-use
 </td></tr>
 <tr><th align="left" colspan="2">When to use</th></tr>
 <tr>
 <td colspan="2">
 
-* prototyping
-* Toys
-* Figures & jewlery (high-details)
-* architectural models
+* **Prototyping**
+* **Toys**
+* **Figures & Jewlery** (high-details)
+* **Architectural models**
 
 </td></tr>
 </table>
@@ -144,7 +144,8 @@ Wet sanding should be used for post-processing, as the plastic melts locally and
 <tr>
 <td colspan="2" >
 
-In the Prototyping-Lab we also have thermoactive PLA, a Material which **changes its color based on ambient temperature**.  
+In the Prototyping-Lab we also have thermoactive PLA, a Material which **changes its color based on ambient temperature**. 
+***
 This special property makes Thermoactive PLA filament perfect for printing objects where temperature changes need to be visually perceived. This material is therefore suitable for:
 * **Educational projects**
 * **Temperature sensors**
@@ -175,29 +176,28 @@ It also has a higher temperature resistance.  The material is **waterproof** a
 <tr>
 <td width=50%>
 
-* easy to print
-* high details in small prints
-* hard, low flexibility
-* odorless ( doesnt smell)
-* cheap
+* easy to print & post-proces (grinding)
+* high tempreature-resistance & low thermal-expansion
+* odorless (doesnt smell)
+* water-proof
+* recyclable
+* food-safe
 </td>
 
 
 <td width=50%>
 
-* **brittle**
-* **low temperature resistance**
-* **difficult in post-processing**
-* **not suitable for outdoor-use**
+* unsuitable for very small prints
+* bridging is difficult
+* high adhesion on the printing-plater
 </td></tr>
 <tr><th align="left" colspan="2">When to use</th></tr>
 <tr>
 <td colspan="2">
 
-* prototyping
-* Toys
-* Figures & jewlery (high-details)
-* architectural models
+* **mechanical components**
+* **keepers & boxes** (cases)
+* **waterproof prints** (outdoor)
 
 </td></tr>
 </table>
