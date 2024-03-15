@@ -652,6 +652,75 @@ To be able to set these parameters, you must be in **expert mode**.
 
 ## Changing Filament
 
+<table table-layout="fixed" width="5000">
+<tr>
+<th  align="left" width="5000"> 1 Unload Fillament</th>
+</tr>
+<tr>
+<td width="100%">
+
+
+Press the button on the **LCD display** to call up the menu. Select **unload filament** and choose the correct material.
+* When you select remove filament, the **printer heats up** to the appropriate temperature. 
+* When the temperature is reached, the printer emits a **beeping sound.**
+* After pressing the button on the LCD, the material can be removed.
+
+
+If a **fillament tube** is used you need to remove the tube from the extruder by loosen the screw on top of the extruder.
+</tr>
+</table>
+
+
+<table table-layout="fixed" width="100%">
+<tr>
+<th  align="left" colspan="2">2 Loading Fillament</th>
+</tr>
+
+<tr>
+<th align="center" width="50%">Autoloading Disabled (Load Manually)</th>
+<th align="center" width="50%">Autoloading Enabled</th></tr>
+
+<tr>
+<td>
+
+Press the control knob on the LCD panel to enter the main menu.
+***
+* Choose the ​**load-filament** ​option in the menu and press the button to confirm.
+* If the nozzle is not preheated, the preheat menu will be automatically shown.  
+**Select the filament type** and confirm by pressing the control knob.
+* Wait for the nozzle to preheat.
+* **Insert the filament** into the extruder and **confirm loading** by pressing the control knob.</td>
+
+<td>
+
+Preheat the printer and simply insert the filament into the extruder. 
+***
+* The Z-axis will rise in case the current Z coordinate is less than 20mm from the print bed.
+<br><br><br><br><br><br><br><br></td>
+</tr>
+</table>
+
+<table table-layout="fixed" width="5000">
+<tr>
+<th  align="left" colspan="2" width="5000">3 Insert Fillament</th>
+</tr>
+<tr>
+<td width="50%">
+
+
+* take care that the tip of the fillament you want to insert is cut nice and pointy. (you can use a side cutter)
+* insert the material into the hole on top of the Extruder.
+* the material will be **drawn in automatically**.
+* when the extruded fillament is visible and has reached the **correct color** the fillament change has been completed successfully.</td>
+
+<td width="50%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/fillament/insert-material.png"/
+</td>
+
+</tr>
+</table>
+
+
+
 
 # PRINTED INSIDE PROTOTYPING LAB
 
