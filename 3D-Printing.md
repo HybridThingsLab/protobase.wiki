@@ -650,7 +650,7 @@ To be able to set these parameters, you must be in **expert mode**.
 </table>
 
 
-## Changing Filament
+## Changing Fillament
 
 <table table-layout="fixed" width="5000">
 <tr>
