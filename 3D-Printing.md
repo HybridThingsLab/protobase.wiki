@@ -290,7 +290,7 @@ Within a specific layer-height sometimes you can choose between the <b>speed-pro
 
 <table table-layout="fixed" width="100%">
 <tr>
-<th  align="left" colspan="2"> 2 Fillament</th>
+<th  align="left" colspan="2"> 2 Filament</th>
 </tr>
 
 <tr>
@@ -651,14 +651,14 @@ To be able to set these parameters, you must be in **expert mode**.
 </table>
 
 
-## Changing Fillament
+## Changing Filament
 
 <table table-layout="fixed" width="5000">
 <tr>
-<th  align="left" width="5000"> 1 Unload Fillament</th>
+<th  colspan="2" align="left" width="5000"> 1 Unload Filament</th>
 </tr>
 <tr>
-<td width="100%">
+<td width="66%">
 
 
 Press the button on the **LCD display** to call up the menu. Select **unload filament** and choose the correct material.
@@ -667,14 +667,15 @@ Press the button on the **LCD display** to call up the menu. Select **unload fil
 * After pressing the button on the LCD, the material can be removed.
 
 
-If a **fillament tube** is used you need to remove the tube from the extruder by loosen the screw on top of the extruder.
+If a **filament tube** is used you need to remove the tube from the extruder by loosen the screw on top of the extruder.</td>
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/fillament/filament-tube.png"/></td>
 </tr>
 </table>
 
 
 <table table-layout="fixed" width="100%">
 <tr>
-<th  align="left" colspan="2">2 Loading Fillament</th>
+<th  align="left" colspan="2">2 Loading Filament</th>
 </tr>
 
 <tr>
@@ -703,18 +704,18 @@ Preheat the printer and simply insert the filament into the extruder.
 
 <table table-layout="fixed" width="5000">
 <tr>
-<th  align="left" colspan="2" width="5000">3 Insert Fillament</th>
+<th  align="left" colspan="2" width="5000">3 Insert Filament</th>
 </tr>
 <tr>
-<td width="50%">
+<td width="66%">
 
 
-* take care that the tip of the fillament you want to insert is cut nice and pointy. (you can use a side cutter)
+* take care that the tip of the filament you want to insert is cut nice and pointy. (you can use a side cutter)
 * insert the material into the hole on top of the Extruder.
 * the material will be **drawn in automatically**.
-* when the extruded fillament is visible and has reached the **correct color** the fillament change has been completed successfully.</td>
+* when the extruded filament is visible and has reached the **correct color** the filament change has been completed successfully.</td>
 
-<td width="50%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/fillament/insert-material.png"/
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/fillament/insert-material.png"/>
 </td>
 
 </tr>
