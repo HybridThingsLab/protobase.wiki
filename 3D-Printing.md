@@ -235,7 +235,7 @@ The start screen of the LCD-Display contains the most important values about tem
 
 
 
-# TUTORIAL
+# TUTORIALS
 ## Slicing
 First of all you need to install the app PRUSA SLICER on your device.
 <table table-layout="fixed">
