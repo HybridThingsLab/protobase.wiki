@@ -724,6 +724,46 @@ Preheat the printer and simply insert the filament into the extruder.
 
 ## Start Print
 
+<table table-layout="fixed" width="5000">
+<tr>
+<th  align="left" width="5000">1 Start Printing</th>
+</tr>
+<tr>
+<td width="100%">
+
+
+To print a model, the file format must be **".gcode"**. If you still have an .stl model, take a look at the **slicing tutorial.**
+***
+**If you got your sliced .gcode file ready:**
+* Drag your file onto an SD-card and insert it into the slot on the left of the LCD-display.
+* Ensure that the printer is **preheated** (nozzle & bed) based on the material you wanna use.  
+_ LCD-Display > preheat > preferred material_
+* Press the knob on the LCD-Display to enter the menu.  
+_ LCD > Print from SD > your_file.gcode_
+
+If you have forgotten to preheat, the printer will preheat automatically. The printing process will not start until the temperature has reached the required value.  
+* Watch the first printed layers to be sure filament has attached to the bed properly.  
+_(first 5 mins)_</td>
+
+</tr>
+</table>
+
+<table table-layout="fixed" width="5000">
+<tr>
+<th  align="left" width="5000">2 Remove Object</th>
+</tr>
+<tr>
+<td width="100%">
+
+
+When the printing is finished, let both nozzle and heatbed **cool down to room temperature** before removing the printed object. When the bed still is hot, objects are very hard to remove.
+* Remove the steel sheet from the printer and **bend it slightly**. prints should pop off.
+</tr>
+<tr><td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/slicing/fillament/remove.png"/></td></tr>
+</table>
+
+
+
 
 
 # PRINTED INSIDE PROTOTYPING LAB
