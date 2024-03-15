@@ -202,6 +202,38 @@ It also has a higher temperature resistance.  The material is **waterproof** a
 </td></tr>
 </table>
 
+# PRINTER
+
+## LCD Display
+
+<table table-layout="fixed" width="5000">
+<tr>
+<th  colspan="2" align="left" width="5000">1 Startscreen</th>
+</tr>
+<tr>
+<td colspan="2" width="100%">
+
+The start screen of the LCD-Display contains the most important values about temperatures and Material.</td></tr>
+
+
+<tr>
+<td width="66%">
+
+1. **Nozzle temperature** (actual / desired temperature)
+2. **Heatbed temperature** (actual / desired temperature) 
+3. **Progress of printing** in % - shown only during the printing
+4. ﻿﻿﻿**Status bar** (Prusa i3 MK3S ready. / Heating / file_name.gcode, etc.)
+5. **﻿﻿﻿Z-Axis position**
+6. **﻿﻿﻿Printing speed**
+7. ﻿﻿﻿**Remaining time estimation**
+
+
+</td>
+
+<td width="33%"><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/printer/lcd/startpage.png"/></td></tr>
+</table>
+
+
 
 # TUTORIAL
 ## Slicing
