@@ -444,8 +444,8 @@ You can then check whether you still have, for example, any floating parts. </td
 
 <table table-layout="fixed" width="100%">
 <tr>
-<th  width="5000" align="left" colspan="2">3 Exporting</th>
-</tr>
+<th  width="5000" align="left" colspan="2">3 Exporting</th></tr>
+
 <tr>
 <td colspan="2">
 
@@ -454,7 +454,8 @@ If you want to **further edit the model**, you can switch back to 3D editing.
 ***
 If the model is fine, you can **export the file** as g-code.
 * g-code is the format the printer is working on.
-* On the bottom right you find the export button.  
+* On the bottom right you find the export button.
+* Take care that your file-name doesnt contain **special character** _(printer cant handle them)_. 
 </td></tr>
 
 <tr>
@@ -466,7 +467,7 @@ If the model is fine, you can **export the file** as g-code.
 </td>
 </tr>
 
-<th colspan="3" align="center">The g-code file now can be moved on an ssd card and put inside the printer.  </th>
+<th colspan="2" align="center">The g-code file now can be moved on an ssd card and put inside the printer.  </th>
 </table>
 
 ### Custom Supports
@@ -719,6 +720,8 @@ Preheat the printer and simply insert the filament into the extruder.
 </tr>
 </table>
 
+
+## Start Print
 
 
 
