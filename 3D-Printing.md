@@ -798,7 +798,7 @@ When the printing is finished, let both nozzle and heatbed **cool down to room t
 
 
 
-# PRINTED INSIDE PROTOTYPING LAB
+# ALREADY PRINTED
 
 <table table-layout="fixed" width="100%">
 
