@@ -722,7 +722,7 @@ Preheat the printer and simply insert the filament into the extruder.
 </table>
 
 
-## Start Print
+## Start Printing
 
 <table table-layout="fixed" width="5000">
 <tr>
