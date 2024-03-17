@@ -98,7 +98,7 @@ Fluxes promotes wetting of the solder at the surface of the solder joint. In thi
 
 <tr><th>2</th>
 <th align="left">Soldering Station</th>
-<td></td>
+<td>Your main tool for soldering.</td>
 </tr>
 
 <tr><th>2.1</th>
