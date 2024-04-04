@@ -87,6 +87,7 @@ When you have chosen a model, you can observe the single parts by going on Files
 </table>
 
 # DESIGN & CONSTRUCTION
+... coming soon
 
 # MATERIAL
 
