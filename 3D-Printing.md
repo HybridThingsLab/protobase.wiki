@@ -87,8 +87,9 @@ When you have chosen a model, you can observe the single parts by going on Files
 </table>
 
 # DESIGN & CONSTRUCTION
-... coming soon
-test
+If you can't find what you're looking for online, you could try to build your own 3D-model. There are various softwares to do this. Here is a short list with possible choices:
+
+coming soon...
 
 # MATERIAL
 
