@@ -89,6 +89,16 @@ When you have chosen a model, you can observe the single parts by going on Files
 # DESIGN & CONSTRUCTION
 If you can't find what you're looking for online, you could try to build your own 3D-model. There are various softwares to do this. Here is a short list with possible choices:
 
+|Software|Information|Download Link|Tutorials|
+|:----:|:----:|:----:|:----:|
+|TinkerCAD|TinkerCAD is **beginner friendly** and **free**|[Download TinkerCAD](https://www.tinkercad.com/)|comming soon|
+|Fusion360|Fusion360 is **more advanced** for **percise construction** and **free for students**. You can import models from TinkerCAD|[Download Fusion360](https://www.autodesk.com/products/fusion-360/overview?term=1-YEAR&tab=subscription)|comming soon|
+|Blender| Blender is an **open source** 3d modeling software and **completely free**|[Download Blender](https://blender.org/)|comming soon|
+|Maya|Maya is an **industry standart**, similar to Blender and **free for students**|[Download Maya](https://www.autodesk.com/products/maya/overview?term=1-YEAR&tab=subscription)|comming soon|
+
+## EXPORTING YOUR MODEL
+comming soon...
+
 # MATERIAL
 
 ## PLA
