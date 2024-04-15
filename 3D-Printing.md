@@ -96,7 +96,23 @@ If you can't find what you're looking for online, you could try to build your ow
 |Blender| Blender is an **open source** 3d modeling software and **completely free**|[Download Blender](https://blender.org/)|[Blender modeling for beginners](https://www.youtube.com/watch?v=rN-HMVTB7nk)|
 |Maya|Maya is an **industry standart**, similar to Blender and **free for students**|[Download Maya](https://www.autodesk.com/products/maya/overview?term=1-YEAR&tab=subscription)|[Maya Tutorial](https://www.youtube.com/watch?v=NdLz1czs9qo)|
 
-## EXPORTING YOUR MODEL
+## Exporting your model
+When exporting a model from Blender, there are a few steps you need to take to make sure, that the model gets exported right. Here is a step-by-step guide on how to properly export your model from Blender:
+
+|Step|Description|Pictures
+|:----:|:----:|:---:|
+|Step 1|Go to 'Preferences'|![Step 1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/step_1.png)|
+|Step 2|Enable the 'Mesh: 3D-Print Toolbox' add-on|![Step 2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/step_2.png)|
+|Step 3|**Safe** your Preferences|![Step 3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/step_3.png)|
+|Step 4|Under 'Scene' change the 'Unit System' to **Metric**, the 'Unit Scale' to **0.001** and the 'Length' to **Millimeters**. Your model is now being displayed in millimeters|![Step 4](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/step_4.png)|
+|Step 5|In the '3D-Print' Tab, go to 'Clean Up' and select 'Make Manifold'. This makes the model **watertight** and makes sure, that the model doesn't habe any holes or missing faces|![Step 5](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/step_5.png)|
+|Step 6|Blender offers many modifiers. The ones you need for 3D-printing are Remesh, Decimate and Solidify. You can find tutorials on those modifiers **right under this table**|![Step 6](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/step_6.png)|
+|Step 7|To actually export your model, go to 'File', 'Export' and select **'Stl'**|![Step 7](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/step_7.png)|
+|Step 8|When exporting, make sure that 'Scale' is set to **1** and that 'Apply Modifiers' is **checked**|![Step 8](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/step_8.png)|
+
+### Modifiers Tutorials
+coming soon...
+
 
 # MATERIAL
 
