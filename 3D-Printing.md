@@ -101,7 +101,6 @@ When exporting a model from Blender, there are a few steps you need to take to m
 
 |Step|Description|Pictures
 |:----:|:----:|:---:|
-|Test|super|[[https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/step_1.png|alt=octocat]]|
 |Step 1|Go to 'Preferences'|![Step 1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/step_1.png)|
 |Step 2|Enable the 'Mesh: 3D-Print Toolbox' add-on|![Step 2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/step_2.png)|
 |Step 3|**Safe** your Preferences|![Step 3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/step_3.png)|
