@@ -1,5 +1,3 @@
-<a href="https://github.com/HybridThingsLab/protobase/raw/main/wiki/docs/Home/prototyping_lab.jpeg" target="_blank"><img src="https://github.com/HybridThingsLab/protobase/raw/main/wiki/docs/Home/prototyping_lab.jpeg"/></a>
-
 ![image](https://github.com/HybridThingsLab/protobase/raw/main/wiki/docs/Home/prototyping_lab.jpeg)
 
 # Prototyping Lab
