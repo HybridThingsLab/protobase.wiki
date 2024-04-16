@@ -1,4 +1,4 @@
-![[https://github.com/HybridThingsLab/protobase/raw/main/wiki/docs/Home/prototyping_lab.jpeg|alt=octocat]]
+![Test](https://github.com/HybridThingsLab/protobase/raw/main/wiki/docs/Home/prototyping_lab.jpeg)
 
 ![image](https://github.com/HybridThingsLab/protobase/raw/main/wiki/docs/Home/prototyping_lab.jpeg)
 
