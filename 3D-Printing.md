@@ -94,7 +94,7 @@ If you can't find what you're looking for online, you could try to build your ow
 |![TinkerCAD Logo](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/tinkercad_logo.png)|TinkerCAD is **beginner friendly** and **free**|[Download TinkerCAD](https://www.tinkercad.com/)|[TinkerCAD Learning Center](https://www.tinkercad.com/learn)|
 |![Fusion360 Logo](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/fusion360_logo.png)|Fusion360 is **more advanced** for **percise construction** and **free for students**. You can import models from TinkerCAD|[Download Fusion360](https://www.autodesk.com/products/fusion-360/overview?term=1-YEAR&tab=subscription)|[Tutorial for absolute beginners](https://www.youtube.com/watch?v=qvrHuaHhqHI)|
 |![Blender Logo](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/blender_logo.png) | Blender is an **open source** 3d modeling software and **completely free**|[Download Blender](https://blender.org/)|[Blender modeling for beginners](https://www.youtube.com/watch?v=rN-HMVTB7nk)|
-|![Maya Logo]|Maya is an **industry standart**, similar to Blender and **free for students**|[Download Maya](https://www.autodesk.com/products/maya/overview?term=1-YEAR&tab=subscription)|[Maya Tutorial](https://www.youtube.com/watch?v=NdLz1czs9qo)|
+|![Maya Logo](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/maya_logo.png)|Maya is an **industry standart**, similar to Blender and **free for students**|[Download Maya](https://www.autodesk.com/products/maya/overview?term=1-YEAR&tab=subscription)|[Maya Tutorial](https://www.youtube.com/watch?v=NdLz1czs9qo)|
 
 ## Exporting your model
 When exporting a model from Blender, there are a few steps you need to take to make sure, that the model gets exported right. Here is a step-by-step guide on how to properly export your model from Blender:
@@ -111,7 +111,13 @@ When exporting a model from Blender, there are a few steps you need to take to m
 |Step 8|When exporting, make sure that 'Scale' is set to **1** and that 'Apply Modifiers' is **checked**|![Step 8](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/step_8.png)|
 
 ### Modifiers Tutorials
-coming soon...
+Blender offers many different modifiers. The three listed down below are the most important ones for 3D-printing.
+
+|Modifier|Tutorial|
+|:---:|:---:|
+|Remesh|[Remesh Tutorial](https://www.youtube.com/watch?v=rZbJ0aRJu80)|
+|Solidify|[Solidify Tutorial](https://www.youtube.com/watch?v=sZM8TyZfywc)|
+|Decimate|[Decimate Tutorial](https://www.youtube.com/watch?v=qsH-ra4-STg)|
 
 
 # MATERIAL
