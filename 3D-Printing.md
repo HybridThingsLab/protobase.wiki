@@ -91,10 +91,10 @@ If you can't find what you're looking for online, you could try to build your ow
 
 |Software|Information|Download Link|Tutorials|
 |:----:|:----:|:----:|:----:|
-|TinkerCAD|TinkerCAD is **beginner friendly** and **free**|[Download TinkerCAD](https://www.tinkercad.com/)|[TinkerCAD Learning Center](https://www.tinkercad.com/learn)|
-|Fusion360|Fusion360 is **more advanced** for **percise construction** and **free for students**. You can import models from TinkerCAD|[Download Fusion360](https://www.autodesk.com/products/fusion-360/overview?term=1-YEAR&tab=subscription)|[Tutorial for absolute beginners](https://www.youtube.com/watch?v=qvrHuaHhqHI)|
-|Blender| Blender is an **open source** 3d modeling software and **completely free**|[Download Blender](https://blender.org/)|[Blender modeling for beginners](https://www.youtube.com/watch?v=rN-HMVTB7nk)|
-|Maya|Maya is an **industry standart**, similar to Blender and **free for students**|[Download Maya](https://www.autodesk.com/products/maya/overview?term=1-YEAR&tab=subscription)|[Maya Tutorial](https://www.youtube.com/watch?v=NdLz1czs9qo)|
+|![TinkerCAD Logo](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/tinkercad_logo.png)|TinkerCAD is **beginner friendly** and **free**|[Download TinkerCAD](https://www.tinkercad.com/)|[TinkerCAD Learning Center](https://www.tinkercad.com/learn)|
+|![Fusion360 Logo](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/fusion360_logo.png)|Fusion360 is **more advanced** for **percise construction** and **free for students**. You can import models from TinkerCAD|[Download Fusion360](https://www.autodesk.com/products/fusion-360/overview?term=1-YEAR&tab=subscription)|[Tutorial for absolute beginners](https://www.youtube.com/watch?v=qvrHuaHhqHI)|
+|![Blender Logo](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/blender_logo.png) | Blender is an **open source** 3d modeling software and **completely free**|[Download Blender](https://blender.org/)|[Blender modeling for beginners](https://www.youtube.com/watch?v=rN-HMVTB7nk)|
+|![Maya Logo]|Maya is an **industry standart**, similar to Blender and **free for students**|[Download Maya](https://www.autodesk.com/products/maya/overview?term=1-YEAR&tab=subscription)|[Maya Tutorial](https://www.youtube.com/watch?v=NdLz1czs9qo)|
 
 ## Exporting your model
 When exporting a model from Blender, there are a few steps you need to take to make sure, that the model gets exported right. Here is a step-by-step guide on how to properly export your model from Blender:
