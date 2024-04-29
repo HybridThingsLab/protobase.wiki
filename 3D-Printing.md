@@ -101,7 +101,7 @@ When exporting a model from Blender, there are a few steps you need to take to m
 
 |Step|Description|Pictures
 |:----:|:----:|:---:|
-|Step 1|Go to 'Preferences'|<a href="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/step_1.png" target="_blank"> <img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/step_1.png" alt="step 1" style="width=200px; height:auto;"> </a>|
+|Step 1|Go to 'Preferences'|<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/step_1.png" alt="step 1">|
 |Step 2|Enable the 'Mesh: 3D-Print Toolbox' add-on|![Step 2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/step_2.png)|
 |Step 3|**Safe** your Preferences|![Step 3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/step_3.png)|
 |Step 4|Under 'Scene' change the 'Unit System' to **Metric**, the 'Unit Scale' to **0.001** and the 'Length' to **Millimeters**. Your model is now being displayed in millimeters|![Step 4](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/step_4.png)|
