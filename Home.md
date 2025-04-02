@@ -14,5 +14,6 @@ M3.03
 # Team
 * Prof. Andreas Muxel
 * Elias Naphausen (Research Associate)
+* Franziska Schmidhuber (Student Assistant)
 
 
