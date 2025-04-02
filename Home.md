@@ -1,4 +1,4 @@
-![image](https://github.com/HybridThingsLab/protobase/raw/main/wiki/docs/Home/prototyping_lab.jpeg)
+![image](wiki/docs/Home/prototypinglab_2025.jpg)
 
 # Prototyping Lab
 The Prototyping Lab is an open workspace at the [Faculty of Design](https://www.tha.de/Gestaltung.html) at [Technical University of Applied Sciences Augsburg](https://www.tha.de/). It's about making :robot:, hacking :sunglasses:, thinking :thinking: and having fun :grinning:! The lab is part of the [Hybrid Things Lab](https://hybridthings.tha.de/).
