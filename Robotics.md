@@ -1,4 +1,4 @@
-## User Manual
+## User Manual UR5e
 We have a [UR5e](https://www.universal-robots.com/products/ur5e/) robot in our lab and check the official [user manual](https://www.universal-robots.com/manuals/EN/HTML/SW5_22/Content/Landingpages/Web/LandingarmUR5e.htm) from Universal Robots.
 
 ## Setup Robot UR5e 
