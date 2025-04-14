@@ -5,5 +5,5 @@ das ist ein Text
 
 |Step|Description|Pictures
 |:----:|:----:|:---:|
-|Step 1|release all 4 brakes of robot platform (turn red gearwheel)|![Step 2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/release_break.jpg)|
+|Step 1|release all 4 brakes of robot platform (turn red gearwheel)|![Step 2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/release_break_small.jpg)|
 |Step 2|Enable the 'Mesh: 3D-Print Toolbox' add-on|![Step 2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/construction/step_2.png)|
