@@ -6,7 +6,8 @@ We have a one [UR5e](https://www.universal-robots.com/products/ur5e/) robot in o
 
 ## Setup Robot
 
-|Step|Description|Pictures
-|:----:|:----:|:---:|
-|Step 1|Release all 4 brakes of robot platform (turn red gearwheel)|![Step 1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/release_break_smallest.jpg)|
-|Step 2|Move the robot away from walls and put away chairs (avoid obstacles!)|![Step 2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/move_robot.jpg)|
+| Step   | Description | Pictures |
+|--------|-------------|----------|
+| Step 1 | Release all 4 brakes of robot platform (turn red gearwheel)|![Step 1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/release_break_smallest.jpg) |
+| Step 2 | Move the robot away from walls and put away chairs (avoid obstacles!)|![Step 2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/move_robot.jpg) |
+| Step 3 | Apply the brakes again and double-check that the robot platform is not moving anymore! <br><br> IMPORTANT: Black cable from robot has to point to table and chairs <br> (on the image the platform is in the wrong position and you have to turn it 180°). <br> Otherwise when controlling via ServoPose, the robot will point to the wall. | ![Step 3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/right_stand.jpg) |
