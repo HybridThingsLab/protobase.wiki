@@ -9,4 +9,4 @@ We have a one [UR5e](https://www.universal-robots.com/products/ur5e/) robot in o
 |Step|Description|Pictures
 |:----:|:----:|:---:|
 |Step 1|Release all 4 brakes of robot platform (turn red gearwheel)|![Step 2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/release_break_smallest.jpg)|
-|Step 2|Move the robot away from walls and put away chairs (avoid obstacles!)|![Step 3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/move robot avoid obst.jpg)|
+|Step 2|Move the robot away from walls and put away chairs (avoid obstacles!)|![Step 3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/release_break_smallest.jpg)|
