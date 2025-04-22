@@ -22,4 +22,6 @@ We have a [UR5e](https://www.universal-robots.com/products/ur5e/) robot in our l
 | Step 11 | Press „Continue“.| ![Step 11](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/continue_small.jpg) |
 | |  **When testing something new...**
 | Step 12 | Lower the speed to **20%** with slider on the bottom.| <img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/100_small.jpg" /><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/20_smaller.jpg" /> |
-| Step 13 | Switch from „Local“ mode to „Remote“ mode <br> --> now the system is ready to be controlled over ethernet|![Step 13](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/remote_small.jpg) |
+| Step 13 | Switch from „Local“ mode to „Remote“ mode <br> --> now the system is ready to be controlled over ethernet.|![Step 13](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/remote_small.jpg) |
+| |** When turning it off...**
+| Step 14 | When you are done, switch back to „Local“ and navigate to „Move“ and press „Home“.| ![Step 14](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/turning_off_small.jpg) |
