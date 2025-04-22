@@ -21,4 +21,4 @@ We have a one [UR5e](https://www.universal-robots.com/products/ur5e/) robot in o
 | Step 10| Hold „Move robot to: Zero Position“ pressed until the robot is in Zero Position <br> (standing in straight position)|<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/standing_straight_small.jpg" /><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/move_to_straight_small.jpg" />
 | Step 11 | Press „Continue“.| ![Step 11](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/continue_small.jpg) |
 | |  **When testing something new...**
-| Step 12 | Lower the speed to 20% with slider on the bottom.| <img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/100_small.jpg" /><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/20_smaller.jpg" />
+| Step 12 | Lower the speed to 20% with slider on the bottom.| <img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/100_small.jpg" /><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/20_smaller.jpg" /> |
