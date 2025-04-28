@@ -1,4 +1,6 @@
-**work in progess...Bilderskalierung wird im Nachhinein angepasst**
+**work in progess...**
+
+<img align="center" width="70%" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/header_turned.jpg" alt="3D Printer while printing">
 
 # UR5e
 ## User Manual
@@ -8,23 +10,23 @@ We have a [UR5e](https://www.universal-robots.com/products/ur5e/) robot in our l
 
 | Step   | Description | Pictures |
 |--------|-------------|----------|
-| Step 1 | Release all 4 brakes of robot platform (turn red gearwheel)|![Step 1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/release_break_smallest.jpg) |
-| Step 2 | Move the robot away from walls and put away chairs (avoid obstacles!)|![Step 2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/move_robot.jpg) |
-| Step 3 | Apply the brakes again and double-check that the robot platform is not moving anymore! <br><br> **IMPORTANT:** <br> Black cable from robot has to point to table and chairs <br> (on the image the platform is in the wrong position and you have to turn it 180°). <br> Otherwise when controlling via ServoPose, the robot will point to the wall. | ![Step 3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/right_stand.jpg) |
-| Step 4 | Connect the controller box of the robot to a power socket.|![Step 4](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/power_socket_small.jpg) |
-| Step 5 | Grab the teach pendant (= touchscreen) and switch on the robot by pressing the button beside the emergency stop.|<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/teach_pendant_smaller.jpg" /><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/press_button_small.jpg" />
-|Still step 5 :)| Always start in „local mode“ and check if the numbers and letters (91F1…) on the right side of the icon are the same as on the image <br> (they indicate whether the safety settings are correct).| ![Still Step 5 :)](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/Sicherheitsnummern_small.jpg) |
-| Step 6 | Press „Power off“ (bottom left). | ![Step 4](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/power_off_small.jpg) |
-| Step 7 | Press „ON“ to switch on the robot, wait and then press „START“ to activate the robot.|<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/red_bigger.jpg" /><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/yellow.jpg" /><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/green.jpg" />
-| Step 8 | Go to „Installation > General“ and select „Home“.|![Step 8](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/zero_small.jpg) |
-| Step 9 | ALWAYS start with the robot in ZERO POSITION > press „Zero Position“!|![Step 9](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/zero_position_small.jpg) |
-| Step 10| Hold „Move robot to: Zero Position“ pressed until the robot is in Zero Position <br> (standing in straight position)|<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/standing_straight_small.jpg" /><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/move_to_straight_small.jpg" />
-| Step 11 | Press „Continue“.| ![Step 11](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/continue_small.jpg) |
+|**Step 1** | Release all 4 brakes of robot platform (turn red gearwheel)|![Step 1](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/release_break_smallest.jpg) |
+| **Step 2** | Move the robot away from walls and put away chairs (avoid obstacles!)|![Step 2](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/move_robot.jpg) |
+| **Step 3** | Apply the brakes again and double-check that the robot platform is not moving anymore! <br><br> **IMPORTANT:** <br> Black cable from robot has to point to table and chairs <br> (on the image the platform is in the wrong position and you have to turn it 180°). <br> Otherwise when controlling via ServoPose, the robot will point to the wall. | ![Step 3](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/right_stand.jpg) |
+| **Step 4** | Connect the controller box of the robot to a power socket.|![Step 4](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/power_socket_small.jpg) |
+| **Step 5** | Grab the teach pendant (= touchscreen) and switch on the robot by pressing the button beside the emergency stop.|<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/teach_pendant_smaller.jpg" /><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/press_button_small.jpg" />
+|**Still step 5** :)| Always start in „local mode“ and check if the numbers and letters (91F1…) on the right side of the icon are the same as on the image <br> (they indicate whether the safety settings are correct).| ![Still Step 5 :)](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/Sicherheitsnummern_small.jpg) |
+| **Step 6** | Press „Power off“ (bottom left). | ![Step 4](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/power_off_small.jpg) |
+| **Step 7** | Press „ON“ to switch on the robot, wait and then press „START“ to activate the robot.|<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/red_bigger.jpg" /><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/yellow.jpg" /><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/green.jpg" />
+| **Step 8** | Go to „Installation > General“ and select „Home“.|![Step 8](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/zero_small.jpg) |
+| **Step 9** | ALWAYS start with the robot in ZERO POSITION > press „Zero Position“!|![Step 9](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/zero_position_small.jpg) |
+| **Step 10**| Hold „Move robot to: Zero Position“ pressed until the robot is in Zero Position <br> (standing in straight position)|<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/standing_straight_small.jpg" /><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/move_to_straight_small.jpg" />
+| **Step 11** | Press „Continue“.| ![Step 11](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/continue_small.jpg) |
 | | **When testing something new...**
-| Step 12 | Lower the speed to **20%** with slider on the bottom.| <img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/100_small.jpg" /><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/20_smaller.jpg" /> |
-| Step 13 | Switch from „Local“ mode to „Remote“ mode <br> --> now the system is ready to be controlled over ethernet.|![Step 13](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/remote_small.jpg) |
+| **Step 12** | Lower the speed to **20%** with slider on the bottom.| <img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/100_small.jpg" /><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/20_smaller.jpg" /> |
+| **Step 13** | Switch from „Local“ mode to „Remote“ mode <br> --> now the system is ready to be controlled over ethernet.|![Step 13](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/remote_small.jpg) |
 | | **When turning it off...**
-| Step 14 | When you are done, switch back to „Local“ and navigate to „Move“ and press „Home“.| ![Step 14](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/turning_off_small.jpg) |
-| Step 15 | Keep pressing „Move robot to: New Position“ until it is in safe home position.|<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/straight_to_home_small.jpg" /><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/back_home_small.jpg" />
-| Step 16 | Press the "Burger menu" and shut down the robot. |![Step 16](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/Shut_down_small.jpg) |
-| Step 17 | Unplug the robot from the power socket, put the teach pendant back to the controller box, release the breaks of the robot platform (as seen in Step 3) and put the robot back to the wall. Apply the brakes again.
+| **Step 14** | When you are done, switch back to „Local“ and navigate to „Move“ and press „Home“.| ![Step 14](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/turning_off_small.jpg) |
+| **Step 15** | Keep pressing „Move robot to: New Position“ until it is in safe home position.|<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/straight_to_home_small.jpg" /><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/back_home_small.jpg" />
+| **Step 16** | Press the "Burger menu" and shut down the robot. |![Step 16](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/Shut_down_small.jpg) |
+| **Step 17** | Unplug the robot from the power socket, put the teach pendant back to the controller box, release the breaks of the robot platform (as seen in Step 3) and put the robot back to the wall. Apply the brakes again.
