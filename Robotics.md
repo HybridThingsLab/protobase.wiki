@@ -1,6 +1,6 @@
 **work in progess...**
 
-<img align="center" width="90%" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/header_turned.jpg" alt="3D Printer while printing">
+<img align="center" width="100%" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/header_turned.jpg" alt="3D Printer while printing">
 
 # UR5e
 ## User Manual
