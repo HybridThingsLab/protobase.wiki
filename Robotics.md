@@ -3,6 +3,8 @@
 **Note: Step 3 renew pic**
 <br>
 **Note: Still Step 5 renew pic**
+<br>
+**Note: Step 9 renew second pic to menu screen**
 
 <img align="center" width="100%" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/header_turned.jpg" alt="3D Printer while printing">
 
