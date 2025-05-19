@@ -1,11 +1,5 @@
-**work in progess...**
-<br>
-**Note: Step 3 renew pic/but rename to step threee!**
-<br>
-**Note: Still Step 5 renew pic**
 # UR5e - The robot arm
 <img align="center" width="100%" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/banner_zwei_new.JPG" alt="3D Printer while printing">
-
 
 ## User Manual
 We have a [UR5e](https://www.universal-robots.com/products/ur5e/) robot in our lab and check the official [user manual](https://www.universal-robots.com/manuals/EN/HTML/SW5_22/Content/Landingpages/Web/LandingarmUR5e.htm) from Universal Robots.
