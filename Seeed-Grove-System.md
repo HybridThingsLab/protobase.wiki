@@ -80,7 +80,7 @@ Wide range of different modules, compatible with Grove Starter Kit.
 | #11 | Grove – Touch Sensor | https://wiki.seeedstudio.com/Grove-Touch_Sensor/ |
 | #12 | Grove - PIR Motion Sennsor | https://wiki.seeedstudio.com/Grove-PIR_Motion_Sensor/ |
 | #13 | Grove - Sunlight Sensor | https://wiki.seeedstudio.com/Grove-Sunlight_Sensor/  |
-| #14 | Ultra Sonic range measurement module | https://wiki.seeedstudio.com/Ultra_Sonic_range_measurement_module/ |
+| #14 | Ultra Sonic range measurement module | https://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/ |
 | #15 | Grove - Luminance Sensor|https://wiki.seeedstudio.com/Grove-Luminance_Sensor/ |
 | #16 | Grove - DS1307 RTC (Real Time Clock)| https://wiki.seeedstudio.com/Grove-RTC/  |
 | #17 | Grove - Temperature&Humidity Sensor (DHT11) | https://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/ |
