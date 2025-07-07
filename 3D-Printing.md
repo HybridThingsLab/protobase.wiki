@@ -286,7 +286,7 @@ First of all you need to install the app PRUSA SLICER on your device.
 
 <tr>
 <td width="66%"> After opening the PRUSA SLICER you can drag and drop your downloaded .stl file in to the working space.
-The alignment of the 3d model on the stage is very important.  
+The alignment of the 3d model on the stage is very important. The measurements of the printing surface are: 21×21x25×cm.
 <hr>
 <li><b>You can't print in air.</b></li>
 <li>Floating areas must be supported.</li>
