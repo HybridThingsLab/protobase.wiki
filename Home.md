@@ -6,8 +6,8 @@ The Prototyping Lab is an open workspace at the [Faculty of Design](https://www.
 Tools like soldering, 3D printing and laser cutting are offered. You can also borrow hardware such as various Arduino boards, Seeed Grove Kits and many other electrical components.
 
 ### Opening hours
-* Mondays, 15:00 - 18:00
-* Tuesdays, 14:00 - 17:00
+* Tuesdays, 15:00 - 17:00
+* Thursdays, 14:00 - 18:00
 
 ### Room
 M3.03
@@ -18,5 +18,6 @@ M3.03
 * Olya Toltinova (Research Associate)
 * Mathias Hradecsni (Research Associate)
 * Franziska Schmidhuber (Student Assistant)
+* Klaus Kaufmann (Student Assistant)
 
 
