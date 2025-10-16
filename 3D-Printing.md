@@ -4,7 +4,7 @@
 
 ## General information
 
-Contact the student assistents during the opening hours in the Prototyping Lab. They will slice the models and operate the 3D printers.
+Contact the student assistants during the opening hours in the Prototyping Lab. They will slice the models and operate the 3D printers.
 
 As with any manufacturing process, things can go wrong with 3D printing. Therefore, allow sufficient time for unexpected problems to arise.
 
