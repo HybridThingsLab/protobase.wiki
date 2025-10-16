@@ -63,7 +63,7 @@ The price for each print job consists of three components:
 5. In the "Transfers" window:
     * Enter the amount
     * Enter the account `g_prototypinglab` in the "Transfer to user" field
-    * Enter your name in this format to the "Comment field": `3DPrint_Surname`, eg. `3DPrint_Müller`
+    * Enter your name in this format to the "Comment field": `3DPrint_Surname`, eg. `3DPrint_Mueller`
 6. Complete the transfer process by clicking on the "Transfer" button
 
 # WHERE TO GET ASSETS
