@@ -33,9 +33,19 @@ We have a [UR5e](https://www.universal-robots.com/products/ur5e/) robot in our l
 ## Docker
 * install Docker Desktop: https://docs.docker.com/desktop/
 * start Docker Desktop
-The following steps just needs to be done once, when you start simulation for the first time: 
+The following steps just needs to be done **once**, when you start simulation for the first time: 
 * on the bottom of Docker Desktop open ">_ Terminal"
-*type in terminal
+*type the following code in terminal:
+
 ```
 docker run --name ursim -it --network bridge -p 2222:2222 -p 29999:29999 -p 30001-30004:30001-30004 -p 5900:5900 universalrobots/ursim_e-series ROBOT_MODEL=UR5
 ```
+Otherwise, if executed the next time:
+
+*  select "VNC Viewer" on the left side (view install instrucions below)
+*  no credentials needed
+*  select session and press "Connect"
+
+## VNC Viewer Simulation
+
+
