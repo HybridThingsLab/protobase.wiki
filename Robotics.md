@@ -30,3 +30,12 @@ We have a [UR5e](https://www.universal-robots.com/products/ur5e/) robot in our l
 | **Step 17** | Unplug the robot from the power socket, put the teach pendant back to the controller box, release the breaks of the robot platform (as seen in Step 3) and put the robot back to the wall. Apply the brakes again.|![Step 17](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/step_three.JPG)
 
 # Simulation
+## Docker
+* install Docker Desktop: https://docs.docker.com/desktop/
+* start Docker Desktop
+The following steps just needs to be done once, when you start simulation for the first time: 
+* on the bottom of Docker Desktop open ">_ Terminal"
+*type in terminal
+```
+docker run --name ursim -it --network bridge -p 2222:2222 -p 29999:29999 -p 30001-30004:30001-30004 -p 5900:5900 universalrobots/ursim_e-series ROBOT_MODEL=UR5
+```
