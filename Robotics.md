@@ -49,3 +49,30 @@ Otherwise, if executed the next time:
 ## VNC Viewer Simulation
 
 
+1. open https://hub.docker.com/extensions/pgmystery/docker-extension-vnc
+1. select "Open in Docker Desktop" and install extension
+1. create a new session using the "+" on the topleft
+1. Give a "Session Name", for example "ursim"
+1. Connection-Type is "Docker Container"
+1. refresh the next field and look for "/ursim" and select it
+1. set VNC port to 5090
+1. select option "Stop Container after disconnect"
+1. press "Connect"
+1. power on virtual robot (very similar to real robot)
+1. when finished"Disconnect"
+
+# Open Sound Control (OSC) interface / RTDE interface
+## Install Boost (Mac only)
+* install Apple's Command Line Developer Tools with Terminal:
+```
+xcode-select --install
+```
+
+*see next steps here: https://www.macports.org/install.php
+*run in Terminal:
+
+```
+sudo port install boost
+```
+
+### Install Anaconda (environment managment Python and packages)
