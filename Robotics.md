@@ -76,3 +76,16 @@ sudo port install boost
 ```
 
 ### Install Anaconda (environment managment Python and packages)
+
+* download and install Anaconda here: https://www.anaconda.com/
+* once Anaconda is installed, open it, create a new environment and call it "robot" (make sure you are using a python version that is supported by the ur-rtde package here: https://pypi.org/project/ur-rtde/ -> Python version 3.12 should work for Windows and Mac
+* video tutorial Prof. Michael Kipp: https://www.youtube.com/watch?v=sDKVHmPsEEY&t=29s (just Anaconda needed, skip Tensorflow, Seaborn & Jupiter Noteook)
+* start environment with play button and select "Open Terminal"
+* type the following commands in the Terminal (might take some time to install, esprecially on Mac):
+
+```
+pip install ur_rtde
+```
+```
+pip install python-osc
+```
