@@ -1,8 +1,70 @@
 <img align="center" width="100%" src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/printer_main.png" alt="3D Printer while printing">
 
+# HOW TO GET YOUR DESIGNS PRINTED
 
+## General information
 
+Contact the student assistents during the opening hours in the Prototyping Lab. They will slice the models and operate the 3D printers.
 
+As with any manufacturing process, things can go wrong with 3D printing. Therefore, allow sufficient time for unexpected problems to arise.
+
+If errors occur due to slicing or operating errors on our part, we will cover the costs. However, we are not liable for errors caused by the file(s) you provide. In this case, the pre-calculated printing costs cannot be refunded.
+
+We do not necessarily remove the support structure. Please take this into account when post-processing your print.
+
+## Price table
+
+The price for each print job consists of three components:
+* Flat rate for creating the print job and supervising the printer
+* Costs for the materials used (calculated based on the slicer's estimate)
+* Costs for printer usage, billed by the hour and minute (calculated based on the slicer's estimate)
+
+<table table-layout="fixed" width="100%">
+<thead>
+
+<tr>
+<th></th>
+<th>Billed unit</th>
+<th>Price for students</th>
+<th>Price for staff</th>
+</tr>
+
+</thead>
+<tbody>
+<tr>
+<td>Flat fee per print job</td>
+<td>per print job</td>
+<td>3,00 €</td>
+<td>5,00 €</td>
+</tr>
+
+<tr>
+<td>Material (PLA)</td>
+<td>per g</td>
+<td colspan="2" align="center">3,00 €</td>
+</tr>
+
+<tr>
+<td>Printing time</td>
+<td>per h (decimal hours with 1 decimal place)</td>
+<td>0,15€</td>
+<td>0,25€</td>
+</tr>
+
+</tbody>
+</table>
+
+## Payment with PaperCut
+
+1. Visit [PaperCut](https://papercut.rz.hs-augsburg.de:9192/app) internally via the university network or via VPN
+2. Log in with your IT Services Center ID (RZ-Kennung)
+3. Your account must have sufficient credit
+4. Go to the "Transfers" tab in the menu on the left
+5. In the "Transfers" window:
+    * Enter the amount
+    * Enter the account `g_prototypinglab` in the "Transfer to user" field
+    * Enter your name in this format to the "Comment field": `3DPrint_Surname`, eg. `3DPrint_Doe`
+6. Complete the transfer process by clicking on the "Transfer" button
 
 # WHERE TO GET ASSETS
 
@@ -10,7 +72,6 @@ There are different option to get a printable Model. One way would be to use a m
 Another option would be to check one of the webpages specified for 3D-Print-Models. It might be, that your problem has been already solved by others. On websites like PRINTABLES.COM or THINGYVERSE.COM you can find thousands of printable 3D Modells, its always worth a visit even if its just for Inspiration.
 
 ## Assets from the Web
-
 
 <table table-layout="fixed" width="100%">
 <tr>
@@ -78,8 +139,6 @@ When you have chosen a model, you can observe the single parts by going on Files
 <li>To transfer the .stl files into .gcode we use a method called slicing.</li>
 <li>Therefore we need a tool which is called PRUSA SLICER.</li>
 </td>
-
-
 
 <td><img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/3D-Printing/assets/printables_files.png"></td>
 
