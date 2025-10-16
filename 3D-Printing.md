@@ -41,7 +41,7 @@ The price for each print job consists of three components:
 <tr>
 <td>Material (PLA)</td>
 <td>per g</td>
-<td colspan="2" align="center">3,00 €</td>
+<td colspan="2" align="center">0,30 €</td>
 </tr>
 
 <tr>
