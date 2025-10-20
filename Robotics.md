@@ -36,7 +36,7 @@ We have a [UR5e](https://www.universal-robots.com/products/ur5e/) robot in our l
 * if necessary update WLS and follow instructions
 The following steps just needs to be done **once**, when you start simulation for the first time: 
 * on the bottom of Docker Desktop open ">_ Terminal"
-*type the following code in terminal:
+*type the following code in terminal (will take some time because all necessary packages are downloaded and installed):
 
 ```
 docker run --name ursim -it --network bridge -p 2222:2222 -p 29999:29999 -p 30001-30004:30001-30004 -p 5900:5900 universalrobots/ursim_e-series ROBOT_MODEL=UR5
