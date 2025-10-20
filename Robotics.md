@@ -32,7 +32,7 @@ We have a [UR5e](https://www.universal-robots.com/products/ur5e/) robot in our l
 # Simulation
 ## Docker
 * install Docker Desktop: https://docs.docker.com/desktop/
-* start Docker Desktop
+* start Docker Desktop (no account needed)
 The following steps just needs to be done **once**, when you start simulation for the first time: 
 * on the bottom of Docker Desktop open ">_ Terminal"
 *type the following code in terminal:
