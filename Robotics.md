@@ -57,7 +57,7 @@ Otherwise, if executed the next time:
 1. Give a "Session Name", for example "ursim"
 1. Connection-Type is "Docker Container"
 1. refresh the next field and look for "/ursim" and select it
-1. set VNC port to 5090
+1. set VNC port to 5900
 1. select option "Stop Container after disconnect"
 1. press "Connect"
 1. power on virtual robot (very similar to real robot)
