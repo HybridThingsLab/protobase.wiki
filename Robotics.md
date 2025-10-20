@@ -34,8 +34,8 @@ We have a [UR5e](https://www.universal-robots.com/products/ur5e/) robot in our l
 * install Docker Desktop: https://docs.docker.com/desktop/
 * start Docker Desktop (no account needed)
 * Docker runs in the background
- * Windows User: find Docker icon on your taskbar bottom-right
- * Mac User: find Docker icon on your taskbar top-right
+* * Windows User: find Docker icon on your taskbar bottom-right
+* * Mac User: find Docker icon on your taskbar top-right
 * if necessary update WLS and follow instructions (use Terminal of your operating system)
 
 The following steps just needs to be done **once**, when you start simulation for the first time: 
@@ -55,17 +55,17 @@ Otherwise, if executed the next time:
 ## VNC Viewer Simulation
 
 
-1. open https://hub.docker.com/extensions/pgmystery/docker-extension-vnc
-1. select "Open in Docker Desktop" and install extension
-1. create a new session using the "+" on the topleft
-1. Give a "Session Name", for example "ursim"
-1. Connection-Type is "Docker Container"
-1. refresh the next field and look for "/ursim" and select it
-1. set VNC port to 5900
-1. select option "Stop Container after disconnect"
-1. press "Connect"
-1. power on virtual robot (very similar to real robot)
-1. when finished"Disconnect"
+* open https://hub.docker.com/extensions/pgmystery/docker-extension-vnc
+* select "Open in Docker Desktop" and install extension
+* create a new session using the "+" on the topleft
+* Give a "Session Name", for example "ursim"
+* Connection-Type is "Docker Container"
+* refresh the next field and look for "/ursim" and select it
+* set VNC port to 5900
+* select option "Stop Container after disconnect"
+* press "Connect"
+* power on virtual robot (very similar to real robot)
+* when finished"Disconnect"
 
 # Open Sound Control (OSC) interface / RTDE interface
 ## Install Boost (Mac only)
