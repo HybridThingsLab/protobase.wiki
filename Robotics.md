@@ -34,8 +34,8 @@ We have a [UR5e](https://www.universal-robots.com/products/ur5e/) robot in our l
 * install Docker Desktop: https://docs.docker.com/desktop/
 * start Docker Desktop (no account needed)
 * Docker runs in the background
-** Windows User: find Docker icon on your taskbar bottom-right
-** Mac User: find Docker icon on your taskbar top-right
+ * Windows User: find Docker icon on your taskbar bottom-right
+ * Mac User: find Docker icon on your taskbar top-right
 * if necessary update WLS and follow instructions (use Terminal of your operating system)
 
 The following steps just needs to be done **once**, when you start simulation for the first time: 
