@@ -40,7 +40,7 @@ We have a [UR5e](https://www.universal-robots.com/products/ur5e/) robot in our l
 
 The following steps just needs to be done **once**, when you start simulation for the first time: 
 * on the bottom of Docker Desktop open ">_ Terminal"
-* type the following code in terminal (will take some time because all necessary packages are downloaded and installed):
+* type the following code in the terminal (will take some time because all necessary packages are downloaded and installed):
 
 ```
 docker run --name ursim -it --network bridge -p 2222:2222 -p 29999:29999 -p 30001-30004:30001-30004 -p 5900:5900 universalrobots/ursim_e-series ROBOT_MODEL=UR5
@@ -92,7 +92,7 @@ sudo port install boost
 * once Anaconda is installed, open it, create a new environment and call it "robot" (make sure you are using a python version that is supported by the ur-rtde package here: https://pypi.org/project/ur-rtde/ -> Python version 3.12 should work for Windows and Mac
 * video tutorial Prof. Michael Kipp: https://www.youtube.com/watch?v=sDKVHmPsEEY&t=29s (just Anaconda needed, skip Tensorflow, Seaborn & Jupiter Noteook)
 * start environment with play button and select "Open Terminal"
-* type the following commands in the Terminal (might take some time to install, esprecially on Mac):
+* type the following commands in the terminal (might take some time to install, esprecially on Mac):
 
 ```
 pip install ur_rtde
