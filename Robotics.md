@@ -61,6 +61,11 @@ Otherwise, if executed the next time:
 * Give a "Session Name", for example "ursim"
 * Connection-Type is "Docker Container"
 * refresh the next field and look for "/ursim" and select it
+<br> **HINT:** If "/ursim" happens to miss, copy and execute the following code in the terminal again
+```
+docker run --name ursim -it --network bridge -p 2222:2222 -p 29999:29999 -p 30001-30004:30001-30004 -p 5900:5900 universalrobots/ursim_e-series ROBOT_MODEL=UR5
+```
+
 * set VNC port to 5900
 * select option "Stop Container after disconnect"
 * press "Connect"
