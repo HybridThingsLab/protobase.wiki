@@ -106,9 +106,9 @@ pip install python-osc
 * download code repository, https://github.com/HybridThingsLab/course-robotics/archive/refs/heads/2025.zip and unzip
 * launch VS Code from Anaconda at "Home" with "robot" selected in the top of the Home tab
 * add folder "course-robotics-2025" to your workspace with "File/Add Folder to Workspace"
-* save workspace
-* find scripts to read and write data to robot viaOpen Sound Control (OSC) in subfolder of folder "/Python"
-* view Folder in "Explorer" (icon documents left) in the "Python/RTDE_OSC_read" folder in VSCode navigate to -> src\config.json and change the “ip” to the IP Address of the robot (simulation or real robot) (burger menue top right "About")
+* **save workspace**
+* click on the subfolder "Python". There are two folders that start with RTDE OSC (Open Sound Control)
+* view Folder in "Explorer" (icon documents left) in the "Python/RTDE_OSC_read" folder in VSCode navigate to -> src\config.json and change the “ip” to the IP Address of the robot (simulation or real robot) (burger menue top right "About", if you are connected with the robot simulation program via Docker)
 * in the "Python/RTDE_OSC_write" folder in VSCode navigate to -> src\RobotController.py and change the “ip” to your IP Address of the robot (simulation or real robot)
 * open two terminal windows in VSCode side-by-side by using the split option in the terminal (icon window left from trash can)
 * in one terminal window change the directory to RTDE_OSC_read\src by typing "cd " and drag and drop "src" folder to terminal
