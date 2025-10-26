@@ -144,4 +144,5 @@ python main.py --driverobot --docker
 * TouchDesigner, https://derivative.ca/product/touchdesigner-non-commercial/77
 * Processing, https://processing.org/download
 * p5js, https://p5js.org/download/
+  * to run p5js examples you additionally need to run an OSC Bridge, see instructions and code here https://github.com/HybridThingsLab/osc-bridge
 * ...
