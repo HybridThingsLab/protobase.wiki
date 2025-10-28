@@ -34,6 +34,7 @@ We have a [UR5e](https://www.universal-robots.com/products/ur5e/) robot in our l
 * install Docker Desktop: https://docs.docker.com/desktop/
 * start Docker Desktop (no account needed)
 * Docker runs in the background
+<img src="https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/step_onee.JPG" />
   * Windows User: find Docker icon on your taskbar bottom-right
   * Mac User: find Docker icon on your taskbar top-right
 * if necessary update WLS and follow instructions (use Terminal of your operating system)
