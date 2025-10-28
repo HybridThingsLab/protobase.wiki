@@ -132,7 +132,7 @@ python main.py --driverobot --docker
 
 
 * you should get an message "INFO:root:connected!" 
-* **HINT**: If the IP is 0.0.0.0 (Network Disabled), go into settings (burger menu), then System, then network. Tick "DHCP". 
+// * **HINT**: If the IP is 0.0.0.0 (Network Disabled), go into settings (burger menu), then System, then network. Tick "DHCP". 
 * open one example provided in the repository (p.ex. "TouchDesigner/02_RobotController/robotController.toe")
 * to stop a Python script press "ctrl+c" in the terminal
 * to restart use UP or DOWN key to recall last prompts and press RETURN
