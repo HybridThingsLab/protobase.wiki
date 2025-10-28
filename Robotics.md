@@ -96,7 +96,7 @@ sudo port install boost
 * type the following commands in the terminal (might take some time to install, esprecially on Mac):
 
 ```
-pip install ur_rtde
+pip install ur-rtde
 ```
 ```
 pip install python-osc
