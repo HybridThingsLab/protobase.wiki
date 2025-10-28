@@ -46,6 +46,7 @@ The following steps just needs to be done **once**, when you start simulation fo
 ```
 docker run --name ursim -it --network bridge -p 2222:2222 -p 29999:29999 -p 30001-30004:30001-30004 -p 5900:5900 universalrobots/ursim_e-series ROBOT_MODEL=UR5
 ```
+![Docker Terminal](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/Docker_Terminal.jpg)
 * if an alert pops up allow the network connection
 Otherwise, if executed the next time:
 
