@@ -31,47 +31,43 @@ We have a [UR5e](https://www.universal-robots.com/products/ur5e/) robot in our l
 
 # Simulation
 ## Docker
-* install Docker Desktop: https://docs.docker.com/desktop/
-* start Docker Desktop (no account needed)
+* install and start Docker Desktop (no account needed): https://docs.docker.com/desktop/
 ![Docker Screen](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/Docker_Screen.jpg)
-* Docker runs in the background
-  <br> Windows User: find Docker icon on your taskbar bottom-right
-  <br> Mac User: find Docker icon on your taskbar top-right
-* if necessary update WLS and follow instructions (use Terminal of your operating system)
+* Docker runs in the background. If you happen to loose the window, search for the Docker icon in the "hidden symbols" menu. You can find it in the taskbar: 
+  <br> **Windows User:** taskbar bottom-right
+  <br> **Mac User:** taskbar top-right
+* if necessary update WLS and follow instructions (use the Terminal of your operating system)
 
 The following steps just needs to be done **once**, when you start simulation for the first time: 
 * on the bottom of Docker Desktop open ">_ Terminal"
-* type the following code in the terminal (will take some time because all necessary packages are downloaded and installed):
+* type the following code in the terminal (This will take some time, because all necessary packages are downloaded and installed):
 
 ```
 docker run --name ursim -it --network bridge -p 2222:2222 -p 29999:29999 -p 30001-30004:30001-30004 -p 5900:5900 universalrobots/ursim_e-series ROBOT_MODEL=UR5
 ```
 ![Docker Terminal](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/Docker_Terminal.jpg)
-* if an alert pops up allow the network connection
-Otherwise, if executed the next time:
+* if an alert pops up, allow the network connection. Otherwise, if executed the next time:
 
-*  select "VNC Viewer" on the left side (view install instrucions below)
-*  no credentials needed
-*  select session and press "Connect"
+* select "VNC Viewer" on the left side (view install instrucions below)-no credentials needed
+* select session and press "Connect"
 
 ![Docker Connect](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/Docker_Connect.jpg)
 ## VNC Viewer Simulation
 
-
 * open https://hub.docker.com/extensions/pgmystery/docker-extension-vnc
-* select "Open in Docker Desktop" and install extension
+* select "Open in Docker Desktop" and install the extension
 * create a new session using the "+" on the topleft
-* Give a "Session Name", for example "ursim"
+* Give a Session Name, for example "ursim"
 * Connection-Type is "Docker Container"
-* refresh the next field and look for "/ursim" and select it
+* refresh the next field, look for "/ursim" and select it
 <br> **HINT:** If "/ursim" happens to miss, copy and execute the following code in the terminal again
 ```
 docker run --name ursim -it --network bridge -p 2222:2222 -p 29999:29999 -p 30001-30004:30001-30004 -p 5900:5900 universalrobots/ursim_e-series ROBOT_MODEL=UR5
 ```
 
 
-* set VNC port to 5900
-* select option "Stop Container after disconnect"
+* set the VNC port to 5900
+* select the option "Stop Container after disconnect"
 * press "Connect"
 * power on virtual robot (very similar to real robot)
 * when finished "Disconnect"
@@ -93,7 +89,7 @@ sudo port install boost
 ### Install Anaconda (environment managment Python and packages)
 
 * download and install Anaconda here: https://www.anaconda.com/
-* once Anaconda is installed, open it, create a new environment and call it "robot" (make sure you are using a python version that is supported by the ur-rtde package here: https://pypi.org/project/ur-rtde/ -> Python version 3.12 should work for Windows and Mac
+* once Anaconda is installed, open it, create a new environment and call it "robot" (make sure you are using a python version that is supported by the ur-rtde package here: https://pypi.org/project/ur-rtde/ -> Python version 3.12 **should work for Windows and Mac**
 ![Anaconda Environment](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/Anaconda_environment.jpg)
 * video tutorial Prof. Michael Kipp: https://www.youtube.com/watch?v=sDKVHmPsEEY&t=29s (just Anaconda needed, skip Tensorflow, Seaborn & Jupiter Noteook)
 * start environment with play button and select "Open Terminal"
@@ -113,18 +109,18 @@ pip install python-osc
 * add folder "course-robotics-2025" to your workspace with "File/Add Folder to Workspace"
 * **save workspace**
 * click on the subfolder "Python". There are two folders that start with RTDE OSC (Open Sound Control)
-* view Folder in "Explorer" (icon documents left) in the "Python/RTDE_OSC_read" folder in VSCode navigate to -> src\config.json and change the “ip” to the IP Address of the robot (simulation or real robot) (burger menue top right "About", if you are connected with the robot simulation program via Docker)
+* view Folder in "Explorer" (icon documents left) in the "Python/RTDE_OSC_read" folder in VS Code navigate to -> src\config.json and change the “ip” to the IP Address of the robot (simulation or real robot) (burger menue top right "About", if you are connected with the robot simulation program via Docker)
 * in the "Python/RTDE_OSC_write" folder in VSCode navigate to -> src\RobotController.py and change the “ip” to your IP Address of the robot (simulation or real robot)
 * open two terminal windows in VSCode side-by-side by using the split option in the terminal (icon window left from trash can)
 * in one terminal window change the directory to RTDE_OSC_read\src by typing "cd " and drag and drop "src" folder to terminal
-* run the script by typing
+* run the script by typing:
 
 ```
 python main.py
 ```
 
 * in the other terminal window change the directory to RTDE_OSC_write\src by typing "cd " and drag and drop "src" folder to terminal
-* if you run the real robot type in the terminal
+* if you run the real robot type in the terminal:
 
 ```
 python main.py --driverobot
@@ -135,19 +131,18 @@ python main.py --driverobot
 python main.py --driverobot --docker
 ```
 
-
 * you should get an message "INFO:root:connected!" 
 <!-- * **HINT**: If the IP is 0.0.0.0 (Network Disabled), go into settings (burger menu), then System, then network. Tick "DHCP". ->
 * open one example provided in the repository (p.ex. "TouchDesigner/02_RobotController/robotController.toe")
-* to stop a Python script press "ctrl+c" in the terminal
-* to restart use UP or DOWN key to recall last prompts and press RETURN
+* to stop a Python script, press "ctrl+c" in the terminal
+* to restart use UP or DOWN key to recall the last prompts and press ENTER
 
 # TouchDesigner, Processing, P5.js
 
 * any tool with an OSC interface can be used to control the robot
-* see also code examples provided in this repository downloads:
+<br> --> see also code examples provided in this repository downloads:
 * TouchDesigner, https://derivative.ca/product/touchdesigner-non-commercial/77
 * Processing, https://processing.org/download
 * p5js, https://p5js.org/download/
-  * to run p5js examples you additionally need to run an OSC Bridge, see instructions and code here https://github.com/HybridThingsLab/osc-bridge
-* ...
+* to run p5js examples, you additionally need to run an OSC Bridge, see instructions and code here https://github.com/HybridThingsLab/osc-bridge
+
