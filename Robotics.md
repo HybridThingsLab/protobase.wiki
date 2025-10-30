@@ -54,6 +54,7 @@ Otherwise, if executed the next time:
 *  no credentials needed
 *  select session and press "Connect"
 
+![Docker Connect](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/Docker_Connect.jpg)
 ## VNC Viewer Simulation
 
 
@@ -68,11 +69,12 @@ Otherwise, if executed the next time:
 docker run --name ursim -it --network bridge -p 2222:2222 -p 29999:29999 -p 30001-30004:30001-30004 -p 5900:5900 universalrobots/ursim_e-series ROBOT_MODEL=UR5
 ```
 
+
 * set VNC port to 5900
 * select option "Stop Container after disconnect"
 * press "Connect"
 * power on virtual robot (very similar to real robot)
-* when finished"Disconnect"
+* when finished "Disconnect"
 
 # Open Sound Control (OSC) interface / RTDE interface
 ## Install Boost (Mac only)
@@ -92,6 +94,7 @@ sudo port install boost
 
 * download and install Anaconda here: https://www.anaconda.com/
 * once Anaconda is installed, open it, create a new environment and call it "robot" (make sure you are using a python version that is supported by the ur-rtde package here: https://pypi.org/project/ur-rtde/ -> Python version 3.12 should work for Windows and Mac
+![Anaconda Environment](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/Anaconda_environment.jpg)
 * video tutorial Prof. Michael Kipp: https://www.youtube.com/watch?v=sDKVHmPsEEY&t=29s (just Anaconda needed, skip Tensorflow, Seaborn & Jupiter Noteook)
 * start environment with play button and select "Open Terminal"
 * type the following commands in the terminal (might take some time to install, esprecially on Mac):
