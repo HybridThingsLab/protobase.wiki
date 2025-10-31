@@ -70,7 +70,7 @@ docker run --name ursim -it --network bridge -p 2222:2222 -p 29999:29999 -p 3000
 * select the option "Stop Container after disconnect"
 * press "Connect"
 * power on virtual robot (very similar to real robot)
-![Docker Connect](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/Docker_Simulation.jpg)
+![Docker Simulation](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/Docker_Simulation.png)
 * when finished "Disconnect"
 
 # Open Sound Control (OSC) interface / RTDE interface
