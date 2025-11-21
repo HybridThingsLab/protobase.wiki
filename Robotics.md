@@ -94,7 +94,13 @@ sudo port install boost
 ![Anaconda Environment](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/Anaconda_environment.jpg)
 * video tutorial Prof. Michael Kipp: https://www.youtube.com/watch?v=sDKVHmPsEEY&t=29s (just Anaconda needed, skip Tensorflow, Seaborn & Jupiter Noteook)
 * start environment with play button and select "Open Terminal"
-* type the following commands in the terminal (might take some time to install, esprecially on Mac):
+* type the following commands in the terminal (might take some time to install, especially on Mac):
+
+UPDATE (just for mac users):
+* before you install ur-rtde you have to type the following command
+```
+conda install -c conda-forge cmake boost-cpp pybind11
+```
 
 ```
 pip install ur-rtde
