@@ -80,8 +80,8 @@ docker run --name ursim -it --network bridge -p 2222:2222 -p 29999:29999 -p 3000
 xcode-select --install
 ```
 
-*see next steps here: https://www.macports.org/install.php
-*run in Terminal:
+* see next steps here: https://www.macports.org/install.php
+* run in Terminal:
 
 ```
 sudo port install boost
