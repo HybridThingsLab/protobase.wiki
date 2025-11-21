@@ -101,7 +101,7 @@ UPDATE (just for mac users):
 ```
 conda install -c conda-forge cmake boost-cpp pybind11
 ```
-
+Then go further (all platforms):
 ```
 pip install ur-rtde
 ```
