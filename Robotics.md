@@ -74,18 +74,6 @@ docker run --name ursim -it --network bridge -p 2222:2222 -p 29999:29999 -p 3000
 * when finished "Disconnect"
 
 # Open Sound Control (OSC) interface / RTDE interface
-## Install Boost (Mac only)
-* install Apple's Command Line Developer Tools with Terminal:
-```
-xcode-select --install
-```
-
-* see next steps here: https://www.macports.org/install.php
-* run in Terminal:
-
-```
-sudo port install boost
-```
 
 ### Install Anaconda (environment managment Python and packages)
 
