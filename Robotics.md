@@ -84,8 +84,7 @@ docker run --name ursim -it --network bridge -p 2222:2222 -p 29999:29999 -p 3000
 * start environment with play button and select "Open Terminal"
 * type the following commands in the terminal (might take some time to install, especially on Mac):
 
-UPDATE (just for mac users):
-* before you install ur-rtde you have to type the following command
+JUST FOR MAC USERS: before you install ur-rtde you have to type the following command
 ```
 conda install -c conda-forge cmake boost-cpp pybind11
 ```
