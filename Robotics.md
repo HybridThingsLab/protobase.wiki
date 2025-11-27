@@ -108,6 +108,8 @@ pip install python-osc
 * RTDE_OSC_write > control robot via OSC
 * view Folder in "Explorer" (icon documents left) in the "Python/RTDE_OSC_read" folder in VS Code navigate to -> src\config.json and change the “ip” to the IP Address of the robot (simulation or real robot) (burger menue top right "About", if you are connected with the robot simulation program via Docker)
 * in the "Python/RTDE_OSC_write" folder in VSCode navigate to -> src\RobotController.py and change the “ip” to your IP Address of the robot (simulation or real robot)
+* when working with the simulation your IP address is "127.0.0.1"
+* when working with the real robot you find the IP address by pressing the burger menu (top right) and select "About"
 * open two terminal windows in VSCode side-by-side by using the split option in the terminal (icon window left from trash can)
 * in one terminal window change the directory to RTDE_OSC_read\src by typing "cd " and drag and drop "src" folder to terminal
 * run the script by typing:
