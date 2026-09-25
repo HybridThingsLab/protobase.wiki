@@ -40,10 +40,10 @@ We have a [UR5e](https://www.universal-robots.com/products/ur5e/) robot in our l
 
 The following steps just needs to be done **once**, when you start simulation for the first time: 
 * on the bottom of Docker Desktop open ">_ Terminal"
-* type the following code in the terminal (This will take some time, because all necessary packages are downloaded and installed):
+* type the following code in the terminal (This will take some time, because all necessary packages are downloaded and installed, right now we use Polyscope 5.20, not testet for newer versions):
 
 ```
-docker run --name ursim -it --network bridge -p 2222:2222 -p 29999:29999 -p 30001-30004:30001-30004 -p 5900:5900 universalrobots/ursim_e-series ROBOT_MODEL=UR5
+docker run --name ursim -it --network bridge -p 2222:2222 -p 29999:29999 -p 30001-30004:30001-30004 -p 5900:5900 universalrobots/ursim_e-series:5.20 ROBOT_MODEL=UR5
 ```
 ![Docker Terminal](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/Docker_Terminal.jpg)
 * if an alert pops up, allow the network connection. Otherwise, if executed the next time:
