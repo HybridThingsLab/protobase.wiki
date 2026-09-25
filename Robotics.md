@@ -62,7 +62,7 @@ docker run --name ursim -it --network bridge -p 2222:2222 -p 29999:29999 -p 3000
 * refresh the next field, look for "/ursim" and select it
 <br> **HINT:** If "/ursim" happens to miss, copy and execute the following code in the terminal again
 ```
-docker run --name ursim -it --network bridge -p 2222:2222 -p 29999:29999 -p 30001-30004:30001-30004 -p 5900:5900 universalrobots/ursim_e-series ROBOT_MODEL=UR5
+docker run --name ursim -it --network bridge -p 2222:2222 -p 29999:29999 -p 30001-30004:30001-30004 -p 5900:5900 universalrobots/ursim_e-series:5.20 ROBOT_MODEL=UR5
 ```
 
 
