@@ -15,7 +15,6 @@ M3.03
 # Team
 * Prof. Andreas Muxel
 * Elias Naphausen (Research Associate)
-* Olya Toltinova (Research Associate)
 * Mathias Hradecsni (Research Associate)
 * Nika Prochnow (Student Assistant)
 * Klaus Kaufmann (Student Assistant)
