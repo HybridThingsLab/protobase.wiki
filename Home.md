@@ -7,7 +7,7 @@ Tools like soldering, 3D printing and laser cutting are offered. You can also bo
 
 ### Opening hours
 * Monday, 14:00 - 18:00
-* Tuesday, 14:00 - 17:00
+* Tuesday, 15:00 - 18:00
 
 ### Room
 M3.03
