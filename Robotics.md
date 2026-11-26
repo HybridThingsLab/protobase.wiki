@@ -62,6 +62,7 @@ Your simulator was created with an older version of the instructions. Create it 
 
 ### Download the code (once)
 
+* repository: https://github.com/HybridThingsLab/course-robotics/tree/2026
 * download https://github.com/HybridThingsLab/course-robotics/archive/refs/heads/2026.zip and unzip it
 * **Mac:** put the folder in your home folder, not in Desktop or Documents (iCloud can cause problems there)
 
