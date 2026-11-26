@@ -75,66 +75,58 @@ docker run --name ursim -it --network bridge -p 2222:2222 -p 29999:29999 -p 3000
 
 # Open Sound Control (OSC) interface / RTDE interface
 
-### Install Anaconda (environment managment Python and packages)
+### Download the code
 
-* download and install Anaconda here: https://www.anaconda.com/download/success
-* once Anaconda is installed, open it, create a new environment and call it "robot" (make sure you are using a python version that is supported by the ur-rtde package here: https://pypi.org/project/ur-rtde/ -> Python version 3.12 **should work for Windows and Mac**
-![Anaconda Environment](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/Anaconda_environment.jpg)
-* video tutorial Prof. Michael Kipp: https://www.youtube.com/watch?v=sDKVHmPsEEY&t=29s (just Anaconda needed, skip Tensorflow, Seaborn & Jupiter Noteook)
-* start environment with play button and select "Open Terminal"
-* type the following commands in the terminal (might take some time to install, especially on Mac):
+* download the code repository https://github.com/HybridThingsLab/course-robotics/archive/refs/heads/2026.zip and unzip it
+  (or clone it with [GitHub Desktop](https://desktop.github.com/) to get updates easily)
+* **Mac:** put the folder where iCloud does not sync it (e.g. your home folder, not Desktop or Documents if iCloud keeps them)
 
-JUST FOR MAC USERS: before you install ur-rtde you have to type the following command
-```
-conda install -c conda-forge cmake boost-cpp pybind11
-```
-Then go further (all platforms):
-```
-pip install ur-rtde
-```
-```
-pip install python-osc
-```
-### Visual Studio Code & OSC Python scripts
+### Setup Python (once)
 
+* in the folder "course-robotics-2026", double-click **`setup.command`** (Mac) or **`setup.bat`** (Windows)
+* it installs everything that is needed (uv, Python 3.12, ur-rtde, python-osc) into the folder `.venv` – no Anaconda needed
+* wait until it says **Setup complete**. Running it again is safe
+* if the system blocks the file:
+  * **Mac** ("cannot be opened"): System Settings → Privacy & Security → **Open Anyway**, or open a terminal in the folder and type `bash setup.command`
+  * **Windows** ("Windows protected your PC"): **More info → Run anyway**
 
-* download code repository, https://github.com/HybridThingsLab/course-robotics/archive/refs/heads/2025.zip and unzip
-* launch VS Code from Anaconda at "Home" with "robot" selected in the top of the Home tab
-* add folder "course-robotics-2025" to your workspace with "File/Add Folder to Workspace"
-* **save workspace**
-* click on the subfolder "Python" 
-* there are two folders that start with RTDE OSC (Open Sound Control)
-* RTDE_OSC_read > read data from the robot via OSC (p.ex. record movement, visualization robot...)
-* RTDE_OSC_write > control robot via OSC
-* view Folder in "Explorer" (icon documents left) in the "Python/RTDE_OSC_read" folder in VS Code navigate to -> src\config.json and change the “ip” to the IP Address of the robot (simulation or real robot) (burger menue top right "About", if you are connected with the robot simulation program via Docker)
-* in the "Python/RTDE_OSC_write" folder in VSCode navigate to -> src\RobotController.py and change the “ip” to your IP Address of the robot (simulation or real robot)
-* when working with the simulation your IP address is "127.0.0.1"
-* when working with the real robot you find the IP address by pressing the burger menu (top right) and select "About"
-* open two terminal windows in VSCode side-by-side by using the split option in the terminal (icon window left from trash can)
-* in one terminal window change the directory to RTDE_OSC_read\src by typing "cd " and drag and drop "src" folder to terminal
-* run the script by typing:
+### Start robot control and robot data
 
-```
-python main.py
-```
+* start the robot simulation in Docker (see above) or the real robot (Remote mode)
+* in the folder "course-robotics-2026", double-click **`start.command`** (Mac) or **`start.bat`** (Windows)
+* enter the IP address of the robot:
+  * **simulation in Docker:** just press ENTER (IP 127.0.0.1)
+  * **real robot:** press the burger menu (top right) on the teach pendant and select "About"
+* both Python scripts start in one window:
+  * **RTDE_OSC_write** – control the robot via OSC: send commands to port **10001**, feedback comes back on port **10000**
+  * **RTDE_OSC_read** – read data from the robot via OSC (e.g. record movement, visualization of the robot): sent to port **10002**
+* you should see the message **"connected!"** for `[write]` and `[read]`
+* the robot now moves on OSC commands – **lower the speed on the teach pendant when testing something new**
+* open one example provided in the repository (e.g. "TouchDesigner/02_RobotController/robotController.toe")
+* to stop, press **ctrl+c** in the window: the robot is stopped and disconnected
+* to restart, double-click the start file again
+<!-- * **HINT**: If the IP is 0.0.0.0 (Network Disabled), go into settings (burger menu), then System, then network. Tick "DHCP". -->
 
-* in the other terminal window change the directory to RTDE_OSC_write\src by typing "cd " and drag and drop "src" folder to terminal
-* if you run the real robot type in the terminal:
+### Optional: start from a terminal (e.g. in VS Code)
+
+* open the folder "course-robotics-2026" in VS Code (File > Open Folder) and open a terminal (Terminal > New Terminal)
+* activate the Python environment:
+  * Mac: `source .venv/bin/activate`
+  * Windows: `.venv\Scripts\activate.bat`
+* start both scripts:
 
 ```
-python main.py --driverobot
+python Python/robot.py --driverobot
 ```
-* if you run robot as a simulation with Docker type in the terminal
+```
+python Python/robot.py --driverobot --ip 192.168.0.10
+```
+(first line: simulation, second line: real robot with its IP address)
 
-```
-python main.py --driverobot --docker
-```
-
-* you should get an message "INFO:root:connected!" 
-<!-- * **HINT**: If the IP is 0.0.0.0 (Network Disabled), go into settings (burger menu), then System, then network. Tick "DHCP". ->
-* open one example provided in the repository (p.ex. "TouchDesigner/02_RobotController/robotController.toe")
-* to stop a Python script, press "ctrl+c" in the terminal
-* to restart use UP or DOWN key to recall the last prompts and press ENTER
+* without `--driverobot` it is a dry run: everything is checked, but the robot does not move
+* `python Python/robot.py --help` shows all options
+* each script can also be started on its own, see the README in `Python/RTDE_OSC_write` and `Python/RTDE_OSC_read`
+* to restart, use the UP key to recall the last command and press ENTER
 
 # TouchDesigner, Processing, P5.js
 
@@ -144,4 +136,3 @@ python main.py --driverobot --docker
 * Processing, https://processing.org/download
 * p5js, https://p5js.org/download/
 * to run p5js examples, you additionally need to run an OSC Bridge, see instructions and code here https://github.com/HybridThingsLab/osc-bridge
-
