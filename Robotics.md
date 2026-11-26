@@ -81,7 +81,7 @@ Your simulator was created with an older version of the instructions. Create it 
   * **simulation:** just press ENTER
   * **real robot:** burger menu (top right) on the teach pendant → "About"
 * wait for **"connected!"**
-* open an example from the repository, e.g. "TouchDesigner/02_RobotController/01_simpe_pose_controller.toe"
+* open an example from the repository, e.g. "TouchDesigner/02_RobotController/robot_controller.toe"
 * **lower the speed on the teach pendant when testing something new**
 * to stop, press **ctrl+c** in the window
 <!-- * **HINT**: If the IP is 0.0.0.0 (Network Disabled), go into settings (burger menu), then System, then network. Tick "DHCP". -->
