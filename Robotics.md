@@ -30,48 +30,33 @@ We have a [UR5e](https://www.universal-robots.com/products/ur5e/) robot in our l
 | **Step 17** | Unplug the robot from the power socket, put the teach pendant back to the controller box, release the breaks of the robot platform (as seen in Step 3) and put the robot back to the wall. Apply the brakes again.|![Step 17](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/step_three.JPG)
 
 # Simulation
-## Docker
-* install and start Docker Desktop (no account needed): https://docs.docker.com/desktop/
-![Docker Screen](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/Docker_Screen.jpg)
-* Docker runs in the background. If you happen to loose the window, search for the Docker icon in the "hidden symbols" menu. You can find it in the taskbar: 
-  <br> **Windows User:** taskbar bottom-right
-  <br> **Mac User:** taskbar top-right
-* if necessary update WLS and follow instructions (use the Terminal of your operating system)
 
-The following steps just needs to be done **once**, when you start simulation for the first time: 
-* on the bottom of Docker Desktop open ">_ Terminal"
-* type the following code in the terminal (This will take some time, because all necessary packages are downloaded and installed, right now we use Polyscope 5.20, not testet for newer versions):
+The robot can be simulated on your computer with **URSim**, the official simulator by Universal Robots.
 
-```
-docker run --name ursim -it --network bridge -p 2222:2222 -p 29999:29999 -p 30001-30004:30001-30004 -p 5900:5900 universalrobots/ursim_e-series:5.20 ROBOT_MODEL=UR5
-```
-![Docker Terminal](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/Docker_Terminal.jpg)
-* if an alert pops up, allow the network connection. Otherwise, if executed the next time:
+### Install Docker (once)
 
-* select "VNC Viewer" on the left side (view install instrucions below)-no credentials needed
-* select session and press "Connect"
+* install and start **Docker Desktop** (no account needed): https://docs.docker.com/desktop/
+* **Windows:** if Docker asks you to update WSL, follow its instructions
 
-![Docker Connect](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/Docker_Connect.jpg)
-## VNC Viewer Simulation
+### Start the simulation
 
-* open https://hub.docker.com/extensions/pgmystery/docker-extension-vnc
-* select "Open in Docker Desktop" and install the extension
-* create a new session using the "+" on the topleft
-* Give a Session Name, for example "ursim"
-* Connection-Type is "Docker Container"
-* refresh the next field, look for "/ursim" and select it
-<br> **HINT:** If "/ursim" happens to miss, copy and execute the following code in the terminal again
-```
-docker run --name ursim -it --network bridge -p 2222:2222 -p 29999:29999 -p 30001-30004:30001-30004 -p 5900:5900 universalrobots/ursim_e-series:5.20 ROBOT_MODEL=UR5
-```
+* first, download the code and run the setup once (see **"Open Sound Control (OSC) interface / RTDE interface"** below)
+* in the folder "course-robotics-2026", double-click **`simulator.command`** (Mac) or **`simulator.bat`** (Windows)
+* the first time, the simulator is downloaded (about 2 GB) – this takes a while
+* when it is ready, **PolyScope** (the robot's screen) opens in your **browser**
+* switch the robot on, **as on the real robot**: press **ON**, wait, then **START**
+* the IP address of the simulated robot is **127.0.0.1**
 
+### Stop the simulation
 
-* set the VNC port to 5900
-* select the option "Stop Container after disconnect"
-* press "Connect"
-* power on virtual robot (very similar to real robot)
-![Docker Simulation](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/Docker_Simulation.jpg)
-* when finished "Disconnect"
+* press **ENTER** in the simulator window
+
+### If PolyScope does not open in the browser
+
+Your simulator was created with an older version of the instructions. Create it new once, in a terminal in the folder "course-robotics-2026":
+
+* Mac: `bash simulator.command --recreate`
+* Windows: `simulator.bat --recreate`
 
 # Open Sound Control (OSC) interface / RTDE interface
 
