@@ -29,23 +29,37 @@ We have a [UR5e](https://www.universal-robots.com/products/ur5e/) robot in our l
 | **Step 16** | Press the "Burger menu" and shut down the robot. |![Step 16](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/step_sixteen_bright.JPG) |
 | **Step 17** | Unplug the robot from the power socket, put the teach pendant back to the controller box, release the breaks of the robot platform (as seen in Step 3) and put the robot back to the wall. Apply the brakes again.|![Step 17](https://github.com/HybridThingsLab/protobase/blob/main/wiki/docs/Robotics/step_three.JPG)
 
-# Simulation
+# Getting started (once)
 
-The robot can be simulated on your computer with **URSim**, the official simulator by Universal Robots.
+### Download the code
 
-### Install Docker (once)
+* repository: https://github.com/HybridThingsLab/course-robotics/tree/2026
+* download https://github.com/HybridThingsLab/course-robotics/archive/refs/heads/2026.zip and unzip it
+* **Mac:** put the folder in your home folder, not in Desktop or Documents (iCloud can cause problems there)
+
+### Setup Python
+
+* in the folder "course-robotics-2026", double-click **`setup.command`** (Mac) or **`setup.bat`** (Windows)
+* wait until it says **Setup complete**
+* if the file is blocked:
+  * **Mac:** System Settings → Privacy & Security → **Open Anyway**
+  * **Windows:** **More info → Run anyway**
+
+### Install Docker (only for the simulation)
 
 * install and start **Docker Desktop** (no account needed): https://docs.docker.com/desktop/
 * **Windows:** if Docker asks you to update WSL, follow its instructions
 
+# Simulation
+
+The robot can be simulated on your computer with **URSim**, the official simulator by Universal Robots.
+
 ### Start the simulation
 
-* first, download the code and run the setup once (see **"Open Sound Control (OSC) interface / RTDE interface"** below)
 * in the folder "course-robotics-2026", double-click **`simulator.command`** (Mac) or **`simulator.bat`** (Windows)
 * the first time, the simulator is downloaded (about 2 GB) – this takes a while
 * when it is ready, **PolyScope** (the robot's screen) opens in your **browser**
 * switch the robot on, **as on the real robot**: press **ON**, wait, then **START**
-* the IP address of the simulated robot is **127.0.0.1**
 
 ### Stop the simulation
 
@@ -60,23 +74,9 @@ Your simulator was created with an older version of the instructions. Create it 
 
 # Open Sound Control (OSC) interface / RTDE interface
 
-### Download the code (once)
-
-* repository: https://github.com/HybridThingsLab/course-robotics/tree/2026
-* download https://github.com/HybridThingsLab/course-robotics/archive/refs/heads/2026.zip and unzip it
-* **Mac:** put the folder in your home folder, not in Desktop or Documents (iCloud can cause problems there)
-
-### Setup Python (once)
-
-* in the folder "course-robotics-2026", double-click **`setup.command`** (Mac) or **`setup.bat`** (Windows)
-* wait until it says **Setup complete**
-* if the file is blocked:
-  * **Mac:** System Settings → Privacy & Security → **Open Anyway**
-  * **Windows:** **More info → Run anyway**
-
 ### Start the robot control
 
-* start the simulation (see above) or the real robot (Remote mode)
+* start the simulation or the real robot (Remote mode, see "Setup Robot")
 * set the IP address of the robot in **`config.json`** in the folder "course-robotics-2026" (open it with any text editor):
   * **simulation:** `"robot_ip": "127.0.0.1"` (already set)
   * **real robot:** its IP, e.g. `"robot_ip": "192.168.0.10"` – burger menu (top right) on the teach pendant → "About"
