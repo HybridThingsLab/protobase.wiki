@@ -77,11 +77,11 @@ Your simulator was created with an older version of the instructions. Create it 
 ### Start the robot control
 
 * start the simulation (see above) or the real robot (Remote mode)
+* set the IP address of the robot in **`config.json`** in the folder "course-robotics-2026" (open it with any text editor):
+  * **simulation:** `"robot_ip": "127.0.0.1"` (already set)
+  * **real robot:** its IP, e.g. `"robot_ip": "192.168.0.10"` – burger menu (top right) on the teach pendant → "About"
 * double-click **`start.command`** (Mac) or **`start.bat`** (Windows)
-* enter the IP address of the robot:
-  * **simulation:** just press ENTER
-  * **real robot:** burger menu (top right) on the teach pendant → "About"
-* wait for **"connected!"**
+* check that the window shows the right **Robot IP**, then wait for **"connected!"**
 * open an example from the repository, e.g. "TouchDesigner/02_RobotController/robot_controller.toe"
 * **lower the speed on the teach pendant when testing something new**
 * to stop, press **ctrl+c** in the window
