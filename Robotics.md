@@ -108,3 +108,4 @@ Until step 4 the robot is **locked** and ignores all commands. After it, the rob
 | The robot is slower than the patch | the speed limit is active, see `"max_tool_speed"` and `"max_joint_speed"` in `config.json` |
 | A message about `config.json` | a setting is wrong, the message says which one. Check commas and quotes |
 | "other computers in your network can reach ... this simulator" | your simulator is from an older version. Create it new once, in a terminal in the folder: `bash start.command --recreate` (Mac) or `start.bat --recreate` (Windows) |
+| The robot's IP is 0.0.0.0 | on the teach pendant: burger menu → Settings → System → Network → select **DHCP** |
