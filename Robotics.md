@@ -86,7 +86,7 @@ The simulation keeps running when you stop the robot control, so the next start 
 
 **OSC ports:** send commands to **10001**, feedback comes back on **10000**, robot data (joints, position) on **10002**
 
-All commands and settings: [README of the repository](https://github.com/HybridThingsLab/course-robotics/tree/2026)
+More in the README: [commands](https://github.com/HybridThingsLab/course-robotics/blob/2026/README.md#commands-port-10001) · [feedback](https://github.com/HybridThingsLab/course-robotics/blob/2026/README.md#feedback-port-10000) · [robot data](https://github.com/HybridThingsLab/course-robotics/blob/2026/README.md#robot-data-port-10002) · [settings](https://github.com/HybridThingsLab/course-robotics/blob/2026/README.md#settings-configjson)
 
 ### After a protective stop or emergency stop
 
