@@ -73,7 +73,7 @@ The simulation keeps running when you stop the robot control, so the next start 
 
 # Real robot
 
-* prepare the robot first, see "Setup Robot": switched on, speed at **20%**, **Remote** mode
+* prepare the robot first, see "Setup Robot": switched on, speed at **50%**, **Remote** mode
 * your computer has to be in the same network as the robot
 * check that the window shows **REAL ROBOT** and the right IP, then wait for **"connected!"**
 * **keep the emergency stop within reach and lower the speed when testing something new**
