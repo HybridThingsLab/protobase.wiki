@@ -31,68 +31,80 @@ We have a [UR5e](https://www.universal-robots.com/products/ur5e/) robot in our l
 
 # Getting started
 
-### Download the code
+### 1. Download the code
 
-* repository: https://github.com/HybridThingsLab/course-robotics/tree/2026
 * download https://github.com/HybridThingsLab/course-robotics/archive/refs/heads/2026.zip and unzip it
 * **Mac:** put the folder in your home folder, not in Desktop or Documents (iCloud can cause problems there)
+* repository: https://github.com/HybridThingsLab/course-robotics/tree/2026
 
-### Setup Python
+### 2. Install Docker (only for the simulation)
 
-* in the folder "course-robotics-2026", double-click **`setup.command`** (Mac) or **`setup.bat`** (Windows)
-* wait until it says **Setup complete**
+* install **Docker Desktop** (no account needed): https://docs.docker.com/desktop/
+* open it once and wait until it is running
+* **Windows:** if Docker asks you to update WSL, follow its instructions
+
+### 3. Choose: simulation or real robot
+
+* open **`config.json`** in the folder "course-robotics-2026" with any text editor
+* **simulation:** `"simulation": "yes"` (already set)
+* **real robot:** `"simulation": "no"`, and check that `"robot_ip"` is the IP of the robot: burger menu (top right) on the teach pendant → "About"
+
+### 4. Start
+
+* double-click **`start.command`** (Mac) or **`start.bat`** (Windows)
+* the first start installs everything that is needed – this takes a while
 * if the file is blocked:
   * **Mac:** System Settings → Privacy & Security → **Open Anyway**
   * **Windows:** **More info → Run anyway**
-
-### Install Docker (only for the simulation)
-
-* install and start **Docker Desktop** (no account needed): https://docs.docker.com/desktop/
-* **Windows:** if Docker asks you to update WSL, follow its instructions
+* continue with "Simulation" or "Real robot"
 
 # Simulation
 
-The robot can be simulated on your computer with **URSim**, the official simulator by Universal Robots.
+The robot is simulated on your computer with **URSim**, the official simulator by Universal Robots. The first time, it is downloaded (about 2 GB).
 
-### Start the simulation
+* **PolyScope** (the robot's screen) opens in your **browser**
+* switch the robot on, **as on the real robot**:
+  1. **Confirm Safety Configuration** (if it asks)
+  2. **ON**, then wait
+  3. **START**
+* the robot control starts by itself: wait for **"connected!"** in the window
 
-* in the folder "course-robotics-2026", double-click **`simulator.command`** (Mac) or **`simulator.bat`** (Windows)
-* the first time, the simulator is downloaded (about 2 GB) – this takes a while
-* when it is ready, **PolyScope** (the robot's screen) opens in your **browser**
-* switch the robot on, **as on the real robot**: press **ON**, wait, then **START**
+The simulation keeps running when you stop the robot control, so the next start is faster. To stop it, open Docker Desktop and stop the container **ursim**.
 
-### Stop the simulation
+# Real robot
 
-* press **ENTER** in the simulator window
+* prepare the robot first, see "Setup Robot": switched on, speed at **20%**, **Remote** mode
+* your computer has to be in the same network as the robot
+* check that the window shows **REAL ROBOT** and the right IP, then wait for **"connected!"**
+* **keep the emergency stop within reach and lower the speed when testing something new**
 
-### If PolyScope does not open in the browser
+# Control the robot (OSC)
 
-Your simulator was created with an older version of the instructions. Create it new once, in a terminal in the folder "course-robotics-2026":
-
-* Mac: `bash simulator.command --recreate`
-* Windows: `simulator.bat --recreate`
-
-# Open Sound Control (OSC) interface / RTDE interface
-
-### Start the robot control
-
-* start the simulation or the real robot (Remote mode, see "Setup Robot")
-* set the IP address of the robot in **`config.json`** in the folder "course-robotics-2026" (open it with any text editor):
-  * **simulation:** `"robot_ip": "127.0.0.1"` (already set)
-  * **real robot:** its IP, e.g. `"robot_ip": "192.168.0.10"` – burger menu (top right) on the teach pendant → "About"
-* double-click **`start.command`** (Mac) or **`start.bat`** (Windows)
-* check that the window shows the right **Robot IP**, then wait for **"connected!"**
 * open an example from the repository, e.g. "TouchDesigner/02_RobotController/robot_controller.toe"
-* **lower the speed on the teach pendant when testing something new**
-* to stop, press **ctrl+c** in the window
-<!-- * **HINT**: If the IP is 0.0.0.0 (Network Disabled), go into settings (burger menu), then System, then network. Tick "DHCP". -->
+* **the robot moves as soon as your patch sends values**
+* to stop the robot control, press **ctrl+c** in the window
 
 **OSC ports:** send commands to **10001**, feedback comes back on **10000**, robot data (joints, position) on **10002**
 
-# TouchDesigner, Processing, P5.js
+All commands and settings: [README of the repository](https://github.com/HybridThingsLab/course-robotics/tree/2026)
 
-* any tool with an OSC interface can be used to control the robot – see the examples in the repository:
-* TouchDesigner, https://derivative.ca/product/touchdesigner-non-commercial/77
-* Processing, https://processing.org/download
-* p5js, https://p5js.org/download/
-* to run the p5js examples, you additionally need the OSC Bridge: https://github.com/HybridThingsLab/osc-bridge
+### After a protective stop or emergency stop
+
+1. check the robot and its surroundings
+2. clear the stop on the teach pendant (after an emergency stop, also switch the robot on again)
+3. step away from the robot
+4. press **stop** in your patch (it sends `/stop`)
+
+Until step 4 the robot is **locked** and ignores all commands. After it, the robot follows your patch again.
+
+### If something does not work
+
+| Problem | Solution |
+|---------|----------|
+| "Port 10001 is already in use" | the robot control is still running in another window: press **ctrl+c** there |
+| "Could not connect to the robot" | is the robot switched on, in **Remote** mode, and is `"robot_ip"` right? |
+| **Mac:** "No route to host", although the robot is on | System Settings → Privacy & Security → **Local Network**: allow the app you started it from (Terminal, Visual Studio Code ...), then restart that app |
+| The robot does not move after a stop | it is locked: press **stop** in your patch |
+| The robot is slower than the patch | the speed limit is active, see `"max_tool_speed"` and `"max_joint_speed"` in `config.json` |
+| A message about `config.json` | a setting is wrong, the message says which one. Check commas and quotes |
+| "other computers in your network can reach ... this simulator" | your simulator is from an older version. Create it new once, in a terminal in the folder: `bash start.command --recreate` (Mac) or `start.bat --recreate` (Windows) |
